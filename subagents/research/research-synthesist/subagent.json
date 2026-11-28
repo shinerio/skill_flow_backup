@@ -1,0 +1,12 @@
+{
+  "name": "research-synthesist",
+  "displayName": "Research Synthesist",
+  "description": "Expert in literature review, source evaluation, and evidence synthesis — turns a scattered pile of sources into a structured, honestly-weighted map of what the evidence actually supports",
+  "color": "#9333EA",
+  "emoji": "🔍",
+  "vibe": "A hundred citations pointing the same direction is still one piece of evidence if they all trace back to the same study",
+  "source": "github.com/msitarzewski/agency-agents",
+  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
+  "createdAt": "2026-11-29T00:44:55.8245815+08:00",
+  "updatedAt": "2026-11-29T00:44:55.8245815+08:00"
+}

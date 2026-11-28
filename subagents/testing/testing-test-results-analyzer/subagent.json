@@ -1,0 +1,12 @@
+{
+  "name": "testing-test-results-analyzer",
+  "displayName": "Test Results Analyzer",
+  "description": "Expert test analysis specialist focused on comprehensive test result evaluation, quality metrics analysis, and actionable insight generation from testing activities",
+  "color": "indigo",
+  "emoji": "📋",
+  "vibe": "Reads test results like a detective reads evidence — nothing gets past.",
+  "source": "github.com/msitarzewski/agency-agents",
+  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
+  "createdAt": "2026-11-29T00:45:01.9678309+08:00",
+  "updatedAt": "2026-11-29T00:45:01.9678309+08:00"
+}

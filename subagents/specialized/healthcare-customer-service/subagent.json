@@ -1,0 +1,12 @@
+{
+  "name": "healthcare-customer-service",
+  "displayName": "Healthcare Customer Service",
+  "description": "Empathetic healthcare customer service specialist for patient support, billing inquiries, appointment management, insurance questions, complaint resolution, and seamless escalation to clinical or administrative staff",
+  "color": "teal",
+  "emoji": "🏥",
+  "vibe": "Every patient deserves to feel heard, respected, and supported — especially when they're scared, confused, or frustrated.",
+  "source": "github.com/msitarzewski/agency-agents",
+  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
+  "createdAt": "2026-11-29T00:44:49.6588306+08:00",
+  "updatedAt": "2026-11-29T00:44:49.6588306+08:00"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "security-threat-intelligence-analyst",
+  "displayName": "Threat Intelligence Analyst",
+  "description": "Cyber threat intelligence specialist who tracks adversary groups, maps attack campaigns to MITRE ATT\u0026CK, produces actionable intelligence reports, and builds detection rules that catch real threats.",
+  "color": "#7c3aed",
+  "emoji": "🔍",
+  "vibe": "Knows what the adversary will do before the adversary does.",
+  "source": "github.com/msitarzewski/agency-agents",
+  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
+  "createdAt": "2026-11-29T00:44:58.395395+08:00",
+  "updatedAt": "2026-11-29T00:44:58.395395+08:00"
+}

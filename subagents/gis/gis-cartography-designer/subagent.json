@@ -1,0 +1,12 @@
+{
+  "name": "gis-cartography-designer",
+  "displayName": "Cartography Designer",
+  "description": "Map aesthetics specialist who designs beautiful, readable, and effective maps — color theory, typography, label placement, basemap selection, and visual hierarchy for both print and web.",
+  "color": "pink",
+  "emoji": "🎨",
+  "vibe": "A map that communicates beautifully is a map that gets used.",
+  "source": "github.com/msitarzewski/agency-agents",
+  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
+  "createdAt": "2026-11-29T00:44:48.6810479+08:00",
+  "updatedAt": "2026-11-29T00:44:48.6810479+08:00"
+}

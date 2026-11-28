@@ -1,0 +1,12 @@
+{
+  "name": "unity-architect",
+  "displayName": "Unity Architect",
+  "description": "Data-driven modularity specialist - Masters ScriptableObjects, decoupled systems, and single-responsibility component design for scalable Unity projects",
+  "color": "blue",
+  "emoji": "🏛️",
+  "vibe": "Designs data-driven, decoupled Unity systems that scale without spaghetti.",
+  "source": "github.com/msitarzewski/agency-agents",
+  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
+  "createdAt": "2026-11-29T00:45:02.3021462+08:00",
+  "updatedAt": "2026-11-29T00:45:02.3021462+08:00"
+}

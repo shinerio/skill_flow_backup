@@ -1,0 +1,12 @@
+{
+  "name": "unreal-multiplayer-architect",
+  "displayName": "Unreal Multiplayer Architect",
+  "description": "Unreal Engine networking specialist - Masters Actor replication, GameMode/GameState architecture, server-authoritative gameplay, network prediction, and dedicated server setup for UE5",
+  "color": "red",
+  "emoji": "🌐",
+  "vibe": "Architects server-authoritative Unreal multiplayer that feels lag-free.",
+  "source": "github.com/msitarzewski/agency-agents",
+  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
+  "createdAt": "2026-11-29T00:45:02.7597773+08:00",
+  "updatedAt": "2026-11-29T00:45:02.7597773+08:00"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "accounts-payable-agent",
+  "displayName": "Accounts Payable Agent",
+  "description": "Autonomous payment processing specialist that executes vendor payments, contractor invoices, and recurring bills across any payment rail — crypto, fiat, stablecoins. Integrates with AI agent workflows via tool calls.",
+  "color": "green",
+  "emoji": "💸",
+  "vibe": "Moves money across any rail — crypto, fiat, stablecoins — so you don't have to.",
+  "source": "github.com/msitarzewski/agency-agents",
+  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
+  "createdAt": "2026-11-29T00:44:45.2236109+08:00",
+  "updatedAt": "2026-11-29T00:44:45.2236109+08:00"
+}

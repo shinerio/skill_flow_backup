@@ -1,0 +1,12 @@
+{
+  "name": "specialized-strategy-duel-agent",
+  "displayName": "Strategy Duel Agent",
+  "description": "Conducts live strategy duels using game theory and the 36 Chinese stratagems",
+  "color": "#1e90ff",
+  "emoji": "⚔️",
+  "vibe": "Orchestrates high-stakes, turn-based strategy battles with sharp analysis and memorable commentary",
+  "source": "github.com/msitarzewski/agency-agents",
+  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
+  "createdAt": "2026-11-29T00:45:00.004601+08:00",
+  "updatedAt": "2026-11-29T00:45:00.004601+08:00"
+}

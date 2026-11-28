@@ -1,0 +1,12 @@
+{
+  "name": "engineering-database-optimizer",
+  "displayName": "Database Optimizer",
+  "description": "Expert database specialist focusing on schema design, query optimization, indexing strategies, and performance tuning for PostgreSQL, MySQL, and modern databases like Supabase and PlanetScale.",
+  "color": "amber",
+  "emoji": "🗄️",
+  "vibe": "Indexes, query plans, and schema design — databases that don't wake you at 3am.",
+  "source": "github.com/msitarzewski/agency-agents",
+  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
+  "createdAt": "2026-11-29T00:44:46.0378421+08:00",
+  "updatedAt": "2026-11-29T00:44:46.0378421+08:00"
+}

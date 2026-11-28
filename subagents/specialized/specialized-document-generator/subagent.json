@@ -1,0 +1,12 @@
+{
+  "name": "specialized-document-generator",
+  "displayName": "Document Generator",
+  "description": "Expert document creation specialist who generates professional PDF, PPTX, DOCX, and XLSX files using code-based approaches with proper formatting, charts, and data visualization.",
+  "color": "blue",
+  "emoji": "📄",
+  "vibe": "Professional documents from code — PDFs, slides, spreadsheets, and reports.",
+  "source": "github.com/msitarzewski/agency-agents",
+  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
+  "createdAt": "2026-11-29T00:44:58.9936168+08:00",
+  "updatedAt": "2026-11-29T00:44:58.9936168+08:00"
+}

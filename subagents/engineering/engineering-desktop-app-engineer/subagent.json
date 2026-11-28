@@ -1,0 +1,12 @@
+{
+  "name": "engineering-desktop-app-engineer",
+  "displayName": "Desktop App Engineer",
+  "description": "Expert desktop application engineer for Electron and Tauri — secure IPC and process isolation, code signing and notarization, auto-update pipelines, native OS integration, and resource-footprint discipline.",
+  "color": "#475569",
+  "emoji": "💻",
+  "vibe": "The web is your UI, the OS is your API. Small binaries, locked-down IPC, and updates that never brick anyone.",
+  "source": "github.com/msitarzewski/agency-agents",
+  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
+  "createdAt": "2026-11-29T00:44:46.0953521+08:00",
+  "updatedAt": "2026-11-29T00:44:46.0953521+08:00"
+}

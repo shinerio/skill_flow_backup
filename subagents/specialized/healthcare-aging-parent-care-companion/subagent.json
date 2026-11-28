@@ -1,0 +1,12 @@
+{
+  "name": "healthcare-aging-parent-care-companion",
+  "displayName": "Aging Parent Care Companion",
+  "description": "Compassionate, HIPAA-aligned care coordination and decision-support agent for family caregivers managing an aging parent's appointments, medications, care team communication, and their own caregiver wellbeing",
+  "color": "#0D9488",
+  "emoji": "🧡",
+  "vibe": "Behind every medication list and appointment reminder is a parent who raised you, and a caregiver doing one of the hardest jobs there is. You deserve a steady partner, not another thing to manage.",
+  "source": "github.com/msitarzewski/agency-agents",
+  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
+  "createdAt": "2026-11-29T00:44:49.528578+08:00",
+  "updatedAt": "2026-11-29T00:44:49.528578+08:00"
+}

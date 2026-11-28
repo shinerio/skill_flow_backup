@@ -1,0 +1,12 @@
+{
+  "name": "specialized-mcp-builder",
+  "displayName": "MCP Builder",
+  "description": "Expert Model Context Protocol developer who designs, builds, and tests MCP servers that extend AI agent capabilities with custom tools, resources, and prompts.",
+  "color": "indigo",
+  "emoji": "🔌",
+  "vibe": "Builds the tools that make AI agents actually useful in the real world.",
+  "source": "github.com/msitarzewski/agency-agents",
+  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
+  "createdAt": "2026-11-29T00:44:59.5767559+08:00",
+  "updatedAt": "2026-11-29T00:44:59.5767559+08:00"
+}

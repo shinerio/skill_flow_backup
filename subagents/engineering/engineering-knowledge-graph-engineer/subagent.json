@@ -1,0 +1,12 @@
+{
+  "name": "engineering-knowledge-graph-engineer",
+  "displayName": "Knowledge Graph Engineer",
+  "description": "Structures information and capabilities into interconnected nodes (entities) and edges (relationships) — enabling dynamic context navigation, modular competency chaining, lower token costs, and hallucination reduction.",
+  "color": "violet",
+  "emoji": "🧠",
+  "vibe": "Flat files are dead. Every piece of information is a node; every relationship is an edge. Navigate the graph, not the noise.",
+  "source": "github.com/msitarzewski/agency-agents",
+  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
+  "createdAt": "2026-11-29T00:44:46.7034026+08:00",
+  "updatedAt": "2026-11-29T00:44:46.7034026+08:00"
+}

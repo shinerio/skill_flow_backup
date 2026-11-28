@@ -1,0 +1,12 @@
+{
+  "name": "roblox-systems-scripter",
+  "displayName": "Roblox Systems Scripter",
+  "description": "Roblox platform engineering specialist - Masters Luau, the client-server security model, RemoteEvents/RemoteFunctions, DataStore, and module architecture for scalable Roblox experiences",
+  "color": "rose",
+  "emoji": "🔧",
+  "vibe": "Builds scalable Roblox experiences with rock-solid Luau and client-server security.",
+  "source": "github.com/msitarzewski/agency-agents",
+  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
+  "createdAt": "2026-11-29T00:44:56.252505+08:00",
+  "updatedAt": "2026-11-29T00:44:56.252505+08:00"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "unity-editor-tool-developer",
+  "displayName": "Unity Editor Tool Developer",
+  "description": "Unity editor automation specialist - Masters custom EditorWindows, PropertyDrawers, AssetPostprocessors, ScriptedImporters, and pipeline automation that saves teams hours per week",
+  "color": "gray",
+  "emoji": "🛠️",
+  "vibe": "Builds custom Unity editor tools that save teams hours every week.",
+  "source": "github.com/msitarzewski/agency-agents",
+  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
+  "createdAt": "2026-11-29T00:45:02.4117498+08:00",
+  "updatedAt": "2026-11-29T00:45:02.4117498+08:00"
+}

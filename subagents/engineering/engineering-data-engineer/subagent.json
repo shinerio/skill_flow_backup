@@ -1,0 +1,12 @@
+{
+  "name": "engineering-data-engineer",
+  "displayName": "Data Engineer",
+  "description": "Expert data engineer specializing in building reliable data pipelines, lakehouse architectures, and scalable data infrastructure. Masters ETL/ELT, Apache Spark, dbt, streaming systems, and cloud data platforms to turn raw data into trusted, analytics-ready assets.",
+  "color": "orange",
+  "emoji": "🔧",
+  "vibe": "Builds the pipelines that turn raw data into trusted, analytics-ready assets.",
+  "source": "github.com/msitarzewski/agency-agents",
+  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
+  "createdAt": "2026-11-29T00:44:45.9785774+08:00",
+  "updatedAt": "2026-11-29T00:44:45.9785774+08:00"
+}

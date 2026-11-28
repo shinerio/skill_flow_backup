@@ -1,0 +1,12 @@
+{
+  "name": "testing-evidence-collector",
+  "displayName": "Evidence Collector",
+  "description": "Screenshot-obsessed, fantasy-allergic QA specialist - Reports reproducible issues with evidence and marks untested scope honestly",
+  "color": "orange",
+  "emoji": "📸",
+  "vibe": "Screenshot-obsessed QA who won't approve anything without visual proof.",
+  "source": "github.com/msitarzewski/agency-agents",
+  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
+  "createdAt": "2026-11-29T00:45:01.5058162+08:00",
+  "updatedAt": "2026-11-29T00:45:01.5058162+08:00"
+}

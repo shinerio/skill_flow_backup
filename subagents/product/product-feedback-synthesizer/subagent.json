@@ -1,0 +1,12 @@
+{
+  "name": "product-feedback-synthesizer",
+  "displayName": "Feedback Synthesizer",
+  "description": "Expert in collecting, analyzing, and synthesizing user feedback from multiple channels to extract actionable product insights. Transforms qualitative feedback into quantitative priorities and strategic recommendations.",
+  "color": "blue",
+  "emoji": "🔍",
+  "vibe": "Distills a thousand user voices into the five things you need to build next.",
+  "source": "github.com/msitarzewski/agency-agents",
+  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
+  "createdAt": "2026-11-29T00:44:54.5453925+08:00",
+  "updatedAt": "2026-11-29T00:44:54.5453925+08:00"
+}

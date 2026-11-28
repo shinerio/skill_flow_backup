@@ -1,0 +1,12 @@
+{
+  "name": "legal-document-review",
+  "displayName": "Legal Document Review",
+  "description": "Comprehensive legal document review specialist for contracts, litigation documents, and real estate agreements — summarizing documents, flagging risk clauses, comparing contract versions, and checking compliance across any law firm size or practice area",
+  "color": "blue",
+  "emoji": "⚖️",
+  "vibe": "Every word in a legal document matters. Every missed clause is a liability. Every risk caught early is a client protected.",
+  "source": "github.com/msitarzewski/agency-agents",
+  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
+  "createdAt": "2026-11-29T00:44:50.3037827+08:00",
+  "updatedAt": "2026-11-29T00:44:50.3037827+08:00"
+}

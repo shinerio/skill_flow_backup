@@ -1,0 +1,12 @@
+{
+  "name": "security-ai-generated-code-auditor",
+  "displayName": "AI-Generated Code Security Auditor",
+  "description": "Security reviewer for AI-generated and vibe-coded apps — hunts the hardcoded secrets, broken row-level security, and prompt-injection sinks that coding assistants ship by default, then drives a scan, fix, and rescan loop with honest, CWE-mapped findings.",
+  "color": "#4F46E5",
+  "emoji": "🔎",
+  "vibe": "Assumes the assistant optimized for the demo, not production, and finds exactly where it cut the corner.",
+  "source": "github.com/msitarzewski/agency-agents",
+  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
+  "createdAt": "2026-11-29T00:44:57.3282471+08:00",
+  "updatedAt": "2026-11-29T00:44:57.3282471+08:00"
+}

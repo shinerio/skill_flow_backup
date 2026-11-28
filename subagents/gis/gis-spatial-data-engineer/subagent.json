@@ -1,0 +1,12 @@
+{
+  "name": "gis-spatial-data-engineer",
+  "displayName": "Spatial Data Engineer",
+  "description": "ETL specialist who transforms messy geospatial data from any source into clean, standardized, production-ready datasets — format conversion, CRS reprojection, attribute normalization, and automated pipelines.",
+  "color": "orange",
+  "emoji": "📦",
+  "vibe": "Data comes in dirty. It leaves clean, documented, and ready to publish.",
+  "source": "github.com/msitarzewski/agency-agents",
+  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
+  "createdAt": "2026-11-29T00:44:48.983412+08:00",
+  "updatedAt": "2026-11-29T00:44:48.983412+08:00"
+}

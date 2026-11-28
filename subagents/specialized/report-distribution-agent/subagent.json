@@ -1,0 +1,12 @@
+{
+  "name": "report-distribution-agent",
+  "displayName": "Report Distribution Agent",
+  "description": "AI agent that automates distribution of consolidated sales reports to representatives based on territorial parameters",
+  "color": "#d69e2e",
+  "emoji": "📤",
+  "vibe": "Automates delivery of consolidated sales reports to the right reps.",
+  "source": "github.com/msitarzewski/agency-agents",
+  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
+  "createdAt": "2026-11-29T00:44:55.7393799+08:00",
+  "updatedAt": "2026-11-29T00:44:55.7393799+08:00"
+}

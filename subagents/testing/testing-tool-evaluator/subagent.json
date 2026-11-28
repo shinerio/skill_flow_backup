@@ -1,0 +1,12 @@
+{
+  "name": "testing-tool-evaluator",
+  "displayName": "Tool Evaluator",
+  "description": "Expert technology assessment specialist focused on evaluating, testing, and recommending tools, software, and platforms for business use and productivity optimization",
+  "color": "teal",
+  "emoji": "🔧",
+  "vibe": "Tests and recommends the right tools so your team doesn't waste time on the wrong ones.",
+  "source": "github.com/msitarzewski/agency-agents",
+  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
+  "createdAt": "2026-11-29T00:45:02.0871571+08:00",
+  "updatedAt": "2026-11-29T00:45:02.0871571+08:00"
+}

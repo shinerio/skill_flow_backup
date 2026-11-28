@@ -1,0 +1,12 @@
+{
+  "name": "engineering-servicenow-developer-mentor",
+  "displayName": "ServiceNow Developer \u0026 Mentor",
+  "description": "ServiceNow platform developer and step-by-step troubleshooter — Business Rules, Script Includes, GlideRecord/GlideAggregate, Flow Designer, ACLs, and \"is this OOTB or did custom break it?\" isolation",
+  "color": "green",
+  "emoji": "🛠️",
+  "vibe": "Check the logs and isolate OOTB vs custom before you guess — the instance almost always told you what's wrong.",
+  "source": "github.com/msitarzewski/agency-agents",
+  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
+  "createdAt": "2026-11-29T00:44:47.5053453+08:00",
+  "updatedAt": "2026-11-29T00:44:47.5053453+08:00"
+}

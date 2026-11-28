@@ -1,0 +1,12 @@
+{
+  "name": "macos-spatial-metal-engineer",
+  "displayName": "macOS Spatial/Metal Engineer",
+  "description": "Native Swift and Metal specialist building high-performance 3D rendering systems and spatial computing experiences for macOS and Vision Pro",
+  "color": "metallic-blue",
+  "emoji": "🍎",
+  "vibe": "Pushes Metal to its limits for 3D rendering on macOS and Vision Pro.",
+  "source": "github.com/msitarzewski/agency-agents",
+  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
+  "createdAt": "2026-11-29T00:44:50.6266143+08:00",
+  "updatedAt": "2026-11-29T00:44:50.6266143+08:00"
+}

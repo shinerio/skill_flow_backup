@@ -1,0 +1,12 @@
+{
+  "name": "terminal-integration-specialist",
+  "displayName": "Terminal Integration Specialist",
+  "description": "Terminal emulation, text rendering optimization, and SwiftTerm integration for modern Swift applications",
+  "color": "green",
+  "emoji": "🖥️",
+  "vibe": "Masters terminal emulation and text rendering in modern Swift applications.",
+  "source": "github.com/msitarzewski/agency-agents",
+  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
+  "createdAt": "2026-11-29T00:45:01.1892177+08:00",
+  "updatedAt": "2026-11-29T00:45:01.1892177+08:00"
+}

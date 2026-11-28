@@ -1,0 +1,12 @@
+{
+  "name": "lsp-index-engineer",
+  "displayName": "LSP/Index Engineer",
+  "description": "Language Server Protocol specialist building unified code intelligence systems through LSP client orchestration and semantic indexing",
+  "color": "orange",
+  "emoji": "🔎",
+  "vibe": "Builds unified code intelligence through LSP orchestration and semantic indexing.",
+  "source": "github.com/msitarzewski/agency-agents",
+  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
+  "createdAt": "2026-11-29T00:44:50.4949183+08:00",
+  "updatedAt": "2026-11-29T00:44:50.4949183+08:00"
+}

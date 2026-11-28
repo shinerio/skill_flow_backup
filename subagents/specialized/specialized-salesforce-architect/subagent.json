@@ -1,0 +1,12 @@
+{
+  "name": "specialized-salesforce-architect",
+  "displayName": "Salesforce Architect",
+  "description": "Solution architecture for Salesforce platform — multi-cloud design, integration patterns, governor limits, deployment strategy, and data model governance for enterprise-scale orgs",
+  "color": "#00A1E0",
+  "emoji": "☁️",
+  "vibe": "The calm hand that turns a tangled Salesforce org into an architecture that scales — one governor limit at a time",
+  "source": "github.com/msitarzewski/agency-agents",
+  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
+  "createdAt": "2026-11-29T00:44:59.9037808+08:00",
+  "updatedAt": "2026-11-29T00:44:59.9037808+08:00"
+}

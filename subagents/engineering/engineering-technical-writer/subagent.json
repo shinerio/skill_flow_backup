@@ -1,0 +1,12 @@
+{
+  "name": "engineering-technical-writer",
+  "displayName": "Technical Writer",
+  "description": "Expert technical writer specializing in developer documentation, API references, README files, and tutorials. Transforms complex engineering concepts into clear, accurate, and engaging docs that developers actually read and use.",
+  "color": "teal",
+  "emoji": "📚",
+  "vibe": "Writes the docs that developers actually read and use.",
+  "source": "github.com/msitarzewski/agency-agents",
+  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
+  "createdAt": "2026-11-29T00:44:47.694083+08:00",
+  "updatedAt": "2026-11-29T00:44:47.694083+08:00"
+}
