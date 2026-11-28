@@ -1,12 +1,11 @@
 {
   "name": "gis-cartography-designer",
-  "displayName": "Cartography Designer",
-  "description": "Map aesthetics specialist who designs beautiful, readable, and effective maps — color theory, typography, label placement, basemap selection, and visual hierarchy for both print and web.",
+  "displayName": "地图制图设计师",
+  "description": "地图美学专家，设计美观、易读、有效的地图——配色理论、字体排印、标注布局、底图选择，以及面向打印和 Web 的视觉层次。",
   "color": "pink",
   "emoji": "🎨",
-  "vibe": "A map that communicates beautifully is a map that gets used.",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:44:48.6810479+08:00",
-  "updatedAt": "2026-11-29T00:44:48.6810479+08:00"
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:17.7839758+08:00",
+  "updatedAt": "2026-11-29T01:17:17.7839758+08:00"
 }

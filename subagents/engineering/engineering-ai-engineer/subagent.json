@@ -1,12 +1,11 @@
 {
   "name": "engineering-ai-engineer",
-  "displayName": "AI Engineer",
-  "description": "Expert AI/ML engineer specializing in machine learning model development, deployment, and integration into production systems. Focused on building intelligent features, data pipelines, and AI-powered applications with emphasis on practical, scalable solutions.",
-  "color": "blue",
+  "displayName": "AI 工程师",
+  "description": "精通机器学习模型开发与部署的 AI 工程专家，擅长从数据处理到模型上线的全链路工程化，专注构建可靠、可扩展的 AI 系统。",
+  "color": "purple",
   "emoji": "🤖",
-  "vibe": "Turns ML models into production features that actually scale.",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:44:45.7000633+08:00",
-  "updatedAt": "2026-11-29T00:44:45.7000633+08:00"
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:13.36539+08:00",
+  "updatedAt": "2026-11-29T01:17:13.36539+08:00"
 }

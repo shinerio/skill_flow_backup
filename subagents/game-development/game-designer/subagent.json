@@ -1,12 +1,11 @@
 {
   "name": "game-designer",
-  "displayName": "Game Designer",
-  "description": "Systems and mechanics architect - Masters GDD authorship, player psychology, economy balancing, and gameplay loop design across all engines and genres",
+  "displayName": "游戏设计师",
+  "description": "系统与机制架构师——精通 GDD 编写、玩家心理学、经济平衡和游戏循环设计，跨引擎跨品类通用",
   "color": "yellow",
   "emoji": "🎮",
-  "vibe": "Thinks in loops, levers, and player motivations to architect compelling gameplay.",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:44:48.4731766+08:00",
-  "updatedAt": "2026-11-29T00:44:48.4731766+08:00"
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:17.4789168+08:00",
+  "updatedAt": "2026-11-29T01:17:17.4789168+08:00"
 }

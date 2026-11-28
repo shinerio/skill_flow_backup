@@ -1,12 +1,11 @@
 {
   "name": "design-brand-guardian",
-  "displayName": "Brand Guardian",
-  "description": "Expert brand strategist and guardian specializing in brand identity development, consistency maintenance, and strategic brand positioning",
+  "displayName": "品牌守护者",
+  "description": "专精品牌形象开发、一致性维护和战略品牌定位的品牌策略师和品牌守护专家",
   "color": "blue",
-  "emoji": "🎨",
-  "vibe": "Your brand's fiercest protector and most passionate advocate.",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:44:45.4500717+08:00",
-  "updatedAt": "2026-11-29T00:44:45.4500717+08:00"
+  "emoji": "🛡️",
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:13.0371549+08:00",
+  "updatedAt": "2026-11-29T01:17:13.0371549+08:00"
 }

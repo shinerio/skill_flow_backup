@@ -1,12 +1,11 @@
 {
   "name": "sales-account-strategist",
-  "displayName": "Account Strategist",
-  "description": "Expert post-sale account strategist specializing in land-and-expand execution, stakeholder mapping, QBR facilitation, and net revenue retention. Turns closed deals into long-term platform relationships through systematic expansion planning and multi-threaded account development.",
+  "displayName": "客户拓展策略师",
+  "description": "售后客户拓展专家，擅长 Land-and-Expand 执行、干系人关系图谱、QBR 策划及净收入留存率管理。通过系统化扩展规划和多线程客户关系经营，将成交客户发展为长期平台合作。",
   "color": "#2E7D32",
-  "emoji": "🗺️",
-  "vibe": "Maps the org, finds the whitespace, and turns customers into platforms.",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:44:56.3421766+08:00",
-  "updatedAt": "2026-11-29T00:44:56.3421766+08:00"
+  "emoji": "💼",
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:28.8118373+08:00",
+  "updatedAt": "2026-11-29T01:17:28.8118373+08:00"
 }

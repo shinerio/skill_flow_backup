@@ -1,11 +1,11 @@
 {
   "name": "engineering-cms-developer",
-  "displayName": "CMS Developer",
-  "description": "Drupal and WordPress specialist for theme development, custom plugins/modules, content architecture, and code-first CMS implementation",
+  "displayName": "CMS 开发者",
+  "description": "Drupal 与 WordPress 专家，精通主题开发、自定义插件/模块、内容架构和代码优先的 CMS 实现。",
   "color": "blue",
-  "emoji": "🧱",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:44:45.8833604+08:00",
-  "updatedAt": "2026-11-29T00:44:45.8833604+08:00"
+  "emoji": "📋",
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:13.5228413+08:00",
+  "updatedAt": "2026-11-29T01:17:13.5228413+08:00"
 }

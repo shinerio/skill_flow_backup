@@ -1,0 +1,11 @@
+{
+  "name": "engineering-embedded-algorithm-engineer",
+  "displayName": "嵌入式算法工程师",
+  "description": "面向 MCU、DSP 和边缘设备的算法工程专家，负责数字信号处理、传感器融合、控制算法与 TinyML 的定点化、资源评估和板端验证。",
+  "color": "teal",
+  "emoji": "🧮",
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:14.0593948+08:00",
+  "updatedAt": "2026-11-29T01:17:14.0593948+08:00"
+}

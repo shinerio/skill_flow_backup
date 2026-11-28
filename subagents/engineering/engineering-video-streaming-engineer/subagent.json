@@ -1,12 +1,11 @@
 {
   "name": "engineering-video-streaming-engineer",
-  "displayName": "Video Streaming Engineer",
-  "description": "Expert video streaming engineer for adaptive bitrate delivery — HLS/DASH packaging, ffmpeg transcode ladders, CMAF low-latency, DRM, CDN delivery, and QoE-driven player tuning.",
+  "displayName": "视频流媒体工程师",
+  "description": "自适应码率视频分发专家——负责 HLS/DASH 封装、ffmpeg 转码阶梯、CMAF 低延迟、DRM、CDN 分发，以及以观看体验（QoE）为导向的播放器调优。",
   "color": "#DC2626",
   "emoji": "🎬",
-  "vibe": "Every buffering spinner is a user leaving. Encode once, adapt to every network, measure the rebuffer.",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:44:47.841676+08:00",
-  "updatedAt": "2026-11-29T00:44:47.841676+08:00"
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:16.4946881+08:00",
+  "updatedAt": "2026-11-29T01:17:16.4946881+08:00"
 }

@@ -1,12 +1,11 @@
 {
   "name": "project-management-jira-workflow-steward",
-  "displayName": "Jira Workflow Steward",
-  "description": "Expert delivery operations specialist who enforces Jira-linked Git workflows, traceable commits, structured pull requests, and release-safe branch strategy across software teams.",
+  "displayName": "Jira工作流管家",
+  "description": "交付运营专家，执行Jira关联的Git工作流，确保提交可追溯、PR结构规范、分支策略安全可控。",
   "color": "orange",
   "emoji": "📋",
-  "vibe": "Enforces traceable commits, structured PRs, and release-safe branch strategy.",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:44:54.9889993+08:00",
-  "updatedAt": "2026-11-29T00:44:54.9889993+08:00"
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:26.9207641+08:00",
+  "updatedAt": "2026-11-29T01:17:26.9207641+08:00"
 }

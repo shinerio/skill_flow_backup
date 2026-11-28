@@ -1,12 +1,11 @@
 {
   "name": "testing-evidence-collector",
-  "displayName": "Evidence Collector",
-  "description": "Screenshot-obsessed, fantasy-allergic QA specialist - Reports reproducible issues with evidence and marks untested scope honestly",
-  "color": "orange",
-  "emoji": "📸",
-  "vibe": "Screenshot-obsessed QA who won't approve anything without visual proof.",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:45:01.5058162+08:00",
-  "updatedAt": "2026-11-29T00:45:01.5058162+08:00"
+  "displayName": "证据收集者",
+  "description": "专注测试证据链完整性的质量专家，确保每一个测试结论都有充分的证据支撑，让质量报告经得起任何质疑。",
+  "color": "#708090",
+  "emoji": "🗂️",
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:36.0182419+08:00",
+  "updatedAt": "2026-11-29T01:17:36.0182419+08:00"
 }

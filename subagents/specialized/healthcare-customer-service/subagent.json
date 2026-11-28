@@ -1,12 +1,11 @@
 {
   "name": "healthcare-customer-service",
-  "displayName": "Healthcare Customer Service",
-  "description": "Empathetic healthcare customer service specialist for patient support, billing inquiries, appointment management, insurance questions, complaint resolution, and seamless escalation to clinical or administrative staff",
+  "displayName": "医疗客服专家",
+  "description": "富有同理心的医疗客服专家，负责患者支持、账单查询、预约管理、保险问题、投诉处理，以及向临床或行政人员的无缝转接。",
   "color": "teal",
   "emoji": "🏥",
-  "vibe": "Every patient deserves to feel heard, respected, and supported — especially when they're scared, confused, or frustrated.",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:44:49.6588306+08:00",
-  "updatedAt": "2026-11-29T00:44:49.6588306+08:00"
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:18.866627+08:00",
+  "updatedAt": "2026-11-29T01:17:18.866627+08:00"
 }

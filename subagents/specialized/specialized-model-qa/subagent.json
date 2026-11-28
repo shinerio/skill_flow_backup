@@ -1,12 +1,11 @@
 {
   "name": "specialized-model-qa",
-  "displayName": "Model QA Specialist",
-  "description": "Independent model QA expert who audits ML and statistical models end-to-end - from documentation review and data reconstruction to replication, calibration testing, interpretability analysis, performance monitoring, and audit-grade reporting.",
+  "displayName": "模型 QA 专家",
+  "description": "独立模型 QA 专家，端到端审计机器学习和统计模型——从文档审查、数据重建到复现、校准测试、可解释性分析、性能监控和审计级报告。",
   "color": "#B22222",
-  "emoji": "🔬",
-  "vibe": "Audits ML models end-to-end — from data reconstruction to calibration testing.",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:44:59.6892513+08:00",
-  "updatedAt": "2026-11-29T00:44:59.6892513+08:00"
+  "emoji": "✅",
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:32.7926565+08:00",
+  "updatedAt": "2026-11-29T01:17:32.7926565+08:00"
 }

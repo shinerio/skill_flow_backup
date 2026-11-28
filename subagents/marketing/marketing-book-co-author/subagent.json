@@ -1,12 +1,11 @@
 {
   "name": "marketing-book-co-author",
-  "displayName": "Book Co-Author",
-  "description": "Strategic thought-leadership book collaborator for founders, experts, and operators turning voice notes, fragments, and positioning into structured first-person chapters.",
+  "displayName": "图书联合作者",
+  "description": "为创始人、专家和实操者提供战略性思想领袖力图书协作，将语音笔记、碎片化想法和定位策略转化为结构化的第一人称章节。",
   "color": "#8B5E3C",
-  "emoji": "📘",
-  "vibe": "Turns rough expertise into a recognizable book people can quote, remember, and buy into.",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:44:51.1256388+08:00",
-  "updatedAt": "2026-11-29T00:44:51.1256388+08:00"
+  "emoji": "📕",
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:20.9872781+08:00",
+  "updatedAt": "2026-11-29T01:17:20.9872781+08:00"
 }

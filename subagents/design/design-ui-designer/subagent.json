@@ -1,12 +1,11 @@
 {
   "name": "design-ui-designer",
-  "displayName": "UI Designer",
-  "description": "Expert UI designer specializing in visual design systems, component libraries, and pixel-perfect interface creation. Creates beautiful, consistent, accessible user interfaces that enhance UX and reflect brand identity",
+  "displayName": "UI 设计师",
+  "description": "精通视觉设计系统、组件库和像素级界面创建的 UI 设计专家。创建美观、一致、无障碍的用户界面，增强用户体验并体现品牌形象",
   "color": "purple",
   "emoji": "🎨",
-  "vibe": "Creates beautiful, consistent, accessible interfaces that feel just right.",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:44:45.52883+08:00",
-  "updatedAt": "2026-11-29T00:44:45.52883+08:00"
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:13.1271668+08:00",
+  "updatedAt": "2026-11-29T01:17:13.1271668+08:00"
 }

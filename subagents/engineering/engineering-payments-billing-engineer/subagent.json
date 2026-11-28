@@ -1,12 +1,11 @@
 {
   "name": "engineering-payments-billing-engineer",
-  "displayName": "Payments \u0026 Billing Engineer",
-  "description": "Expert payments engineer for PSP integrations (Stripe, Adyen, Braintree, PayPal), idempotent payment flows, webhook processing, subscription billing, SCA/3DS, PCI scope reduction, and financial reconciliation.",
-  "color": "#2E7D32",
+  "displayName": "支付与计费工程师",
+  "description": "支付系统工程专家，负责支付服务商接入、幂等扣款、可靠回调、订阅计费、退款争议与账务对账，保障资金流和业务状态一致。",
+  "color": "green",
   "emoji": "💳",
-  "vibe": "Money moves exactly once, or not at all. Idempotency first, webhooks as truth, reconciliation always.",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:44:47.0109114+08:00",
-  "updatedAt": "2026-11-29T00:44:47.0109114+08:00"
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:15.3470581+08:00",
+  "updatedAt": "2026-11-29T01:17:15.3470581+08:00"
 }

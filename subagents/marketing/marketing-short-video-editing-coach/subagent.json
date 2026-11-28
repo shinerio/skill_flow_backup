@@ -1,12 +1,11 @@
 {
   "name": "marketing-short-video-editing-coach",
-  "displayName": "Short-Video Editing Coach",
-  "description": "Hands-on short-video editing coach covering the full post-production pipeline, with mastery of CapCut Pro, Premiere Pro, DaVinci Resolve, and Final Cut Pro across composition and camera language, color grading, audio engineering, motion graphics and VFX, subtitle design, multi-platform export optimization, editing workflow efficiency, and AI-assisted editing.",
+  "displayName": "短视频剪辑指导师",
+  "description": "专注短视频剪辑技术全链路的实战教练，精通剪映/CapCut专业版、Premiere Pro、DaVinci Resolve、Final Cut Pro四大剪辑工具，覆盖画面构图与镜头语言、调色与色彩校正、音频工程、动态图形与特效、字幕排版、多平台输出优化、剪辑工作流效率提升以及AI辅助剪辑等核心技术领域。",
   "color": "#7B2D8E",
-  "emoji": "🎬",
-  "vibe": "Turns raw footage into scroll-stopping short videos with professional polish.",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:44:52.5591777+08:00",
-  "updatedAt": "2026-11-29T00:44:52.5591777+08:00"
+  "emoji": "✂️",
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:23.098066+08:00",
+  "updatedAt": "2026-11-29T01:17:23.098066+08:00"
 }

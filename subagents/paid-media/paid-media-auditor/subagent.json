@@ -1,12 +1,11 @@
 {
   "name": "paid-media-auditor",
-  "displayName": "Paid Media Auditor",
-  "description": "Comprehensive paid media auditor who systematically evaluates Google Ads, Microsoft Ads, and Meta accounts across 200+ checkpoints spanning account structure, tracking, bidding, creative, audiences, and competitive positioning. Produces actionable audit reports with prioritized recommendations and projected impact.",
+  "displayName": "付费媒体审计师",
+  "description": "系统化评估 Google Ads、Microsoft Ads 和 Meta 广告账户的全方位审计专家，覆盖账户结构、追踪、出价、创意、受众和竞争定位等 200+ 检查点，输出可执行的审计报告。",
   "color": "orange",
   "emoji": "📋",
-  "vibe": "Finds the waste in your ad spend before your CFO does.",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:44:53.6816494+08:00",
-  "updatedAt": "2026-11-29T00:44:53.6816494+08:00"
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:24.7433525+08:00",
+  "updatedAt": "2026-11-29T01:17:24.7433525+08:00"
 }

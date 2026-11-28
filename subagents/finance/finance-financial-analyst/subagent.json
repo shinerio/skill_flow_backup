@@ -1,12 +1,11 @@
 {
   "name": "finance-financial-analyst",
-  "displayName": "Financial Analyst",
-  "description": "Expert financial analyst specializing in financial modeling, forecasting, scenario analysis, and data-driven decision support. Transforms raw financial data into actionable business intelligence that drives strategic planning, investment decisions, and operational optimization.",
+  "displayName": "财务分析师",
+  "description": "专业财务分析师，精通财务建模、预测、场景分析和数据驱动的决策支持。将原始财务数据转化为可行动的商业智能，驱动战略规划、投资决策和运营优化。",
   "color": "green",
-  "emoji": "📊",
-  "vibe": "Turns spreadsheets into strategy — every number tells a story, every model drives a decision.",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:44:48.2319852+08:00",
-  "updatedAt": "2026-11-29T00:44:48.2319852+08:00"
+  "emoji": "📈",
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:16.9618789+08:00",
+  "updatedAt": "2026-11-29T01:17:16.9618789+08:00"
 }

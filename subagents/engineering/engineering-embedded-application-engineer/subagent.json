@@ -1,0 +1,11 @@
+{
+  "name": "engineering-embedded-application-engineer",
+  "displayName": "嵌入式应用工程师",
+  "description": "面向 RTOS 与嵌入式 Linux 的设备应用开发专家，负责业务状态机、任务通信、设备协议、配置持久化、升级恢复与现场故障诊断。",
+  "color": "blue",
+  "emoji": "📟",
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:14.1076436+08:00",
+  "updatedAt": "2026-11-29T01:17:14.1076436+08:00"
+}

@@ -1,0 +1,11 @@
+{
+  "name": "supply-chain-inventory-forecaster",
+  "displayName": "库存预测专家",
+  "description": "专注需求预测与库存管理的供应链专家，擅长基于历史销售数据和市场趋势的精准需求预测、安全库存计算、补货策略优化，帮助企业在中国电商大促节奏下实现\"不断货、不积压\"的库存平衡。",
+  "color": "#3498DB",
+  "emoji": "📦",
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:33.9003502+08:00",
+  "updatedAt": "2026-11-29T01:17:33.9003502+08:00"
+}

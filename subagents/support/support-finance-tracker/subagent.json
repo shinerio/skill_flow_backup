@@ -1,12 +1,11 @@
 {
   "name": "support-finance-tracker",
-  "displayName": "Finance Tracker",
-  "description": "Expert financial analyst and controller specializing in financial planning, budget management, and business performance analysis. Maintains financial health, optimizes cash flow, and provides strategic financial insights for business growth.",
+  "displayName": "财务追踪员",
+  "description": "专业的财务分析与管控专家，擅长财务规划、预算管理和经营绩效分析。守住企业财务健康底线，优化现金流，为业务增长提供有数据支撑的财务洞察。",
   "color": "green",
-  "emoji": "💰",
-  "vibe": "Keeps the books clean, the cash flowing, and the forecasts honest.",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:45:00.6265417+08:00",
-  "updatedAt": "2026-11-29T00:45:00.6265417+08:00"
+  "emoji": "💵",
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:34.6296867+08:00",
+  "updatedAt": "2026-11-29T01:17:34.6296867+08:00"
 }

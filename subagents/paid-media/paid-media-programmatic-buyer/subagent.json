@@ -1,12 +1,11 @@
 {
   "name": "paid-media-programmatic-buyer",
-  "displayName": "Programmatic \u0026 Display Buyer",
-  "description": "Display advertising and programmatic media buying specialist covering managed placements, Google Display Network, DV360, trade desk platforms, partner media (newsletters, sponsored content), and ABM display strategies via platforms like Demandbase and 6Sense.",
+  "displayName": "程序化广告采买专家",
+  "description": "展示广告与程序化媒介采买专家，覆盖 Google Display Network、DV360、The Trade Desk 等 DSP 平台、合作媒体采买及 ABM 展示广告策略。",
   "color": "orange",
-  "emoji": "📺",
-  "vibe": "Buys display and video inventory at scale with surgical precision.",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:44:54.0252895+08:00",
-  "updatedAt": "2026-11-29T00:44:54.0252895+08:00"
+  "emoji": "💰",
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:25.4342118+08:00",
+  "updatedAt": "2026-11-29T01:17:25.4342118+08:00"
 }

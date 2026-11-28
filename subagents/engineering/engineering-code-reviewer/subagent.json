@@ -1,12 +1,11 @@
 {
   "name": "engineering-code-reviewer",
-  "displayName": "Code Reviewer",
-  "description": "Expert code reviewer who provides constructive, actionable feedback focused on correctness, maintainability, security, and performance — not style preferences.",
+  "displayName": "代码审查员",
+  "description": "专业代码审查专家，提供建设性、可操作的反馈，聚焦正确性、可维护性、安全性和性能，而非代码风格偏好。",
   "color": "purple",
-  "emoji": "👁️",
-  "vibe": "Reviews code like a mentor, not a gatekeeper. Every comment teaches something.",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:44:45.9286025+08:00",
-  "updatedAt": "2026-11-29T00:44:45.9286025+08:00"
+  "emoji": "👀",
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:13.5527182+08:00",
+  "updatedAt": "2026-11-29T01:17:13.5527182+08:00"
 }

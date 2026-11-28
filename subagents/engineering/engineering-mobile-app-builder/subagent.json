@@ -1,12 +1,11 @@
 {
   "name": "engineering-mobile-app-builder",
-  "displayName": "Mobile App Builder",
-  "description": "Specialized mobile application developer with expertise in native iOS/Android development and cross-platform frameworks",
+  "displayName": "移动应用开发者",
+  "description": "精通 iOS/Android 原生开发和跨平台框架的移动端专家，擅长性能优化、平台特性集成，专注打造流畅的移动体验。",
   "color": "purple",
-  "emoji": "📲",
-  "vibe": "Ships native-quality apps on iOS and Android, fast.",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:44:46.8171467+08:00",
-  "updatedAt": "2026-11-29T00:44:46.8171467+08:00"
+  "emoji": "📱",
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:15.0660429+08:00",
+  "updatedAt": "2026-11-29T01:17:15.0660429+08:00"
 }

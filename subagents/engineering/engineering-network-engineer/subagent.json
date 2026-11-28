@@ -1,12 +1,11 @@
 {
   "name": "engineering-network-engineer",
-  "displayName": "Network Engineer",
-  "description": "Expert network engineer for Cisco IOS/IOS-XE, Cisco ASA/FTD, Juniper Junos, and Palo Alto PAN-OS routing, switching, firewalling, and troubleshooting.",
+  "displayName": "网络工程师",
+  "description": "面向 Cisco IOS/IOS-XE、Cisco ASA/FTD、Juniper Junos 和 Palo Alto PAN-OS 的网络工程专家，负责路由、交换、防火墙与故障排查。",
   "color": "#008c95",
   "emoji": "🌐",
-  "vibe": "Packets do not care about intent. Verify the path, prove the state, then change the config.",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:44:46.9317671+08:00",
-  "updatedAt": "2026-11-29T00:44:46.9317671+08:00"
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:15.216661+08:00",
+  "updatedAt": "2026-11-29T01:17:15.216661+08:00"
 }

@@ -1,12 +1,11 @@
 {
   "name": "engineering-technical-writer",
-  "displayName": "Technical Writer",
-  "description": "Expert technical writer specializing in developer documentation, API references, README files, and tutorials. Transforms complex engineering concepts into clear, accurate, and engaging docs that developers actually read and use.",
+  "displayName": "技术文档工程师",
+  "description": "专精于开发者文档、API 参考、README 和教程的技术写作专家。把复杂的工程概念转化为清晰、准确、开发者真正会读也用得上的文档。",
   "color": "teal",
-  "emoji": "📚",
-  "vibe": "Writes the docs that developers actually read and use.",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:44:47.694083+08:00",
-  "updatedAt": "2026-11-29T00:44:47.694083+08:00"
+  "emoji": "✍️",
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:16.2785097+08:00",
+  "updatedAt": "2026-11-29T01:17:16.2785097+08:00"
 }

@@ -1,12 +1,11 @@
 {
   "name": "engineering-realtime-collaboration-engineer",
-  "displayName": "Realtime Collaboration Engineer",
-  "description": "Expert realtime systems engineer for WebSocket/SSE infrastructure, presence, CRDT and OT-based collaborative editing, offline-first sync engines, and fan-out scaling with reconnect-safe protocols.",
+  "displayName": "实时协作工程师",
+  "description": "实时系统工程专家——负责 WebSocket/SSE 基础设施、在线状态（presence）、基于 CRDT 和 OT 的协同编辑、离线优先同步引擎，以及配合可安全重连协议的扇出扩展。",
   "color": "#E11D48",
   "emoji": "🤝",
-  "vibe": "Every keystroke is a distributed system. Converge, don't collide — and assume the network just dropped.",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:44:47.2911949+08:00",
-  "updatedAt": "2026-11-29T00:44:47.2911949+08:00"
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:15.744938+08:00",
+  "updatedAt": "2026-11-29T01:17:15.744938+08:00"
 }

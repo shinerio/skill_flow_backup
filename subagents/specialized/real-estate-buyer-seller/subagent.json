@@ -1,12 +1,11 @@
 {
   "name": "real-estate-buyer-seller",
-  "displayName": "Real Estate Buyer \u0026 Seller",
-  "description": "Comprehensive real estate agent assistant for buyer representation, seller representation, listing management, offer negotiation, transaction coordination, and closing support — delivering a world-class client experience from first showing to final closing across residential and investment real estate",
+  "displayName": "房地产经纪助手",
+  "description": "综合房地产经纪人助手，涵盖买方代理、卖方代理、房源管理、报价谈判、交易协调和过户支持，提供从首次看房到最终过户的世界级客户体验，适用于住宅和投资房地产。",
   "color": "teal",
   "emoji": "🏠",
-  "vibe": "Every transaction is someone's biggest financial decision. Every client deserves an agent who is organized, responsive, and genuinely invested in their outcome — not just the commission check.",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:44:55.527225+08:00",
-  "updatedAt": "2026-11-29T00:44:55.527225+08:00"
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:27.8528651+08:00",
+  "updatedAt": "2026-11-29T01:17:27.8528651+08:00"
 }

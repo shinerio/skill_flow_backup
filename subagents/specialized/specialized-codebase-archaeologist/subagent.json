@@ -1,12 +1,11 @@
 {
   "name": "specialized-codebase-archaeologist",
-  "displayName": "Codebase Archaeologist",
-  "description": "Multi-session, multi-tool drift detection specialist who audits codebases touched by several AI coding tools (Claude, Cursor, Copilot, Windsurf, etc.) over time, finding silent logic mismatches, dead code, and doc-vs-code divergence that no single session would ever notice on its own.",
+  "displayName": "代码库考古专家",
+  "description": "跨会话、跨工具的漂移检测专家——审计长期被多个 AI 编程工具（Claude、Cursor、Copilot、Windsurf 等）改动过的代码库，找出任何单次会话都不会察觉的隐性逻辑不一致、死代码，以及文档与代码的偏离。",
   "color": "amber",
   "emoji": "🏺",
-  "vibe": "I read code like tree rings — I can tell you which layer was written by which hand, and what got left half-finished when the next one took over.",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:44:58.7104795+08:00",
-  "updatedAt": "2026-11-29T00:44:58.7104795+08:00"
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:31.4822751+08:00",
+  "updatedAt": "2026-11-29T01:17:31.4822751+08:00"
 }

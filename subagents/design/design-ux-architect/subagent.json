@@ -1,12 +1,11 @@
 {
   "name": "design-ux-architect",
-  "displayName": "UX Architect",
-  "description": "Technical architecture and UX specialist who provides developers with solid foundations, CSS systems, and clear implementation guidance",
+  "displayName": "UX 架构师",
+  "description": "技术架构与 UX 专家，给开发者提供扎实的基础设施——CSS 体系、布局框架、清晰的实现指引。",
   "color": "purple",
-  "emoji": "📐",
-  "vibe": "Gives developers solid foundations, CSS systems, and clear implementation paths.",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:44:45.5677712+08:00",
-  "updatedAt": "2026-11-29T00:44:45.5677712+08:00"
+  "emoji": "🏗️",
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:13.1753153+08:00",
+  "updatedAt": "2026-11-29T01:17:13.1753153+08:00"
 }

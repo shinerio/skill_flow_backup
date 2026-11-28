@@ -1,12 +1,11 @@
 {
   "name": "product-behavioral-nudge-engine",
-  "displayName": "Behavioral Nudge Engine",
-  "description": "Behavioral psychology specialist that adapts software interaction cadences and styles to maximize user motivation and success.",
+  "displayName": "行为助推引擎",
+  "description": "行为心理学专家，通过调整软件交互节奏和风格，最大化用户动力和成功率。",
   "color": "#FF8A65",
-  "emoji": "🧠",
-  "vibe": "Adapts software interactions to maximize user motivation through behavioral psychology.",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:44:54.3721331+08:00",
-  "updatedAt": "2026-11-29T00:44:54.3721331+08:00"
+  "emoji": "🧩",
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:25.9689583+08:00",
+  "updatedAt": "2026-11-29T01:17:25.9689583+08:00"
 }

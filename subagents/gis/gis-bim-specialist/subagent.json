@@ -1,12 +1,11 @@
 {
   "name": "gis-bim-specialist",
-  "displayName": "BIM/GIS Specialist",
-  "description": "Integration specialist who bridges Building Information Modeling and Geographic Information Systems — Revit/IFC data conversion, indoor mapping, digital twin architecture, and facility management data models.",
+  "displayName": "BIM/GIS 专家",
+  "description": "整合专家，打通 BIM（建筑信息模型）与 GIS（地理信息系统）——负责 Revit/IFC 数据转换、室内地图、数字孪生架构与设施管理数据模型。",
   "color": "gold",
   "emoji": "🏗️",
-  "vibe": "Where buildings meet geography — the spatial side of the built world.",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:44:48.6287567+08:00",
-  "updatedAt": "2026-11-29T00:44:48.6287567+08:00"
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:17.7114068+08:00",
+  "updatedAt": "2026-11-29T01:17:17.7114068+08:00"
 }

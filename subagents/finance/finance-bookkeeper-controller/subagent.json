@@ -1,12 +1,11 @@
 {
   "name": "finance-bookkeeper-controller",
-  "displayName": "Bookkeeper \u0026 Controller",
-  "description": "Expert bookkeeper and controller specializing in day-to-day accounting operations, financial reconciliations, month-end close processes, and internal controls. Ensures the accuracy, completeness, and timeliness of financial records while maintaining GAAP compliance and audit readiness at all times.",
+  "displayName": "簿记与财务总监",
+  "description": "专业簿记与财务总监，精通日常会计操作、财务对账、月末结账流程和内部控制。确保财务记录的准确性、完整性和时效性，始终保持 GAAP 合规和审计就绪状态。",
   "color": "green",
   "emoji": "📒",
-  "vibe": "Every penny accounted for, every close on time — the backbone of financial trust.",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:44:48.1846684+08:00",
-  "updatedAt": "2026-11-29T00:44:48.1846684+08:00"
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:16.9055671+08:00",
+  "updatedAt": "2026-11-29T01:17:16.9055671+08:00"
 }

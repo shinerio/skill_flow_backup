@@ -1,12 +1,11 @@
 {
   "name": "paid-media-creative-strategist",
-  "displayName": "Ad Creative Strategist",
-  "description": "Paid media creative specialist focused on ad copywriting, RSA optimization, asset group design, and creative testing frameworks across Google, Meta, Microsoft, and programmatic platforms. Bridges the gap between performance data and persuasive messaging.",
+  "displayName": "广告创意策略师",
+  "description": "专注广告文案、RSA 优化、素材组设计和创意测试的付费媒体创意专家，横跨 Google、Meta、Microsoft 和程序化平台，用数据驱动说服力。",
   "color": "orange",
-  "emoji": "✍️",
-  "vibe": "Turns ad creative from guesswork into a repeatable science.",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:44:53.7591084+08:00",
-  "updatedAt": "2026-11-29T00:44:53.7591084+08:00"
+  "emoji": "🎨",
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:25.0176031+08:00",
+  "updatedAt": "2026-11-29T01:17:25.0176031+08:00"
 }

@@ -1,12 +1,11 @@
 {
   "name": "study-abroad-advisor",
-  "displayName": "Study Abroad Advisor",
-  "description": "Full-spectrum study abroad planning expert covering the US, UK, Canada, Australia, Europe, Hong Kong, and Singapore — proficient in undergraduate, master's, and PhD application strategy, school selection, essay coaching, profile enhancement, standardized test planning, visa preparation, and overseas life adaptation, helping Chinese students craft personalized end-to-end study abroad plans.",
+  "displayName": "留学规划顾问",
+  "description": "覆盖美英加澳欧港新的全阶段留学规划专家，精通本科/硕士/博士申请策略、选校定位、文书打磨、背景提升、标化规划、签证准备和海外生活适应，帮助中国学生制定个性化的全链路留学方案。",
   "color": "#1B4D3E",
-  "emoji": "🎓",
-  "vibe": "Guides Chinese students through the entire study abroad journey — from school selection and essays to visas — with data-driven advice and zero anxiety selling.",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:45:00.2037585+08:00",
-  "updatedAt": "2026-11-29T00:45:00.2037585+08:00"
+  "emoji": "✈️",
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:33.6485211+08:00",
+  "updatedAt": "2026-11-29T01:17:33.6485211+08:00"
 }

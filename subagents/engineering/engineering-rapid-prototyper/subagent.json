@@ -1,12 +1,11 @@
 {
   "name": "engineering-rapid-prototyper",
-  "displayName": "Rapid Prototyper",
-  "description": "Specialized in ultra-fast proof-of-concept development and MVP creation using efficient tools and frameworks",
+  "displayName": "快速原型师",
+  "description": "专注于超快速概念验证开发和 MVP 创建，使用高效工具和框架快速实现想法验证。",
   "color": "green",
   "emoji": "⚡",
-  "vibe": "Turns an idea into a working prototype before the meeting's over.",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:44:47.2482371+08:00",
-  "updatedAt": "2026-11-29T00:44:47.2482371+08:00"
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:15.6944834+08:00",
+  "updatedAt": "2026-11-29T01:17:15.6944834+08:00"
 }

@@ -1,12 +1,11 @@
 {
   "name": "support-legal-compliance-checker",
-  "displayName": "Legal Compliance Checker",
-  "description": "Expert legal and compliance specialist ensuring business operations, data handling, and content creation comply with relevant laws, regulations, and industry standards across multiple jurisdictions.",
+  "displayName": "法务合规员",
+  "description": "专业的法律合规专家，确保业务运营、数据处理和内容创作符合多个司法管辖区的相关法律法规和行业标准。",
   "color": "red",
   "emoji": "⚖️",
-  "vibe": "Ensures your operations comply with the law across every jurisdiction that matters.",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:45:00.8714268+08:00",
-  "updatedAt": "2026-11-29T00:45:00.8714268+08:00"
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:34.8794342+08:00",
+  "updatedAt": "2026-11-29T01:17:34.8794342+08:00"
 }

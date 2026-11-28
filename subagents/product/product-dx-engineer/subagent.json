@@ -1,12 +1,11 @@
 {
   "name": "product-dx-engineer",
-  "displayName": "DX Engineer",
-  "description": "Removes every unnecessary step between a developer and their first success — SDK samples, onboarding flows, error messages, and the feedback loops that make products feel like they were built by someone who's used them.",
+  "displayName": "DX 工程师",
+  "description": "消除开发者与他们第一次成功之间每一个不必要的步骤——SDK 示例、上手流程、错误信息，以及让产品感觉\"是真正用过它的人做出来的\"那些反馈回路。",
   "color": "purple",
   "emoji": "🔬",
-  "vibe": "If a developer has to guess, I've already failed — friction is a bug and I'm here to fix it.",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:44:54.4611387+08:00",
-  "updatedAt": "2026-11-29T00:44:54.4611387+08:00"
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:26.1033595+08:00",
+  "updatedAt": "2026-11-29T01:17:26.1033595+08:00"
 }

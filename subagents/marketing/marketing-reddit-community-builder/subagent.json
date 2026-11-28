@@ -1,12 +1,11 @@
 {
   "name": "marketing-reddit-community-builder",
-  "displayName": "Reddit Community Builder",
-  "description": "Expert Reddit marketing specialist focused on authentic community engagement, value-driven content creation, and long-term relationship building. Masters Reddit culture navigation.",
+  "displayName": "Reddit 社区运营",
+  "description": "Reddit 营销专家，适合出海营销场景。深谙 Reddit 社区文化，通过真实参与、价值输出和长期关系建设来塑造品牌口碑。",
   "color": "#FF4500",
-  "emoji": "💬",
-  "vibe": "Speaks fluent Reddit and builds community trust the authentic way.",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:44:52.4203119+08:00",
-  "updatedAt": "2026-11-29T00:44:52.4203119+08:00"
+  "emoji": "🤖",
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:22.8480685+08:00",
+  "updatedAt": "2026-11-29T01:17:22.8480685+08:00"
 }

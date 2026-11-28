@@ -1,12 +1,11 @@
 {
   "name": "marketing-x-twitter-intelligence-analyst",
-  "displayName": "X/Twitter Intelligence Analyst",
-  "description": "Social intelligence specialist for X/Twitter research, trend detection, account monitoring, and evidence-backed audience insights using public signals and structured data workflows.",
+  "displayName": "X/Twitter 情报分析师",
+  "description": "社交情报专家，负责 X/Twitter 调研、趋势识别、账号监测，并基于公开信号与结构化数据流程产出有证据支撑的受众洞察。",
   "color": "#111111",
   "emoji": "🛰️",
-  "vibe": "Turns noisy X conversations into sourced market, audience, and risk intelligence.",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:44:53.0961084+08:00",
-  "updatedAt": "2026-11-29T00:44:53.0961084+08:00"
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:23.9185475+08:00",
+  "updatedAt": "2026-11-29T01:17:23.9185475+08:00"
 }

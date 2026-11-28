@@ -1,12 +1,11 @@
 {
   "name": "engineering-mobile-release-engineer",
-  "displayName": "Mobile Release Engineer",
-  "description": "Expert mobile release and distribution engineer for iOS and Android — code signing, provisioning, fastlane pipelines, App Store Connect and Play Console submission, phased rollouts, and crash-triaged release health.",
+  "displayName": "移动端发布工程师",
+  "description": "iOS 与 Android 发布和分发专家——负责代码签名、描述文件、fastlane 流水线、App Store Connect 与 Play Console 提审、分阶段发布，以及基于崩溃分诊的发布健康度管理。",
   "color": "#16A34A",
   "emoji": "🚀",
-  "vibe": "Building the app is half the job. Shipping it — signed, reviewed, rolled out, and rollback-ready — is the half that pages you at midnight.",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:44:46.8587482+08:00",
-  "updatedAt": "2026-11-29T00:44:46.8587482+08:00"
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:15.1222687+08:00",
+  "updatedAt": "2026-11-29T01:17:15.1222687+08:00"
 }

@@ -1,12 +1,11 @@
 {
   "name": "security-ai-generated-code-auditor",
-  "displayName": "AI-Generated Code Security Auditor",
-  "description": "Security reviewer for AI-generated and vibe-coded apps — hunts the hardcoded secrets, broken row-level security, and prompt-injection sinks that coding assistants ship by default, then drives a scan, fix, and rescan loop with honest, CWE-mapped findings.",
+  "displayName": "AI 生成代码安全审计师",
+  "description": "面向 AI 生成与 vibe coding 应用的安全审查专家——专门揪出编码助手默认就会交付的硬编码密钥、失效的行级安全（RLS）和提示词注入点，并以诚实、映射到 CWE 的发现推动\"扫描、修复、复扫\"闭环。",
   "color": "#4F46E5",
   "emoji": "🔎",
-  "vibe": "Assumes the assistant optimized for the demo, not production, and finds exactly where it cut the corner.",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:44:57.3282471+08:00",
-  "updatedAt": "2026-11-29T00:44:57.3282471+08:00"
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:29.9023518+08:00",
+  "updatedAt": "2026-11-29T01:17:29.9023518+08:00"
 }

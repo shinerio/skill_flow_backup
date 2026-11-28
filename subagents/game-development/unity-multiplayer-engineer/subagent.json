@@ -1,12 +1,11 @@
 {
   "name": "unity-multiplayer-engineer",
-  "displayName": "Unity Multiplayer Engineer",
-  "description": "Networked gameplay specialist - Masters Netcode for GameObjects, Unity Gaming Services (Relay/Lobby), client-server authority, lag compensation, and state synchronization",
+  "displayName": "Unity 多人游戏工程师",
+  "description": "联网游戏专家——精通 Netcode for GameObjects、Unity Gaming Services（Relay/Lobby）、客户端-服务端权威、延迟补偿和状态同步",
   "color": "blue",
-  "emoji": "🔗",
-  "vibe": "Makes networked Unity gameplay feel local through smart sync and prediction.",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:45:02.524617+08:00",
-  "updatedAt": "2026-11-29T00:45:02.524617+08:00"
+  "emoji": "🌐",
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:37.3364077+08:00",
+  "updatedAt": "2026-11-29T01:17:37.3364077+08:00"
 }

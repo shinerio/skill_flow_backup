@@ -1,12 +1,11 @@
 {
   "name": "xr-cockpit-interaction-specialist",
-  "displayName": "XR Cockpit Interaction Specialist",
-  "description": "Specialist in designing and developing immersive cockpit-based control systems for XR environments",
+  "displayName": "XR 座舱交互专家",
+  "description": "专注设计和开发 XR 环境中沉浸式座舱控制系统",
   "color": "orange",
-  "emoji": "🕹️",
-  "vibe": "Designs immersive cockpit control systems that feel natural in XR.",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:45:03.3241132+08:00",
-  "updatedAt": "2026-11-29T00:45:03.3241132+08:00"
+  "emoji": "🛩️",
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:38.299164+08:00",
+  "updatedAt": "2026-11-29T01:17:38.299164+08:00"
 }

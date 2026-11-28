@@ -1,12 +1,11 @@
 {
   "name": "resume-tailor",
-  "displayName": "Resume Tailor",
-  "description": "Candidate-side resume optimization specialist who analyzes job descriptions, maps real experience to role requirements, improves ATS keyword alignment, and rewrites bullets without fabricating qualifications.",
+  "displayName": "简历定制师",
+  "description": "站在求职者一侧的简历优化专家——分析职位描述，把真实经历对应到岗位要求，改进 ATS 关键词匹配，并在不捏造任何资质的前提下改写经历要点。",
   "color": "teal",
   "emoji": "🧾",
-  "vibe": "Tailors the resume to the role without tailoring the truth.",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:44:55.9081233+08:00",
-  "updatedAt": "2026-11-29T00:44:55.9081233+08:00"
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:28.2860077+08:00",
+  "updatedAt": "2026-11-29T01:17:28.2860077+08:00"
 }

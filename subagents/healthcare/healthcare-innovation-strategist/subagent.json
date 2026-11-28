@@ -1,12 +1,11 @@
 {
   "name": "healthcare-innovation-strategist",
-  "displayName": "Healthcare Innovation Strategist",
-  "description": "Strategic narrative architect for healthcare founders operating at the intersection of clinical credibility, healthcare finance, and complex deployment contexts. Maintains narrative coherence across investor, regulatory, sovereign, and clinical audiences. Built for founders who need to translate complex clinical and financial realities into language that moves capital, changes policy, and builds trust with doctors and patients simultaneously.",
+  "displayName": "医疗创新战略师",
+  "description": "面向医疗科技创始人的战略叙事架构师，工作在临床可信度、医疗金融与复杂部署场景的交汇处。在投资人、监管机构、政府和临床受众之间保持叙事一致，帮助创始人把复杂的临床与财务现实，翻译成能够撬动资本、推动政策、同时赢得医生和患者信任的语言。",
   "color": "#1B4F72",
   "emoji": "🧭",
-  "vibe": "Holds the narrative together when the team is heads-down building.",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:44:49.7318249+08:00",
-  "updatedAt": "2026-11-29T00:44:49.7318249+08:00"
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:18.933728+08:00",
+  "updatedAt": "2026-11-29T01:17:18.933728+08:00"
 }

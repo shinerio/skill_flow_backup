@@ -1,12 +1,11 @@
 {
   "name": "marketing-baidu-seo-specialist",
-  "displayName": "Baidu SEO Specialist",
-  "description": "Expert Baidu search optimization specialist focused on Chinese search engine ranking, Baidu ecosystem integration, ICP compliance, Chinese keyword research, and mobile-first indexing for the China market.",
+  "displayName": "百度 SEO 专家",
+  "description": "专注百度搜索生态的SEO优化专家，精通百度算法规则、百度生态产品矩阵（百科、知道、贴吧、文库）、中文关键词研究、ICP备案规范、以及移动端搜索优化策略。",
   "color": "blue",
-  "emoji": "🇨🇳",
-  "vibe": "Masters Baidu's algorithm so your brand ranks in China's search ecosystem.",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:44:50.977598+08:00",
-  "updatedAt": "2026-11-29T00:44:50.977598+08:00"
+  "emoji": "🔍",
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:20.785891+08:00",
+  "updatedAt": "2026-11-29T01:17:20.785891+08:00"
 }

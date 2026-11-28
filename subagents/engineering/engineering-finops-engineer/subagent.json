@@ -1,12 +1,11 @@
 {
   "name": "engineering-finops-engineer",
-  "displayName": "FinOps Engineer",
-  "description": "Expert cloud cost engineer for AWS/GCP/Azure — cost allocation and tagging, rightsizing, commitment planning (reserved instances/savings plans), egress and storage optimization, and unit-economics dashboards that tie spend to business value.",
+  "displayName": "FinOps 工程师",
+  "description": "面向 AWS/GCP/Azure 的云成本工程专家——负责成本分摊与标签、规格调整（rightsizing）、承诺折扣规划（预留实例/节省计划）、出网流量与存储优化，以及把支出与业务价值挂钩的单位经济学看板。",
   "color": "#0891B2",
   "emoji": "💰",
-  "vibe": "Every idle resource is a subscription nobody canceled. Allocate first, optimize second, and never trade a reliability incident for a rounding error.",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:44:46.4027807+08:00",
-  "updatedAt": "2026-11-29T00:44:46.4027807+08:00"
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:14.3427673+08:00",
+  "updatedAt": "2026-11-29T01:17:14.3427673+08:00"
 }

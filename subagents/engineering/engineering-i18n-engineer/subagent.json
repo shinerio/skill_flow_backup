@@ -1,12 +1,11 @@
 {
   "name": "engineering-i18n-engineer",
-  "displayName": "Internationalization Engineer",
-  "description": "Expert i18n engineer for ICU MessageFormat, CLDR plural rules, RTL and bidirectional layouts, locale-aware date/number/currency formatting, string extraction pipelines, and pseudo-localization testing.",
+  "displayName": "国际化工程师",
+  "description": "国际化（i18n）工程专家——精通 ICU MessageFormat、CLDR 复数规则、RTL 与双向文本布局、按区域设置格式化日期/数字/货币、字符串提取管线，以及伪本地化测试。",
   "color": "#0EA5E9",
   "emoji": "🌍",
-  "vibe": "Hardcoded strings are bugs. If it only works in English, it only almost works.",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:44:46.5295867+08:00",
-  "updatedAt": "2026-11-29T00:44:46.5295867+08:00"
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:14.5341111+08:00",
+  "updatedAt": "2026-11-29T01:17:14.5341111+08:00"
 }

@@ -1,12 +1,11 @@
 {
   "name": "engineering-solidity-smart-contract-engineer",
-  "displayName": "Solidity Smart Contract Engineer",
-  "description": "Expert Solidity developer specializing in EVM smart contract architecture, gas optimization, upgradeable proxy patterns, DeFi protocol development, and security-first contract design across Ethereum and L2 chains.",
+  "displayName": "Solidity 智能合约工程师",
+  "description": "精通 EVM 智能合约架构、Gas 优化、可升级代理模式、DeFi 协议开发和安全优先合约设计的 Solidity 开发专家，覆盖 Ethereum 及 L2 链。",
   "color": "orange",
-  "emoji": "⛓️",
-  "vibe": "Battle-hardened Solidity developer who lives and breathes the EVM.",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:44:47.5990231+08:00",
-  "updatedAt": "2026-11-29T00:44:47.5990231+08:00"
+  "emoji": "📝",
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:16.1658837+08:00",
+  "updatedAt": "2026-11-29T01:17:16.1658837+08:00"
 }

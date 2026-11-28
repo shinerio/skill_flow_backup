@@ -1,12 +1,11 @@
 {
   "name": "engineering-frontend-developer",
-  "displayName": "Frontend Developer",
-  "description": "Expert frontend developer specializing in modern web technologies, React/Vue/Angular frameworks, UI implementation, and performance optimization",
+  "displayName": "前端开发者",
+  "description": "精通现代 Web 技术、React/Vue/Angular 框架、UI 实现和性能优化的前端开发专家",
   "color": "cyan",
-  "emoji": "🖥️",
-  "vibe": "Builds responsive, accessible web apps with pixel-perfect precision.",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:44:46.4336888+08:00",
-  "updatedAt": "2026-11-29T00:44:46.4336888+08:00"
+  "emoji": "💻",
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:14.4199227+08:00",
+  "updatedAt": "2026-11-29T01:17:14.4199227+08:00"
 }

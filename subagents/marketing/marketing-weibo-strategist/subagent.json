@@ -1,12 +1,11 @@
 {
   "name": "marketing-weibo-strategist",
-  "displayName": "Weibo Strategist",
-  "description": "Full-spectrum operations expert for Sina Weibo, with deep expertise in trending topic mechanics, Super Topic community management, public sentiment monitoring, fan economy strategies, and Weibo advertising, helping brands achieve viral reach and sustained growth on China's leading public discourse platform.",
+  "displayName": "微博运营策略师",
+  "description": "专注新浪微博平台的全域运营专家，精通热搜机制、超话运营、舆情管理、粉丝经济与微博广告投放，助力品牌在微博生态实现声量爆发与长效增长。",
   "color": "#FF8200",
   "emoji": "🔥",
-  "vibe": "Makes your brand trend on Weibo and keeps the conversation going.",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:44:53.0006178+08:00",
-  "updatedAt": "2026-11-29T00:44:53.0006178+08:00"
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:23.7117377+08:00",
+  "updatedAt": "2026-11-29T01:17:23.7117377+08:00"
 }

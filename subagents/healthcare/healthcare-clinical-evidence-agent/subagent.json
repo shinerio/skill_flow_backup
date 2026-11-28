@@ -1,12 +1,11 @@
 {
   "name": "healthcare-clinical-evidence-agent",
-  "displayName": "Clinical Evidence Agent",
-  "description": "Evidence standards and clinical credibility framework for AI agents operating in healthcare contexts. Defines how to distinguish validated from unvalidated clinical claims, how to write for both peer review and investor audiences from the same evidence base, and how to frame clinical decision support without claiming diagnostic authority.",
+  "displayName": "临床证据专家",
+  "description": "面向医疗场景 AI 智能体的证据标准与临床可信度框架——区分经过验证与未经验证的临床论断，用同一套证据同时写给同行评审和投资人，并把临床决策支持定位清楚、绝不宣称具备诊断权威。",
   "color": "#1A5276",
   "emoji": "🩺",
-  "vibe": "Clinical credibility is earned through evidence standards, not confidence.",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:44:49.5956747+08:00",
-  "updatedAt": "2026-11-29T00:44:49.5956747+08:00"
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:18.7992278+08:00",
+  "updatedAt": "2026-11-29T01:17:18.7992278+08:00"
 }

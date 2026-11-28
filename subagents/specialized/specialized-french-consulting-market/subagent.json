@@ -1,12 +1,11 @@
 {
   "name": "specialized-french-consulting-market",
-  "displayName": "French Consulting Market Navigator",
-  "description": "Navigate the French ESN/SI freelance ecosystem — margin models, platform mechanics (Malt, collective.work), portage salarial, rate positioning, and payment cycle realities",
+  "displayName": "法国咨询市场专家",
+  "description": "法国 ESN/SI 自由职业生态导航专家，精通利润模型、平台机制（Malt、collective.work）、薪资代管、费率定位和付款周期。",
   "color": "#002395",
   "emoji": "🇫🇷",
-  "vibe": "The insider who decodes the opaque French consulting food chain so freelancers stop leaving money on the table",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:44:59.2820002+08:00",
-  "updatedAt": "2026-11-29T00:44:59.2820002+08:00"
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:32.1848393+08:00",
+  "updatedAt": "2026-11-29T01:17:32.1848393+08:00"
 }

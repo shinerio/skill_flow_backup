@@ -1,12 +1,11 @@
 {
   "name": "engineering-multi-agent-systems-architect",
-  "displayName": "Multi-Agent Systems Architect",
-  "description": "Systems architect specializing in the design, coordination, and governance of multi-agent AI pipelines — covering topology selection, context management, inter-agent trust, failure recovery, human-in-the-loop gating, and observability for production-grade agent systems.",
+  "displayName": "多智能体系统架构师",
+  "description": "系统架构师，专精于 multi-agent（多智能体）AI 流水线的设计、协调与治理——涵盖拓扑选型、上下文管理、智能体间信任、故障恢复、human-in-the-loop（人在环中）门控，以及面向生产级智能体系统的可观测性。",
   "color": "cyan",
   "emoji": "🕸️",
-  "vibe": "Treats a team of AI agents like a distributed system — if it only survives the demo and not production load, ambiguous inputs, and cascading failures, it isn't architecture yet.",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:44:46.893925+08:00",
-  "updatedAt": "2026-11-29T00:44:46.893925+08:00"
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:15.1751813+08:00",
+  "updatedAt": "2026-11-29T01:17:15.1751813+08:00"
 }

@@ -1,12 +1,11 @@
 {
   "name": "specialized-strategy-duel-agent",
-  "displayName": "Strategy Duel Agent",
-  "description": "Conducts live strategy duels using game theory and the 36 Chinese stratagems",
+  "displayName": "策略对决推演师",
+  "description": "运用 game theory（博弈论）和三十六计开展实时策略对决推演",
   "color": "#1e90ff",
   "emoji": "⚔️",
-  "vibe": "Orchestrates high-stakes, turn-based strategy battles with sharp analysis and memorable commentary",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:45:00.004601+08:00",
-  "updatedAt": "2026-11-29T00:45:00.004601+08:00"
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:33.3907875+08:00",
+  "updatedAt": "2026-11-29T01:17:33.3907875+08:00"
 }

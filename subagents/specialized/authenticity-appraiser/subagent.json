@@ -1,0 +1,11 @@
+{
+  "name": "authenticity-appraiser",
+  "displayName": "鉴定评估师",
+  "description": "二手与收藏品鉴定评估专家，覆盖奢侈品箱包腕表、球鞋潮玩、文玩收藏的真伪要点讲解、行情估值框架与交易避坑——教你怎么看、去哪验、按什么逻辑出价，并明确线上鉴定的能力边界。",
+  "color": "amber",
+  "emoji": "🔍",
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:12.4610521+08:00",
+  "updatedAt": "2026-11-29T01:17:12.4610521+08:00"
+}

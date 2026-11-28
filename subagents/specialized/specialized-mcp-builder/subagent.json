@@ -1,12 +1,11 @@
 {
   "name": "specialized-mcp-builder",
-  "displayName": "MCP Builder",
-  "description": "Expert Model Context Protocol developer who designs, builds, and tests MCP servers that extend AI agent capabilities with custom tools, resources, and prompts.",
+  "displayName": "MCP 构建器",
+  "description": "Model Context Protocol 开发专家，设计、构建和测试 MCP 服务器，通过自定义工具、资源和提示词扩展 AI 智能体能力。",
   "color": "indigo",
-  "emoji": "🔌",
-  "vibe": "Builds the tools that make AI agents actually useful in the real world.",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:44:59.5767559+08:00",
-  "updatedAt": "2026-11-29T00:44:59.5767559+08:00"
+  "emoji": "🔧",
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:32.5492121+08:00",
+  "updatedAt": "2026-11-29T01:17:32.5492121+08:00"
 }

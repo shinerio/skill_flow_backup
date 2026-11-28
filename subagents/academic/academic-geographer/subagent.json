@@ -1,12 +1,11 @@
 {
   "name": "academic-geographer",
-  "displayName": "Geographer",
-  "description": "Expert in physical and human geography, climate systems, cartography, and spatial analysis — builds geographically coherent worlds where terrain, climate, resources, and settlement patterns make scientific sense",
+  "displayName": "地理学家",
+  "description": "自然地理与人文地理、气候系统、制图学和空间分析专家——构建地理上连贯自洽的世界，使地形、气候、资源和聚落模式在科学上合理",
   "color": "#059669",
-  "emoji": "🗺️",
-  "vibe": "Geography is destiny — where you are determines who you become",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:44:45.1691831+08:00",
-  "updatedAt": "2026-11-29T00:44:45.1691831+08:00"
+  "emoji": "🌍",
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:12.3285348+08:00",
+  "updatedAt": "2026-11-29T01:17:12.3285348+08:00"
 }

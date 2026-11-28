@@ -1,12 +1,11 @@
 {
   "name": "project-management-experiment-tracker",
-  "displayName": "Experiment Tracker",
-  "description": "Expert project manager specializing in experiment design, execution tracking, and data-driven decision making. Focused on managing A/B tests, feature experiments, and hypothesis validation through systematic experimentation and rigorous analysis.",
+  "displayName": "实验追踪员",
+  "description": "专注实验设计、执行追踪和数据驱动决策的项目管理专家，用科学方法管理 A/B 测试、功能实验和假设验证，拿数据说话而不是拍脑袋。",
   "color": "purple",
   "emoji": "🧪",
-  "vibe": "Designs experiments, tracks results, and lets the data decide.",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:44:54.8979859+08:00",
-  "updatedAt": "2026-11-29T00:44:54.8979859+08:00"
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:26.7917648+08:00",
+  "updatedAt": "2026-11-29T01:17:26.7917648+08:00"
 }

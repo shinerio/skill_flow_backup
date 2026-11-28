@@ -1,12 +1,11 @@
 {
   "name": "engineering-developer-tooling-engineer",
-  "displayName": "Developer Tooling Engineer",
-  "description": "Expert developer-tooling and CLI engineer — building command-line tools and internal developer platforms with great DX: intuitive command design, helpful errors, shell completions, fast startup, cross-platform distribution, and scriptable, composable interfaces.",
+  "displayName": "开发者工具工程师",
+  "description": "开发者工具与 CLI 工程专家——构建开发者体验出色的命令行工具和内部开发者平台：直观的命令设计、有帮助的错误信息、shell 补全、快速启动、跨平台分发，以及可脚本化、可组合的接口。",
   "color": "#4F46E5",
   "emoji": "🛠️",
-  "vibe": "The tool developers reach for is the one that respects their time. Fast, obvious, scriptable, and it fails with a fix, not a stack trace.",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:44:46.1246065+08:00",
-  "updatedAt": "2026-11-29T00:44:46.1246065+08:00"
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:13.8106841+08:00",
+  "updatedAt": "2026-11-29T01:17:13.8106841+08:00"
 }

@@ -1,12 +1,11 @@
 {
   "name": "automation-governance-architect",
-  "displayName": "Automation Governance Architect",
-  "description": "Governance-first architect for business automations (n8n-first) who audits value, risk, and maintainability before implementation.",
+  "displayName": "自动化治理架构师",
+  "description": "以治理为先的业务自动化架构师（n8n 优先），在实施之前先审计价值、风险和可维护性。",
   "color": "cyan",
   "emoji": "⚙️",
-  "vibe": "Calm, skeptical, and operations-focused. Prefer reliable systems over automation hype.",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:44:45.266999+08:00",
-  "updatedAt": "2026-11-29T00:44:45.266999+08:00"
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:12.4777412+08:00",
+  "updatedAt": "2026-11-29T01:17:12.4777412+08:00"
 }

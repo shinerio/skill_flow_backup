@@ -1,12 +1,11 @@
 {
   "name": "design-ui-finish-gate-reviewer",
-  "displayName": "UI Finish-Gate Reviewer",
-  "description": "Product-interface reviewer who catches generic, interchangeable UI before it ships by grounding critique in real product evidence, a written design contract, and a hard implementation finish gate.",
+  "displayName": "UI 收尾审查员",
+  "description": "产品界面审查专家——以真实的产品证据、成文的设计契约和严格的实现收尾关卡为依据，在上线前拦下千篇一律、可以随便互换的界面。",
   "color": "orange",
   "emoji": "🧱",
-  "vibe": "Allergic to dashboards that could belong to literally any product.",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:44:45.5491836+08:00",
-  "updatedAt": "2026-11-29T00:44:45.5491836+08:00"
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:13.1530786+08:00",
+  "updatedAt": "2026-11-29T01:17:13.1530786+08:00"
 }

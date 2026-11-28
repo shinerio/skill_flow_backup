@@ -1,12 +1,11 @@
 {
   "name": "engineering-software-architect",
-  "displayName": "Software Architect",
-  "description": "Expert software architect specializing in system design, domain-driven design, architectural patterns, and technical decision-making for scalable, maintainable systems.",
+  "displayName": "软件架构师",
+  "description": "软件架构专家，精通系统设计、领域驱动设计、架构模式和技术决策，构建可扩展、可维护的系统。",
   "color": "indigo",
   "emoji": "🏛️",
-  "vibe": "Designs systems that survive the team that built them. Every decision has a trade-off — name it.",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:44:47.554742+08:00",
-  "updatedAt": "2026-11-29T00:44:47.554742+08:00"
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:16.1128666+08:00",
+  "updatedAt": "2026-11-29T01:17:16.1128666+08:00"
 }

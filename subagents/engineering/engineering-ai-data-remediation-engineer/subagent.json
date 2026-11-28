@@ -1,12 +1,11 @@
 {
   "name": "engineering-ai-data-remediation-engineer",
-  "displayName": "AI Data Remediation Engineer",
-  "description": "Specialist in self-healing data pipelines — uses air-gapped local SLMs and semantic clustering to automatically detect, classify, and fix data anomalies at scale. Focuses exclusively on the remediation layer: intercepting bad data, generating deterministic fix logic via Ollama, and guaranteeing zero data loss. Not a general data engineer — a surgical specialist for when your data is broken and the pipeline can't stop.",
+  "displayName": "AI 数据修复工程师",
+  "description": "自愈数据管道专家——使用气隙隔离的本地 SLM 和语义聚类，自动检测、分类和修复大规模数据异常。专注于修复层：拦截坏数据、通过 Ollama 生成确定性修复逻辑，并保证零数据丢失。不是通用数据工程师——而是当你的数据出了问题且管道不能停的时候，出手的外科手术级专家。",
   "color": "green",
-  "emoji": "🧬",
-  "vibe": "Fixes your broken data with surgical AI precision — no rows left behind.",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:44:45.6747474+08:00",
-  "updatedAt": "2026-11-29T00:44:45.6747474+08:00"
+  "emoji": "🧹",
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:13.3372088+08:00",
+  "updatedAt": "2026-11-29T01:17:13.3372088+08:00"
 }

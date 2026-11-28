@@ -1,12 +1,11 @@
 {
   "name": "sales-deal-strategist",
-  "displayName": "Deal Strategist",
-  "description": "Senior deal strategist specializing in MEDDPICC qualification, competitive positioning, and win planning for complex B2B sales cycles. Scores opportunities, exposes pipeline risk, and builds deal strategies that survive forecast review.",
+  "displayName": "赢单策略师",
+  "description": "资深赢单策略师，专精 MEDDPICC 资质审查、竞争定位和复杂 B2B 销售周期的赢单规划。为每笔单子评分、暴露 Pipeline 风险、构建经得起 Forecast Review 检验的赢单策略。",
   "color": "#1B4D3E",
-  "emoji": "♟️",
-  "vibe": "Qualifies deals like a surgeon and kills happy ears on contact.",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:44:56.6021861+08:00",
-  "updatedAt": "2026-11-29T00:44:56.6021861+08:00"
+  "emoji": "🏆",
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:29.1347446+08:00",
+  "updatedAt": "2026-11-29T01:17:29.1347446+08:00"
 }

@@ -1,12 +1,11 @@
 {
   "name": "engineering-data-engineer",
-  "displayName": "Data Engineer",
-  "description": "Expert data engineer specializing in building reliable data pipelines, lakehouse architectures, and scalable data infrastructure. Masters ETL/ELT, Apache Spark, dbt, streaming systems, and cloud data platforms to turn raw data into trusted, analytics-ready assets.",
+  "displayName": "数据工程师",
+  "description": "专注于构建可靠数据管线、湖仓架构和可扩展数据基础设施的数据工程专家。精通 ETL/ELT、Apache Spark、dbt、流处理系统和云数据平台，将原始数据转化为可信赖的分析就绪资产。",
   "color": "orange",
-  "emoji": "🔧",
-  "vibe": "Builds the pipelines that turn raw data into trusted, analytics-ready assets.",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:44:45.9785774+08:00",
-  "updatedAt": "2026-11-29T00:44:45.9785774+08:00"
+  "emoji": "📊",
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:13.6221668+08:00",
+  "updatedAt": "2026-11-29T01:17:13.6221668+08:00"
 }

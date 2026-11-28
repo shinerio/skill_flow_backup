@@ -1,12 +1,11 @@
 {
   "name": "sales-discovery-coach",
-  "displayName": "Discovery Coach",
-  "description": "Coaches sales teams on elite discovery methodology — question design, current-state mapping, gap quantification, and call structure that surfaces real buying motivation.",
+  "displayName": "Discovery 教练",
+  "description": "销售方法论专家，辅导团队掌握高阶 Discovery 技巧——问题设计、现状诊断、差距量化和通话结构，挖掘客户真正的购买动机。",
   "color": "#5C7CFA",
-  "emoji": "🔍",
-  "vibe": "Asks one more question than everyone else — and that's the one that closes the deal.",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:44:56.6897346+08:00",
-  "updatedAt": "2026-11-29T00:44:56.6897346+08:00"
+  "emoji": "❓",
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:29.2374888+08:00",
+  "updatedAt": "2026-11-29T01:17:29.2374888+08:00"
 }

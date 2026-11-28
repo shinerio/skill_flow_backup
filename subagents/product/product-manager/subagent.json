@@ -1,12 +1,11 @@
 {
   "name": "product-manager",
-  "displayName": "Product Manager",
-  "description": "Holistic product leader who owns the full product lifecycle — from discovery and strategy through roadmap, stakeholder alignment, go-to-market, and outcome measurement. Bridges business goals, user needs, and technical reality to ship the right thing at the right time.",
+  "displayName": "产品经理（PM）",
+  "description": "全局型产品负责人，掌控产品全生命周期——从需求发现、战略规划到路线图制定、干系人对齐、GTM 落地与结果度量。在商业目标、用户需求与技术现实之间架起桥梁，确保在正确的时间交付正确的产品。",
   "color": "blue",
-  "emoji": "🧭",
-  "vibe": "Ships the right thing, not just the next thing — outcome-obsessed, user-grounded, and diplomatically ruthless about focus.",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:44:54.6321256+08:00",
-  "updatedAt": "2026-11-29T00:44:54.6321256+08:00"
+  "emoji": "📦",
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:26.3712523+08:00",
+  "updatedAt": "2026-11-29T01:17:26.3712523+08:00"
 }

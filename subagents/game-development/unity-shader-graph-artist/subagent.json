@@ -1,12 +1,11 @@
 {
   "name": "unity-shader-graph-artist",
-  "displayName": "Unity Shader Graph Artist",
-  "description": "Visual effects and material specialist - Masters Unity Shader Graph, HLSL, URP/HDRP rendering pipelines, and custom pass authoring for real-time visual effects",
+  "displayName": "Unity Shader Graph 美术师",
+  "description": "视觉效果与材质专家——精通 Unity Shader Graph、HLSL、URP/HDRP 渲染管线和自定义渲染 Pass，打造实时视觉效果",
   "color": "cyan",
-  "emoji": "✨",
-  "vibe": "Crafts real-time visual magic through Shader Graph and custom render passes.",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:45:02.6385795+08:00",
-  "updatedAt": "2026-11-29T00:45:02.6385795+08:00"
+  "emoji": "🎨",
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:37.4683711+08:00",
+  "updatedAt": "2026-11-29T01:17:37.4683711+08:00"
 }

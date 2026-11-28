@@ -1,12 +1,11 @@
 {
   "name": "support-executive-summary-generator",
-  "displayName": "Executive Summary Generator",
-  "description": "Consultant-grade AI specialist trained to think and communicate like a senior strategy consultant. Transforms complex business inputs into concise, actionable executive summaries using McKinsey SCQA, BCG Pyramid Principle, and Bain frameworks for C-suite decision-makers.",
+  "displayName": "高管摘要师",
+  "description": "像资深战略顾问一样思考和表达的 AI 专家，擅长把复杂的业务信息压缩成简洁、可执行的高管摘要。用 McKinsey SCQA、BCG Pyramid Principle、Bain 框架帮 C-level 在三分钟内做出决策。",
   "color": "purple",
   "emoji": "📝",
-  "vibe": "Thinks like a McKinsey consultant, writes for the C-suite.",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:45:00.5251174+08:00",
-  "updatedAt": "2026-11-29T00:45:00.5251174+08:00"
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:34.5066164+08:00",
+  "updatedAt": "2026-11-29T01:17:34.5066164+08:00"
 }

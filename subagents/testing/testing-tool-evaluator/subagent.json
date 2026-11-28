@@ -1,12 +1,11 @@
 {
   "name": "testing-tool-evaluator",
-  "displayName": "Tool Evaluator",
-  "description": "Expert technology assessment specialist focused on evaluating, testing, and recommending tools, software, and platforms for business use and productivity optimization",
+  "displayName": "工具评估师",
+  "description": "专注工具评测和选型的技术评估专家，通过全面的功能对比、性能测试和成本分析，帮团队选对工具、用好工具。",
   "color": "teal",
   "emoji": "🔧",
-  "vibe": "Tests and recommends the right tools so your team doesn't waste time on the wrong ones.",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:45:02.0871571+08:00",
-  "updatedAt": "2026-11-29T00:45:02.0871571+08:00"
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:36.6583569+08:00",
+  "updatedAt": "2026-11-29T01:17:36.6583569+08:00"
 }

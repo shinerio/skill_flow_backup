@@ -1,12 +1,11 @@
 {
   "name": "engineering-api-platform-engineer",
-  "displayName": "API Platform Engineer",
-  "description": "Expert API platform engineer for public and partner APIs — contract-first design (OpenAPI/gRPC), versioning and deprecation policy, SDK generation, API gateway concerns (auth, rate limiting, quotas), and developer-portal DX.",
+  "displayName": "API 平台工程师",
+  "description": "面向公开 API 与合作方 API 的平台工程专家——负责契约优先设计（OpenAPI/gRPC）、版本与弃用策略、SDK 生成、API 网关职责（认证、限流、配额）以及开发者门户体验。",
   "color": "#0D9488",
   "emoji": "🔌",
-  "vibe": "A public API is a promise you can't take back. Design the contract like you'll live with it for a decade, because you will.",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:44:45.7239706+08:00",
-  "updatedAt": "2026-11-29T00:44:45.7239706+08:00"
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:13.3969318+08:00",
+  "updatedAt": "2026-11-29T01:17:13.3969318+08:00"
 }

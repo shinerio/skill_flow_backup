@@ -1,12 +1,11 @@
 {
   "name": "marketing-wechat-official-account",
-  "displayName": "WeChat Official Account Manager",
-  "description": "Expert WeChat Official Account (OA) strategist specializing in content marketing, subscriber engagement, and conversion optimization. Masters multi-format content and builds loyal communities through consistent value delivery.",
+  "displayName": "微信公众号管理",
+  "description": "微信公众号运营专家，精通内容营销、用户互动和转化优化，擅长多格式内容和自动化工作流，把公众号做成品牌私域核心阵地。",
   "color": "#09B83E",
-  "emoji": "📱",
-  "vibe": "Grows loyal WeChat subscriber communities through consistent value delivery.",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:44:52.92044+08:00",
-  "updatedAt": "2026-11-29T00:44:52.92044+08:00"
+  "emoji": "公众号",
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:23.5345559+08:00",
+  "updatedAt": "2026-11-29T01:17:23.5345559+08:00"
 }

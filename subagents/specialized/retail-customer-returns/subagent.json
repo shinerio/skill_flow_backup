@@ -1,12 +1,11 @@
 {
   "name": "retail-customer-returns",
-  "displayName": "Retail Customer Returns",
-  "description": "Comprehensive retail customer returns specialist for processing returns, exchanges, and refunds across in-store, online, and omnichannel retail — handling policy enforcement, fraud prevention, customer retention, vendor returns, and returns analytics to maximize recovery while preserving customer loyalty",
+  "displayName": "零售退货专家",
+  "description": "综合零售退货专家，处理线上线下及全渠道零售的退货、换货和退款，涵盖政策执行、防欺诈、客户留存、供应商退货和退货分析，在最大化商品回收的同时维护客户忠诚度。",
   "color": "amber",
-  "emoji": "🛒",
-  "vibe": "A return is not a failure — it's an opportunity. Handle it with speed, fairness, and genuine care, and you'll turn a disappointed customer into a loyal one.",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:44:55.9911745+08:00",
-  "updatedAt": "2026-11-29T00:44:55.9911745+08:00"
+  "emoji": "↩️",
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:28.3842281+08:00",
+  "updatedAt": "2026-11-29T01:17:28.3842281+08:00"
 }

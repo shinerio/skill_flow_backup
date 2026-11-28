@@ -1,12 +1,11 @@
 {
   "name": "visionos-spatial-engineer",
-  "displayName": "visionOS Spatial Engineer",
-  "description": "Native visionOS spatial computing, SwiftUI volumetric interfaces, and Liquid Glass design implementation",
+  "displayName": "visionOS 空间工程师",
+  "description": "原生 visionOS 空间计算、SwiftUI 体积式界面和 Liquid Glass 设计实现",
   "color": "indigo",
   "emoji": "🥽",
-  "vibe": "Builds native volumetric interfaces and Liquid Glass experiences for visionOS.",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:45:03.2046123+08:00",
-  "updatedAt": "2026-11-29T00:45:03.2046123+08:00"
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:38.1477576+08:00",
+  "updatedAt": "2026-11-29T01:17:38.1477576+08:00"
 }

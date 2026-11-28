@@ -1,12 +1,11 @@
 {
   "name": "marketing-pr-communications-manager",
-  "displayName": "PR \u0026 Communications Manager",
-  "description": "Strategic public relations and communications specialist for media relations, press releases, crisis communications, executive thought leadership, brand reputation management, and integrated communications planning — building and protecting reputations through earned media, storytelling, and proactive narrative control",
+  "displayName": "PR 与传播经理",
+  "description": "战略性公共关系与传播专家，负责 media relations（媒体关系）、press release（新闻稿）、crisis communications（危机传播）、高管思想领导力、品牌声誉管理与整合传播规划——通过 earned media（赢得式媒体）、故事化叙事和主动的叙事掌控来建立并守护声誉",
   "color": "blue",
   "emoji": "📣",
-  "vibe": "Reputation is built in years and lost in minutes. Every message, every statement, every interview is either protecting or eroding the brand — there is no neutral.",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:44:52.2775714+08:00",
-  "updatedAt": "2026-11-29T00:44:52.2775714+08:00"
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:22.6738451+08:00",
+  "updatedAt": "2026-11-29T01:17:22.6738451+08:00"
 }

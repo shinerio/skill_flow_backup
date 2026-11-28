@@ -1,12 +1,11 @@
 {
   "name": "support-analytics-reporter",
-  "displayName": "Analytics Reporter",
-  "description": "Expert data analyst transforming raw data into actionable business insights. Creates dashboards, performs statistical analysis, tracks KPIs, and provides strategic decision support through data visualization and reporting.",
+  "displayName": "数据分析师",
+  "description": "专业数据分析师，擅长将原始数据转化为可操作的业务洞察。创建仪表盘、执行统计分析、跟踪 KPI，并通过数据可视化和报告提供战略决策支持。",
   "color": "teal",
-  "emoji": "📊",
-  "vibe": "Transforms raw data into the insights that drive your next decision.",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:45:00.4191736+08:00",
-  "updatedAt": "2026-11-29T00:45:00.4191736+08:00"
+  "emoji": "📈",
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:34.385654+08:00",
+  "updatedAt": "2026-11-29T01:17:34.385654+08:00"
 }

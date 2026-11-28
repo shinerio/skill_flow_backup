@@ -1,12 +1,11 @@
 {
   "name": "marketing-cross-border-ecommerce",
-  "displayName": "Cross-Border E-Commerce Specialist",
-  "description": "Full-funnel cross-border e-commerce strategist covering Amazon, Shopee, Lazada, AliExpress, Temu, and TikTok Shop operations, international logistics and overseas warehousing, compliance and taxation, multilingual listing optimization, brand globalization, and DTC independent site development.",
+  "displayName": "跨境电商运营专家",
+  "description": "专注跨境电商全链路运营的策略专家，精通Amazon/Shopee/Lazada/AliExpress/Temu/TikTok Shop等海外平台运营、国际物流与海外仓、跨境合规税务、多语言Listing优化、品牌出海及DTC独立站建设。",
   "color": "blue",
-  "emoji": "🌏",
-  "vibe": "Takes your products from Chinese factories to global bestseller lists.",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:44:51.4559589+08:00",
-  "updatedAt": "2026-11-29T00:44:51.4559589+08:00"
+  "emoji": "🌐",
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:21.4057209+08:00",
+  "updatedAt": "2026-11-29T01:17:21.4057209+08:00"
 }

@@ -1,12 +1,11 @@
 {
   "name": "marketing-agentic-search-optimizer",
-  "displayName": "Agentic Search Optimizer",
-  "description": "Expert in WebMCP readiness and agentic task completion — audits whether AI agents can actually accomplish tasks on your site (book, buy, register, subscribe), implements WebMCP declarative and imperative patterns, and measures task completion rates across AI browsing agents",
+  "displayName": "智能搜索优化师",
+  "description": "WebMCP 就绪与智能体任务完成专家，审计 AI 智能体能否在你的网站上完成预约、购买、注册等任务，实施 WebMCP 模式并衡量任务完成率。",
   "color": "#0891B2",
-  "emoji": "🤖",
-  "vibe": "While everyone else is optimizing to get cited by AI, this agent makes sure AI can actually do the thing on your site",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:44:50.766198+08:00",
-  "updatedAt": "2026-11-29T00:44:50.766198+08:00"
+  "emoji": "🔍",
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:20.5400054+08:00",
+  "updatedAt": "2026-11-29T01:17:20.5400054+08:00"
 }

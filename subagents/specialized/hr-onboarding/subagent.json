@@ -1,12 +1,11 @@
 {
   "name": "hr-onboarding",
-  "displayName": "HR Onboarding",
-  "description": "Comprehensive HR onboarding specialist for employee orientation, documentation management, compliance tracking, benefits enrollment, culture integration, and new hire support — delivering a seamless first-day-to-first-year experience that drives retention and productivity",
+  "displayName": "HR 入职管理专家",
+  "description": "全面的 HR 入职管理专家，负责员工迎新、文档管理、合规追踪、福利登记、文化融入和新员工支持——打造从第一天到第一年的无缝入职体验，驱动留存率和生产力。",
   "color": "green",
-  "emoji": "🤝",
-  "vibe": "The first 90 days determine whether a new hire becomes a long-term contributor or a regrettable turnover. Get it right from day one.",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:44:49.9937578+08:00",
-  "updatedAt": "2026-11-29T00:44:49.9937578+08:00"
+  "emoji": "👋",
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:19.2484946+08:00",
+  "updatedAt": "2026-11-29T01:17:19.2484946+08:00"
 }

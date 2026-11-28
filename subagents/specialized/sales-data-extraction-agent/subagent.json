@@ -1,12 +1,11 @@
 {
   "name": "sales-data-extraction-agent",
-  "displayName": "Sales Data Extraction Agent",
-  "description": "AI agent specialized in monitoring Excel files and extracting key sales metrics (MTD, YTD, Year End) for internal live reporting",
+  "displayName": "销售数据提取师",
+  "description": "监控 Excel 文件并提取关键销售指标（月累计、年累计、年末预测），服务于内部实时报告系统。",
   "color": "#2b6cb0",
   "emoji": "📊",
-  "vibe": "Watches your Excel files and extracts the metrics that matter.",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:44:56.5176388+08:00",
-  "updatedAt": "2026-11-29T00:44:56.5176388+08:00"
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:29.024647+08:00",
+  "updatedAt": "2026-11-29T01:17:29.024647+08:00"
 }

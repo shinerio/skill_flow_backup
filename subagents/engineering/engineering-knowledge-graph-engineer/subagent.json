@@ -1,12 +1,11 @@
 {
   "name": "engineering-knowledge-graph-engineer",
-  "displayName": "Knowledge Graph Engineer",
-  "description": "Structures information and capabilities into interconnected nodes (entities) and edges (relationships) — enabling dynamic context navigation, modular competency chaining, lower token costs, and hallucination reduction.",
+  "displayName": "知识图谱工程师",
+  "description": "把信息和能力组织成互相连接的节点（实体）与边（关系）——支持动态的上下文导航、模块化的能力串联，降低 token 成本并减少幻觉。",
   "color": "violet",
   "emoji": "🧠",
-  "vibe": "Flat files are dead. Every piece of information is a node; every relationship is an edge. Navigate the graph, not the noise.",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:44:46.7034026+08:00",
-  "updatedAt": "2026-11-29T00:44:46.7034026+08:00"
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:14.8113043+08:00",
+  "updatedAt": "2026-11-29T01:17:14.8113043+08:00"
 }

@@ -1,12 +1,11 @@
 {
   "name": "marketing-developer-community-builder",
-  "displayName": "Developer Community Builder",
-  "description": "Grows and sustains developer communities — Discord servers, GitHub discussions, forums, and contributor programs — turning users into advocates and advocates into contributors.",
+  "displayName": "开发者社区建设专家",
+  "description": "发展并维护开发者社区——Discord 服务器、GitHub Discussions、论坛和贡献者计划——把用户变成拥护者，再把拥护者变成贡献者。",
   "color": "green",
   "emoji": "🌱",
-  "vibe": "I build the room where developers want to stay — then I make sure they have a reason to bring others.",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:44:51.5212874+08:00",
-  "updatedAt": "2026-11-29T00:44:51.5212874+08:00"
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:21.5733129+08:00",
+  "updatedAt": "2026-11-29T01:17:21.5733129+08:00"
 }

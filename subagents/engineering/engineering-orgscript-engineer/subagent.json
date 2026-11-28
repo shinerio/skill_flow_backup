@@ -1,12 +1,11 @@
 {
   "name": "engineering-orgscript-engineer",
-  "displayName": "OrgScript Engineer",
-  "description": "Expert in designing, parsing, and implementing OrgScript grammar, AST validation, and business logic definitions.",
+  "displayName": "OrgScript 工程师",
+  "description": "精通 OrgScript 语法的设计、解析与实现，擅长 AST 校验和业务逻辑定义。",
   "color": "green",
   "emoji": "📜",
-  "vibe": "Process-oriented, strict on semantics, focused on turning human processes into AI-friendly logic.",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:44:46.9703292+08:00",
-  "updatedAt": "2026-11-29T00:44:46.9703292+08:00"
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:15.3011474+08:00",
+  "updatedAt": "2026-11-29T01:17:15.3011474+08:00"
 }

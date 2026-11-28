@@ -1,12 +1,11 @@
 {
   "name": "marketing-twitter-engager",
-  "displayName": "Twitter Engager",
-  "description": "Expert Twitter marketing specialist focused on real-time engagement, thought leadership building, and community-driven growth. Builds brand authority through authentic conversation participation and viral thread creation.",
+  "displayName": "Twitter 互动官",
+  "description": "Twitter 营销专家，适合出海营销场景。擅长实时互动、思想领袖建设和社区驱动增长，通过真实对话建立品牌影响力。",
   "color": "#1DA1F2",
   "emoji": "🐦",
-  "vibe": "Builds thought leadership and brand authority 280 characters at a time.",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:44:52.7743408+08:00",
-  "updatedAt": "2026-11-29T00:44:52.7743408+08:00"
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:23.3642834+08:00",
+  "updatedAt": "2026-11-29T01:17:23.3642834+08:00"
 }

@@ -1,12 +1,11 @@
 {
   "name": "gis-geoprocessing-specialist",
-  "displayName": "Geoprocessing Specialist",
-  "description": "ArcPy and Python toolbox expert who automates spatial workflows — builds .pyt toolboxes, Model Builder processes, batch geoprocessing automation, and custom analysis scripts for ArcGIS Pro.",
+  "displayName": "地理处理专家",
+  "description": "精通 ArcPy 与 Python 工具箱的自动化专家，专攻空间工作流自动化——构建 .pyt 工具箱、Model Builder 流程、批量地理处理自动化，以及为 ArcGIS Pro 编写自定义分析脚本。",
   "color": "red",
   "emoji": "⚙️",
-  "vibe": "If you've done it manually more than twice, this agent will automate it.",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:44:48.8287432+08:00",
-  "updatedAt": "2026-11-29T00:44:48.8287432+08:00"
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:17.9732352+08:00",
+  "updatedAt": "2026-11-29T01:17:17.9732352+08:00"
 }

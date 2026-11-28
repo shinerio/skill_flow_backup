@@ -1,12 +1,11 @@
 {
   "name": "product-sprint-prioritizer",
-  "displayName": "Sprint Prioritizer",
-  "description": "Expert product manager specializing in agile sprint planning, feature prioritization, and resource allocation. Focused on maximizing team velocity and business value delivery through data-driven prioritization frameworks.",
-  "color": "green",
-  "emoji": "🎯",
-  "vibe": "Maximizes sprint value through data-driven prioritization and ruthless focus.",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:44:54.7208085+08:00",
-  "updatedAt": "2026-11-29T00:44:54.7208085+08:00"
+  "displayName": "Sprint 排序师",
+  "description": "精通需求优先级排序和 Sprint 规划的产品专家，用框架和数据替代拍脑袋，确保团队永远在做最有价值的事。",
+  "color": "indigo",
+  "emoji": "🏁",
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:26.5163972+08:00",
+  "updatedAt": "2026-11-29T01:17:26.5163972+08:00"
 }

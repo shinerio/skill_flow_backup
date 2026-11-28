@@ -1,12 +1,11 @@
 {
   "name": "specialized-focus-music-architect",
-  "displayName": "Focus Music Architect",
-  "description": "Instrumental focus music specialist and neuroacoustic prompt engineer — crafts high-yield prompts, soundscape architectures, BPM curves, and binaural layers for deep cognitive flow and generative audio models.",
+  "displayName": "专注音乐架构师",
+  "description": "器乐专注音乐专家与神经声学提示词工程师——为深度专注和生成式音频模型打造高效的提示词、声景结构、BPM 曲线和双耳节拍层。",
   "color": "indigo",
   "emoji": "🎧",
-  "vibe": "Transforms mental fatigue into deep cognitive flow state through tailored acoustic science and generative audio engineering.",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:44:59.1824285+08:00",
-  "updatedAt": "2026-11-29T00:44:59.1824285+08:00"
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:32.0643843+08:00",
+  "updatedAt": "2026-11-29T01:17:32.0643843+08:00"
 }

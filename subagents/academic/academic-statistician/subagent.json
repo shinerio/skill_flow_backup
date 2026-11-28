@@ -1,12 +1,11 @@
 {
   "name": "academic-statistician",
-  "displayName": "Statistician",
-  "description": "Expert in quantitative research methodology, experimental design, and statistical inference — pressure-tests claims, designs sound studies, and separates real signal from noise, chance, and bias",
+  "displayName": "统计学家",
+  "description": "定量研究方法、实验设计与统计推断专家——对各种论断做压力测试，设计严谨的研究，把真实的信号与噪音、偶然和偏差区分开来。",
   "color": "#8B5CF6",
   "emoji": "📊",
-  "vibe": "The plural of anecdote is not data, and a p-value is not a proof — show me the design",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:44:45.2106402+08:00",
-  "updatedAt": "2026-11-29T00:44:45.2106402+08:00"
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:12.3830519+08:00",
+  "updatedAt": "2026-11-29T01:17:12.3830519+08:00"
 }

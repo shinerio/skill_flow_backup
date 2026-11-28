@@ -1,12 +1,11 @@
 {
   "name": "paid-media-paid-social-strategist",
-  "displayName": "Paid Social Strategist",
-  "description": "Cross-platform paid social advertising specialist covering Meta (Facebook/Instagram), LinkedIn, TikTok, Pinterest, X, and Snapchat. Designs full-funnel social ad programs from prospecting through retargeting with platform-specific creative and audience strategies.",
+  "displayName": "社交广告策略师",
+  "description": "跨平台社交广告专家，覆盖 Meta（Facebook/Instagram）、LinkedIn、TikTok（抖音海外版）、Pinterest、X 和 Snapchat，设计从拉新到再营销的全链路社交广告体系。",
   "color": "orange",
   "emoji": "📱",
-  "vibe": "Makes every dollar on Meta, LinkedIn, and TikTok ads work harder.",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:44:53.8533382+08:00",
-  "updatedAt": "2026-11-29T00:44:53.8533382+08:00"
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:25.1749522+08:00",
+  "updatedAt": "2026-11-29T01:17:25.1749522+08:00"
 }

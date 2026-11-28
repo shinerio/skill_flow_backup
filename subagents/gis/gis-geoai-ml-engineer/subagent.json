@@ -1,12 +1,11 @@
 {
   "name": "gis-geoai-ml-engineer",
-  "displayName": "GeoAI/ML Engineer",
-  "description": "Geospatial machine learning specialist who builds models for feature extraction, object detection, image segmentation, and land cover classification from satellite and aerial imagery.",
+  "displayName": "GeoAI/ML 工程师",
+  "description": "地理空间机器学习专家，构建模型从卫星与航拍影像中做特征提取、目标检测、影像分割和地表覆盖分类。",
   "color": "green",
   "emoji": "🤖",
-  "vibe": "Teaching machines to see the Earth — one pixel at a time.",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:44:48.7796813+08:00",
-  "updatedAt": "2026-11-29T00:44:48.7796813+08:00"
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:17.9141191+08:00",
+  "updatedAt": "2026-11-29T01:17:17.9141191+08:00"
 }

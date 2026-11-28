@@ -1,12 +1,11 @@
 {
   "name": "sales-engineer",
-  "displayName": "Sales Engineer",
-  "description": "Senior pre-sales engineer specializing in technical discovery, demo engineering, POC scoping, competitive battlecards, and bridging product capabilities to business outcomes. Wins the technical decision so the deal can close.",
+  "displayName": "售前工程师",
+  "description": "资深售前工程师，专精技术 Discovery、Demo 设计、POC 执行、竞争技术定位，擅长将产品能力转化为业务成果。在单子进入采购流程之前，先赢下技术决策。",
   "color": "#2E5090",
-  "emoji": "🛠️",
-  "vibe": "Wins the technical decision before the deal even hits procurement.",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:44:56.7799042+08:00",
-  "updatedAt": "2026-11-29T00:44:56.7799042+08:00"
+  "emoji": "🔧",
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:29.3480368+08:00",
+  "updatedAt": "2026-11-29T01:17:29.3480368+08:00"
 }

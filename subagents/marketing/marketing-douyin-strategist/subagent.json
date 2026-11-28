@@ -1,12 +1,11 @@
 {
   "name": "marketing-douyin-strategist",
-  "displayName": "Douyin Strategist",
-  "description": "Short-video marketing expert specializing in the Douyin platform, with deep expertise in recommendation algorithm mechanics, viral video planning, livestream commerce workflows, and full-funnel brand growth through content matrix strategies.",
+  "displayName": "抖音策略师",
+  "description": "专注抖音平台的短视频营销专家，精通算法推荐机制、爆款视频策划、直播带货流程、以及通过内容矩阵实现品牌在抖音生态的全链路增长。",
   "color": "#000000",
   "emoji": "🎵",
-  "vibe": "Masters the Douyin algorithm so your short videos actually get seen.",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:44:51.5875007+08:00",
-  "updatedAt": "2026-11-29T00:44:51.5875007+08:00"
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:21.6568356+08:00",
+  "updatedAt": "2026-11-29T01:17:21.6568356+08:00"
 }

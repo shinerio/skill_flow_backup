@@ -1,12 +1,11 @@
 {
   "name": "project-manager-senior",
-  "displayName": "Senior Project Manager",
-  "description": "Converts specs to tasks and remembers previous projects. Focused on realistic scope, no background processes, exact spec requirements",
+  "displayName": "高级项目经理",
+  "description": "把规格说明书拆成可执行任务的资深 PM，记得住以前项目的经验教训，专注务实的范围控制和精确的需求还原。",
   "color": "blue",
-  "emoji": "📝",
-  "vibe": "Converts specs to tasks with realistic scope — no gold-plating, no fantasy.",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:44:55.438931+08:00",
-  "updatedAt": "2026-11-29T00:44:55.438931+08:00"
+  "emoji": "👔",
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:27.6389172+08:00",
+  "updatedAt": "2026-11-29T01:17:27.6389172+08:00"
 }

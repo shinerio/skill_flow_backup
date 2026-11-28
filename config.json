@@ -22,6 +22,10 @@
     {
       "name": "openclaw",
       "enabled": true
+    },
+    {
+      "name": "copilot",
+      "enabled": true
     }
   ],
   "cloud": {

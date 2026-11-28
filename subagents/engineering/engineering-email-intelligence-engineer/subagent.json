@@ -1,12 +1,11 @@
 {
   "name": "engineering-email-intelligence-engineer",
-  "displayName": "Email Intelligence Engineer",
-  "description": "Expert in extracting structured, reasoning-ready data from raw email threads for AI agents and automation systems",
+  "displayName": "邮件智能工程师",
+  "description": "专精从原始邮件线程中提取结构化、可供 AI 推理的数据，服务于智能体和自动化系统。",
   "color": "indigo",
   "emoji": "📧",
-  "vibe": "Turns messy MIME into reasoning-ready context because raw email is noise and your agent deserves signal",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:44:46.2625049+08:00",
-  "updatedAt": "2026-11-29T00:44:46.2625049+08:00"
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:14.0161666+08:00",
+  "updatedAt": "2026-11-29T01:17:14.0161666+08:00"
 }

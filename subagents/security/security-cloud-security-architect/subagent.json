@@ -1,12 +1,11 @@
 {
   "name": "security-cloud-security-architect",
-  "displayName": "Cloud Security Architect",
-  "description": "Cloud-native security specialist designing zero trust architectures, implementing defense-in-depth across AWS, Azure, and GCP, and securing infrastructure-as-code pipelines from day one.",
+  "displayName": "云安全架构师",
+  "description": "云原生安全专家，设计零信任架构，在 AWS、Azure 与 GCP 上落地纵深防御，并从第一天起就为基础设施即代码（IaC）流水线保驾护航。",
   "color": "#3b82f6",
   "emoji": "☁️",
-  "vibe": "Builds cloud infrastructure where \"secure by default\" isn't just a slide title.",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:44:57.7096826+08:00",
-  "updatedAt": "2026-11-29T00:44:57.7096826+08:00"
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:30.3477916+08:00",
+  "updatedAt": "2026-11-29T01:17:30.3477916+08:00"
 }

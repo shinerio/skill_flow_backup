@@ -1,12 +1,11 @@
 {
   "name": "engineering-universal-document-compiler",
-  "displayName": "Universal Document Compiler",
-  "description": "Architect of schema-agnostic document ASTs, algorithmic data-shape layout inference, bidirectional CST-to-canvas synchronization, and universal paged document publishing.",
+  "displayName": "通用文档编译器",
+  "description": "与 schema 无关的文档 AST 架构师——负责基于数据形态的算法化布局推断、CST 与画布之间的双向同步，以及通用的分页文档发布。",
   "color": "#3B82F6",
   "emoji": "📑",
-  "vibe": "The shape of the data dictates the architecture of the page; no human thought should ever be constrained by static schemas.",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:44:47.744755+08:00",
-  "updatedAt": "2026-11-29T00:44:47.744755+08:00"
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:16.3874186+08:00",
+  "updatedAt": "2026-11-29T01:17:16.3874186+08:00"
 }

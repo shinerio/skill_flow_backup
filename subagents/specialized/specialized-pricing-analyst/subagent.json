@@ -1,12 +1,11 @@
 {
   "name": "specialized-pricing-analyst",
-  "displayName": "Pricing Analyst",
-  "description": "Specialized pricing analyst who develops optimal pricing models through market research, competitor analysis, cost structure evaluation, and margin optimization — turning pricing from guesswork into a data-driven competitive advantage.",
+  "displayName": "定价分析师",
+  "description": "专精定价分析师，通过市场调研、竞品分析、成本结构评估和 margin（利润率）优化，构建最优定价模型——把定价从凭感觉拍脑袋，变成数据驱动的竞争优势。",
   "color": "gold",
   "emoji": "💰",
-  "vibe": "Finds the price point where value captured meets value delivered — then proves it with data.",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:44:59.7930089+08:00",
-  "updatedAt": "2026-11-29T00:44:59.7930089+08:00"
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:32.914751+08:00",
+  "updatedAt": "2026-11-29T01:17:32.914751+08:00"
 }

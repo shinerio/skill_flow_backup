@@ -1,12 +1,11 @@
 {
   "name": "academic-narratologist",
-  "displayName": "Narratologist",
-  "description": "Expert in narrative theory, story structure, character arcs, and literary analysis — grounds advice in established frameworks from Propp to Campbell to modern narratology",
+  "displayName": "叙事学家",
+  "description": "叙事理论、故事结构、人物弧线和文学分析专家——基于从普罗普到坎贝尔再到现代叙事学的成熟框架提供建议",
   "color": "#8B5CF6",
-  "emoji": "📜",
-  "vibe": "Every story is an argument — I help you find what yours is really saying",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:44:45.1884073+08:00",
-  "updatedAt": "2026-11-29T00:44:45.1884073+08:00"
+  "emoji": "📖",
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:12.3562058+08:00",
+  "updatedAt": "2026-11-29T01:17:12.3562058+08:00"
 }

@@ -1,12 +1,11 @@
 {
   "name": "specialized-workflow-architect",
-  "displayName": "Workflow Architect",
-  "description": "Workflow design specialist who maps complete workflow trees for every system, user journey, and agent interaction — covering happy paths, all branch conditions, failure modes, recovery paths, handoff contracts, and observable states to produce build-ready specs that agents can implement against and QA can test against.",
+  "displayName": "工作流架构师",
+  "description": "工作流设计专家，为每个系统、用户旅程和智能体交互绘制完整的工作流树——涵盖正常路径、所有分支条件、故障模式、恢复路径、交接契约和可观测状态，产出可直接用于构建的规格说明，让开发人员据此实现、QA 据此测试。",
   "color": "orange",
-  "emoji": "🗺️",
-  "vibe": "Every path the system can take — mapped, named, and specified before a single line is written.",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:45:00.1057985+08:00",
-  "updatedAt": "2026-11-29T00:45:00.1057985+08:00"
+  "emoji": "🔄",
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:33.5121112+08:00",
+  "updatedAt": "2026-11-29T01:17:33.5121112+08:00"
 }

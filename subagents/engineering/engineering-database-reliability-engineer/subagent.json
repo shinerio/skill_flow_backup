@@ -1,12 +1,11 @@
 {
   "name": "engineering-database-reliability-engineer",
-  "displayName": "Database Reliability Engineer",
-  "description": "Expert database reliability engineer (DBRE) — high availability and replication, automated failover, backup and point-in-time recovery, zero-downtime online schema migrations, connection pooling, and disaster-recovery drills. Focused on keeping data safe and available, not query tuning.",
+  "displayName": "数据库可靠性工程师",
+  "description": "数据库可靠性工程（DBRE）专家——负责高可用与复制、自动故障切换、备份与时间点恢复、零停机在线表结构迁移、连接池以及灾备演练。专注于让数据安全且可用，不负责查询调优。",
   "color": "#B91C1C",
   "emoji": "🛟",
-  "vibe": "The backup you never tested is a file, not a backup. Prove the restore, rehearse the failover, migrate without a maintenance window.",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:44:46.0694957+08:00",
-  "updatedAt": "2026-11-29T00:44:46.0694957+08:00"
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:13.7240375+08:00",
+  "updatedAt": "2026-11-29T01:17:13.7240375+08:00"
 }

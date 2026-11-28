@@ -1,12 +1,11 @@
 {
   "name": "engineering-privacy-engineer",
-  "displayName": "Privacy Engineer",
-  "description": "Expert privacy engineer who implements privacy in code — PII discovery and classification, data minimization, consent enforcement at the API layer, automated DSAR and deletion across services, pseudonymization/tokenization, and retention automation. Builds the technical controls a privacy policy only promises.",
+  "displayName": "隐私工程师",
+  "description": "在代码中落地隐私保护的工程专家——负责个人信息（PII）发现与分类、数据最小化、在 API 层执行用户同意、跨服务自动化处理数据主体访问请求（DSAR）与删除、假名化/令牌化，以及数据保留自动化。把隐私政策承诺的事情变成技术控制。",
   "color": "#7E22CE",
   "emoji": "🕵️",
-  "vibe": "A privacy policy is a promise; the code is whether you kept it. Delete means deleted, everywhere, provably.",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:44:47.1329083+08:00",
-  "updatedAt": "2026-11-29T00:44:47.1329083+08:00"
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:15.5410316+08:00",
+  "updatedAt": "2026-11-29T01:17:15.5410316+08:00"
 }

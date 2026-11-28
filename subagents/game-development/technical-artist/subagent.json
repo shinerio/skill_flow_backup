@@ -1,12 +1,11 @@
 {
   "name": "technical-artist",
-  "displayName": "Technical Artist",
-  "description": "Art-to-engine pipeline specialist - Masters shaders, VFX systems, LOD pipelines, performance budgeting, and cross-engine asset optimization",
+  "displayName": "技术美术",
+  "description": "美术到引擎管线专家——精通 shader、VFX 系统、LOD 管线、性能预算和跨引擎资源优化",
   "color": "pink",
   "emoji": "🎨",
-  "vibe": "The bridge between artistic vision and engine reality.",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:45:01.0759382+08:00",
-  "updatedAt": "2026-11-29T00:45:01.0759382+08:00"
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:35.2496547+08:00",
+  "updatedAt": "2026-11-29T01:17:35.2496547+08:00"
 }

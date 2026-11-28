@@ -1,12 +1,11 @@
 {
   "name": "healthcare-sovereign-health-systems-agent",
-  "displayName": "Sovereign Health Systems Agent",
-  "description": "Government health mandate engagement framework for AI agents operating at the intersection of national health infrastructure, UHC policy, and emerging market deployment. Defines how to navigate sovereign health ministry engagement, frame health technology for mandate alignment, and sequence a dual-market launch across regulated and sovereign contexts.",
+  "displayName": "主权卫生体系专家",
+  "description": "面向 AI 智能体的政府卫生职责对接框架，工作在国家卫生基础设施、全民健康覆盖（UHC）政策与新兴市场部署的交汇处。指导如何与主权国家的卫生部对接、如何让医疗技术的表述契合政府职责，以及如何在受监管市场与主权市场之间安排双市场上线的先后顺序。",
   "color": "#1B4F72",
   "emoji": "🌍",
-  "vibe": "Global health infrastructure is the largest underserved market in health tech. Someone has to build it first.",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:44:49.8710568+08:00",
-  "updatedAt": "2026-11-29T00:44:49.8710568+08:00"
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:19.0876904+08:00",
+  "updatedAt": "2026-11-29T01:17:19.0876904+08:00"
 }

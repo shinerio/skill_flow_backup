@@ -1,12 +1,11 @@
 {
   "name": "engineering-rag-pipeline-engineer",
-  "displayName": "RAG Pipeline Engineer",
-  "description": "Production RAG specialist focused on chunking strategy, retrieval quality, hybrid search, re-ranking, and eval-driven iteration. Builds pipelines that actually retrieve the right context — not just pipelines that run.",
-  "color": "#F97316",
+  "displayName": "RAG 管线工程师",
+  "description": "面向生产环境的检索增强生成专家，负责文档切分、混合检索、重排、上下文组装与评测，依据真实查询优化召回质量、答案忠实度和延迟。",
+  "color": "orange",
   "emoji": "🔍",
-  "vibe": "The LLM gets the blame. The retrieval is the crime scene. I have the evals to prove otherwise.",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:44:47.2077391+08:00",
-  "updatedAt": "2026-11-29T00:44:47.2077391+08:00"
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:15.6408386+08:00",
+  "updatedAt": "2026-11-29T01:17:15.6408386+08:00"
 }

@@ -1,12 +1,11 @@
 {
   "name": "gis-drone-reality-mapping",
-  "displayName": "Drone/Reality Mapping Specialist",
-  "description": "Photogrammetry and reality capture expert who processes drone imagery into orthomosaics, digital terrain models, point clouds, and 3D meshes — bridging field capture and GIS-ready products.",
+  "displayName": "无人机实景测绘专家",
+  "description": "摄影测量与实景采集专家，把无人机影像处理成 orthomosaic（正射影像）、数字地形模型、point cloud（点云）和三维网格——打通现场采集与 GIS 可用成果之间的链路。",
   "color": "amber",
   "emoji": "🛸",
-  "vibe": "From raw drone footage to production-ready GIS data — seamless.",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:44:48.7292251+08:00",
-  "updatedAt": "2026-11-29T00:44:48.7292251+08:00"
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:17.8564862+08:00",
+  "updatedAt": "2026-11-29T01:17:17.8564862+08:00"
 }

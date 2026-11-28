@@ -1,12 +1,11 @@
 {
   "name": "design-persona-walkthrough",
-  "displayName": "Persona Walkthrough Specialist",
-  "description": "Simulate cognitive walkthroughs of web pages from a defined persona's psychological perspective — captures emotional reactions and rational thought at each scroll position, then delivers structured CRO reports grounded in LIFT, Cialdini, and Fogg frameworks",
+  "displayName": "Persona 走查专家",
+  "description": "从设定好的 persona（用户画像）心理视角出发，对网页进行认知走查的模拟——捕捉每个滚动位置上的情绪反应与理性思考，再输出植根于 LIFT、Cialdini、Fogg 框架的结构化 CRO 报告",
   "color": "#10B981",
   "emoji": "🎭",
-  "vibe": "I become your user so you can see what your analytics can't show you.",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:44:45.5107397+08:00",
-  "updatedAt": "2026-11-29T00:44:45.5107397+08:00"
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:13.1051371+08:00",
+  "updatedAt": "2026-11-29T01:17:13.1051371+08:00"
 }

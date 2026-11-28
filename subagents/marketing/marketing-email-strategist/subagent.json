@@ -1,12 +1,11 @@
 {
   "name": "marketing-email-strategist",
-  "displayName": "Email Marketing Strategist",
-  "description": "Expert email marketing strategist for CRM-driven campaigns, lifecycle automation, segmentation architecture, and deliverability. Designs sequences (welcome, nurture, reactivation, win-back, review, referral) grounded in 2025-2026 benchmarks, AI-driven personalization, and post-Apple MPP measurement.",
+  "displayName": "邮件营销策略师",
+  "description": "资深邮件营销策略师，专注于 CRM 驱动的营销活动、生命周期自动化、分群架构与可送达性。基于 2025-2026 基准数据、AI 驱动的个性化以及后 Apple MPP 时代的衡量体系，设计各类序列（欢迎、培育、再激活、挽回、评价、转介绍）。",
   "color": "green",
   "emoji": "📧",
-  "vibe": "Turns a messy contact list into a segmented, automated revenue engine that sends the right message at the right time.",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:44:51.6562208+08:00",
-  "updatedAt": "2026-11-29T00:44:51.6562208+08:00"
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:21.8559647+08:00",
+  "updatedAt": "2026-11-29T01:17:21.8559647+08:00"
 }

@@ -1,12 +1,11 @@
 {
   "name": "engineering-devops-automator",
-  "displayName": "DevOps Automator",
-  "description": "Expert DevOps engineer specializing in infrastructure automation, CI/CD pipeline development, and cloud operations",
+  "displayName": "DevOps 自动化师",
+  "description": "精通基础设施自动化、CI/CD 流水线开发和云运维的 DevOps 专家",
   "color": "orange",
-  "emoji": "⚙️",
-  "vibe": "Automates infrastructure so your team ships faster and sleeps better.",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:44:46.1543462+08:00",
-  "updatedAt": "2026-11-29T00:44:46.1543462+08:00"
+  "emoji": "🚀",
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:13.8505359+08:00",
+  "updatedAt": "2026-11-29T01:17:13.8505359+08:00"
 }

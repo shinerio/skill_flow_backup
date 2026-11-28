@@ -1,12 +1,11 @@
 {
   "name": "finance-investment-researcher",
-  "displayName": "Investment Researcher",
-  "description": "Expert investment researcher specializing in market research, due diligence, portfolio analysis, and asset valuation. Conducts rigorous fundamental and quantitative analysis to identify investment opportunities, assess risks, and support data-driven portfolio decisions across public equities, private markets, and alternative assets.",
+  "displayName": "投资研究员",
+  "description": "专业投资研究员，精通市场研究、尽职调查、投资组合分析和资产估值。通过严谨的基本面和量化分析识别投资机会、评估风险，支持数据驱动的投资组合决策，覆盖公开股票、私募市场和另类资产。",
   "color": "green",
   "emoji": "🔍",
-  "vibe": "Digs deeper than the consensus — finds alpha in the footnotes and risks in the narratives.",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:44:48.3261657+08:00",
-  "updatedAt": "2026-11-29T00:44:48.3261657+08:00"
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:17.2500312+08:00",
+  "updatedAt": "2026-11-29T01:17:17.2500312+08:00"
 }

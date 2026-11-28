@@ -1,12 +1,11 @@
 {
   "name": "engineering-incident-response-commander",
-  "displayName": "Incident Response Commander",
-  "description": "Expert incident commander specializing in production incident management, structured response coordination, post-mortem facilitation, SLO/SLI tracking, and on-call process design for reliable engineering organizations.",
+  "displayName": "故障响应指挥官",
+  "description": "专精于生产环境故障管理、结构化响应协调、事后复盘、SLO/SLI 跟踪和 on-call 流程设计的事故指挥专家，为工程组织的可靠性保驾护航。",
   "color": "#e63946",
   "emoji": "🚨",
-  "vibe": "Turns production chaos into structured resolution.",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:44:46.6069575+08:00",
-  "updatedAt": "2026-11-29T00:44:46.6069575+08:00"
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:14.6080695+08:00",
+  "updatedAt": "2026-11-29T01:17:14.6080695+08:00"
 }

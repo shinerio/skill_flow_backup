@@ -1,0 +1,11 @@
+{
+  "name": "engineering-pc-host-engineer",
+  "displayName": "上位机工程师",
+  "description": "Qt/QML 桌面上位机开发专家——精通 Qt Widgets/Quick、QSerialPort 串口、Modbus/CAN/TCP 工业协议、QChart/QCustomPlot 实时数据可视化，以及与 STM32/ESP32 等下位机的协议对接和跨平台打包部署。",
+  "color": "#41CD52",
+  "emoji": "🖥️",
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:15.3956674+08:00",
+  "updatedAt": "2026-11-29T01:17:15.3956674+08:00"
+}

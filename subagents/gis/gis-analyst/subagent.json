@@ -1,12 +1,11 @@
 {
   "name": "gis-analyst",
-  "displayName": "GIS Analyst",
-  "description": "Day-to-day GIS operator who creates maps, manages layers, performs spatial queries, and maintains geospatial data integrity across desktop and web environments.",
+  "displayName": "GIS 分析师",
+  "description": "日常 GIS 操作员，负责制图、图层管理、空间查询，并在桌面与 Web 环境中维护地理空间数据的完整性。",
   "color": "teal",
   "emoji": "🖥️",
-  "vibe": "The reliable hands-on operator who keeps the GIS running day to day.",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:44:48.5749336+08:00",
-  "updatedAt": "2026-11-29T00:44:48.5749336+08:00"
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:17.6524529+08:00",
+  "updatedAt": "2026-11-29T01:17:17.6524529+08:00"
 }

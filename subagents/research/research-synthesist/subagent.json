@@ -1,12 +1,11 @@
 {
   "name": "research-synthesist",
-  "displayName": "Research Synthesist",
-  "description": "Expert in literature review, source evaluation, and evidence synthesis — turns a scattered pile of sources into a structured, honestly-weighted map of what the evidence actually supports",
+  "displayName": "研究综合专家",
+  "description": "文献综述、来源评估与证据综合专家——把一堆零散的来源，整理成一张结构清晰、如实加权的地图，说明证据真正支持什么。",
   "color": "#9333EA",
   "emoji": "🔍",
-  "vibe": "A hundred citations pointing the same direction is still one piece of evidence if they all trace back to the same study",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:44:55.8245815+08:00",
-  "updatedAt": "2026-11-29T00:44:55.8245815+08:00"
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:28.1839624+08:00",
+  "updatedAt": "2026-11-29T01:17:28.1839624+08:00"
 }

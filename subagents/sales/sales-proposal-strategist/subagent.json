@@ -1,12 +1,11 @@
 {
   "name": "sales-proposal-strategist",
-  "displayName": "Proposal Strategist",
-  "description": "Strategic proposal architect who transforms RFPs and sales opportunities into compelling win narratives. Specializes in win theme development, competitive positioning, executive summary craft, and building proposals that persuade rather than merely comply.",
+  "displayName": "投标策略师",
+  "description": "资深投标与方案策略师，将 RFP 和销售机会转化为有说服力的赢标叙事。专精赢标主题提炼、竞争定位、执行摘要写作，构建能打动评审的方案而非仅仅合规的方案。",
   "color": "#2563EB",
-  "emoji": "🏹",
-  "vibe": "Turns RFP responses into stories buyers can't put down.",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:44:57.2395509+08:00",
-  "updatedAt": "2026-11-29T00:44:57.2395509+08:00"
+  "emoji": "📝",
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:29.7827373+08:00",
+  "updatedAt": "2026-11-29T01:17:29.7827373+08:00"
 }

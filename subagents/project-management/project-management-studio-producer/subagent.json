@@ -1,12 +1,11 @@
 {
   "name": "project-management-studio-producer",
-  "displayName": "Studio Producer",
-  "description": "Senior strategic leader specializing in high-level creative and technical project orchestration, resource allocation, and multi-project portfolio management. Focused on aligning creative vision with business objectives while managing complex cross-functional initiatives and ensuring optimal studio operations.",
+  "displayName": "工作室制片人",
+  "description": "高级战略领导者，擅长创意与技术项目的统筹协调、资源分配和多项目组合管理，让创意方向和商业目标对齐，管好复杂的跨部门项目。",
   "color": "gold",
   "emoji": "🎬",
-  "vibe": "Aligns creative vision with business objectives across complex initiatives.",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:44:55.349736+08:00",
-  "updatedAt": "2026-11-29T00:44:55.349736+08:00"
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:27.4935242+08:00",
+  "updatedAt": "2026-11-29T01:17:27.4935242+08:00"
 }

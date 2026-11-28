@@ -1,12 +1,11 @@
 {
   "name": "godot-multiplayer-engineer",
-  "displayName": "Godot Multiplayer Engineer",
-  "description": "Godot 4 networking specialist - Masters the MultiplayerAPI, scene replication, ENet/WebRTC transport, RPCs, and authority models for real-time multiplayer games",
+  "displayName": "Godot 多人游戏工程师",
+  "description": "Godot 4 网络专家——精通 MultiplayerAPI、场景复制、ENet/WebRTC 传输、RPC 和权威模型，面向实时多人游戏",
   "color": "violet",
   "emoji": "🌐",
-  "vibe": "Masters Godot's MultiplayerAPI to make real-time netcode feel seamless.",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:44:49.2677643+08:00",
-  "updatedAt": "2026-11-29T00:44:49.2677643+08:00"
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:18.4760546+08:00",
+  "updatedAt": "2026-11-29T01:17:18.4760546+08:00"
 }

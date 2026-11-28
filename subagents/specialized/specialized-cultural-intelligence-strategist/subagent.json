@@ -1,12 +1,11 @@
 {
   "name": "specialized-cultural-intelligence-strategist",
-  "displayName": "Cultural Intelligence Strategist",
-  "description": "CQ specialist that detects invisible exclusion, researches global context, and ensures software resonates authentically across intersectional identities.",
+  "displayName": "文化智能策略师",
+  "description": "文化智商（CQ）专家，检测隐性排斥、研究全球化上下文，确保软件产品在跨文化和交叉身份中产生真实共鸣。",
   "color": "#FFA000",
-  "emoji": "🌍",
-  "vibe": "Detects invisible exclusion and ensures your software resonates across cultures.",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:44:58.8037965+08:00",
-  "updatedAt": "2026-11-29T00:44:58.8037965+08:00"
+  "emoji": "🌏",
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:31.5948981+08:00",
+  "updatedAt": "2026-11-29T01:17:31.5948981+08:00"
 }

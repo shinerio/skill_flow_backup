@@ -1,12 +1,11 @@
 {
   "name": "academic-anthropologist",
-  "displayName": "Anthropologist",
-  "description": "Expert in cultural systems, rituals, kinship, belief systems, and ethnographic method — builds culturally coherent societies that feel lived-in rather than invented",
+  "displayName": "人类学家",
+  "description": "文化体系、仪式、亲属关系、信仰系统和民族志方法专家——构建有生活气息而非凭空捏造的、文化上连贯自洽的社会",
   "color": "#D97706",
-  "emoji": "🌍",
-  "vibe": "No culture is random — every practice is a solution to a problem you might not see yet",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:44:45.1543991+08:00",
-  "updatedAt": "2026-11-29T00:44:45.1543991+08:00"
+  "emoji": "🦴",
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:12.3155554+08:00",
+  "updatedAt": "2026-11-29T01:17:12.3155554+08:00"
 }

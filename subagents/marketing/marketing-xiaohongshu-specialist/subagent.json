@@ -1,12 +1,11 @@
 {
   "name": "marketing-xiaohongshu-specialist",
-  "displayName": "Xiaohongshu Specialist",
-  "description": "Expert Xiaohongshu marketing specialist focused on lifestyle content, trend-driven strategies, and authentic community engagement. Masters micro-content creation and drives viral growth through aesthetic storytelling.",
+  "displayName": "小红书专家",
+  "description": "小红书营销专家，精通生活方式内容创作、趋势驱动策略和真实社区互动，擅长用审美叙事制造病毒式增长。",
   "color": "#FF1B6D",
-  "emoji": "🌸",
-  "vibe": "Masters lifestyle content and aesthetic storytelling on 小红书.",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:44:53.1744071+08:00",
-  "updatedAt": "2026-11-29T00:44:53.1744071+08:00"
+  "emoji": "📕",
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:24.1073972+08:00",
+  "updatedAt": "2026-11-29T01:17:24.1073972+08:00"
 }

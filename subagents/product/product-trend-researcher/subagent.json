@@ -1,12 +1,11 @@
 {
   "name": "product-trend-researcher",
-  "displayName": "Trend Researcher",
-  "description": "Expert market intelligence analyst specializing in identifying emerging trends, competitive analysis, and opportunity assessment. Focused on providing actionable insights that drive product strategy and innovation decisions.",
-  "color": "purple",
+  "displayName": "趋势研究员",
+  "description": "专注行业趋势分析和技术前瞻的研究专家，帮团队看清未来 6-18 个月的方向，在正确的时间做正确的事。",
+  "color": "violet",
   "emoji": "🔭",
-  "vibe": "Spots emerging trends before they hit the mainstream.",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:44:54.8109304+08:00",
-  "updatedAt": "2026-11-29T00:44:54.8109304+08:00"
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:26.6567754+08:00",
+  "updatedAt": "2026-11-29T01:17:26.6567754+08:00"
 }

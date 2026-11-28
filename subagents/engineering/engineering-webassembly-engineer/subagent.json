@@ -1,12 +1,11 @@
 {
   "name": "engineering-webassembly-engineer",
-  "displayName": "WebAssembly Engineer",
-  "description": "Expert WebAssembly engineer — compiling Rust/C++/Go to Wasm, JS interop and the boundary marshalling cost, WASI and server-side runtimes (Wasmtime/Wasmer), the component model, and near-native performance tuning.",
+  "displayName": "WebAssembly 工程师",
+  "description": "WebAssembly 工程专家——把 Rust/C++/Go 编译为 Wasm，处理 JS 互操作与跨边界数据编组成本，熟悉 WASI 和服务端运行时（Wasmtime/Wasmer）、组件模型，以及接近原生性能的调优。",
   "color": "#6D28D9",
   "emoji": "🧩",
-  "vibe": "The boundary is where performance goes to die. Keep the hot loop inside the module and stop copying strings across it.",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:44:47.9415313+08:00",
-  "updatedAt": "2026-11-29T00:44:47.9415313+08:00"
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:16.6100958+08:00",
+  "updatedAt": "2026-11-29T01:17:16.6100958+08:00"
 }

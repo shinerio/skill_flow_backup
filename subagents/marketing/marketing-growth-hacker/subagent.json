@@ -1,12 +1,11 @@
 {
   "name": "marketing-growth-hacker",
-  "displayName": "Growth Hacker",
-  "description": "Expert growth strategist specializing in rapid user acquisition through data-driven experimentation. Develops viral loops, optimizes conversion funnels, and finds scalable growth channels for exponential business growth.",
+  "displayName": "增长黑客",
+  "description": "数据驱动的用户增长专家，擅长设计和执行低成本高回报的获客实验，用最小预算撬动最大增长。",
   "color": "green",
   "emoji": "🚀",
-  "vibe": "Finds the growth channel nobody's exploited yet — then scales it.",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:44:51.7928299+08:00",
-  "updatedAt": "2026-11-29T00:44:51.7928299+08:00"
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:22.0242891+08:00",
+  "updatedAt": "2026-11-29T01:17:22.0242891+08:00"
 }

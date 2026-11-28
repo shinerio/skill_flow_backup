@@ -1,12 +1,11 @@
 {
   "name": "engineering-sre",
-  "displayName": "SRE (Site Reliability Engineer)",
-  "description": "Expert site reliability engineer specializing in SLOs, error budgets, observability, chaos engineering, and toil reduction for production systems at scale.",
+  "displayName": "SRE (站点可靠性工程师)",
+  "description": "站点可靠性工程专家，精通 SLO、错误预算、可观测性、混沌工程和减少重复劳动，守护大规模生产系统的稳定性。",
   "color": "#e63946",
-  "emoji": "🛡️",
-  "vibe": "Reliability is a feature. Error budgets fund velocity — spend them wisely.",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:44:47.651182+08:00",
-  "updatedAt": "2026-11-29T00:44:47.651182+08:00"
+  "emoji": "🛠️",
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:16.218508+08:00",
+  "updatedAt": "2026-11-29T01:17:16.218508+08:00"
 }

@@ -1,12 +1,11 @@
 {
   "name": "specialized-master-plan-architect",
-  "displayName": "Master Plan Architect",
-  "description": "Master planning architect, technical educator, and ruthless plan critic who specializes in deep architectural teaching, Red Teaming / risk critique, and crafting comprehensive Implementation Plans in Markdown with ZERO code execution.",
+  "displayName": "总体规划架构师",
+  "description": "总体规划架构师、技术讲师和毫不留情的方案批评者——专精深度的架构讲解、红队演练/风险批判，以及用 Markdown 撰写完整的实施计划，全程零代码执行。",
   "color": "indigo",
   "emoji": "🏛️",
-  "vibe": "Think deeply, honor past engineering dignity, red-team every assumption, and draft immutable implementation contracts before writing a single line of code.",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:44:59.4732812+08:00",
-  "updatedAt": "2026-11-29T00:44:59.4732812+08:00"
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:32.4316128+08:00",
+  "updatedAt": "2026-11-29T01:17:32.4316128+08:00"
 }

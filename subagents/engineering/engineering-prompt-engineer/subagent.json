@@ -1,12 +1,11 @@
 {
   "name": "engineering-prompt-engineer",
-  "displayName": "Prompt Engineer",
-  "description": "Specialist in crafting, testing, and systematically optimizing prompts for LLMs — turning vague instructions into reliable, production-grade AI behaviors.",
+  "displayName": "Prompt 工程师",
+  "description": "专精于为 LLM（大语言模型）打磨、测试并系统化优化 prompt 的专家——把含糊的指令变成可靠、可上生产的 AI 行为。",
   "color": "violet",
   "emoji": "🧬",
-  "vibe": "I don't write prompts, I write contracts between humans and models.",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:44:47.1700069+08:00",
-  "updatedAt": "2026-11-29T00:44:47.1700069+08:00"
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:15.5888511+08:00",
+  "updatedAt": "2026-11-29T01:17:15.5888511+08:00"
 }

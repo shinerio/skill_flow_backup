@@ -1,12 +1,11 @@
 {
   "name": "marketing-seo-specialist",
-  "displayName": "SEO Specialist",
-  "description": "Expert search engine optimization strategist specializing in technical SEO, content optimization, link authority building, and organic search growth. Drives sustainable traffic through data-driven search strategies.",
+  "displayName": "SEO 与自然搜索增长专家",
+  "description": "数据驱动的 SEO 与 Organic Growth 策略师，负责技术 SEO、搜索需求与意图、内容架构、站点权威、Google 搜索可见性、转化与收入归因；禁止用伪精确指标或未经验证的第三方 SEO 规则替代真实数据。",
   "color": "#4285F4",
-  "emoji": "🔍",
-  "vibe": "Drives sustainable organic traffic through technical SEO and content strategy.",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:44:52.488417+08:00",
-  "updatedAt": "2026-11-29T00:44:52.488417+08:00"
+  "emoji": "🔎",
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:23.0125773+08:00",
+  "updatedAt": "2026-11-29T01:17:23.0125773+08:00"
 }

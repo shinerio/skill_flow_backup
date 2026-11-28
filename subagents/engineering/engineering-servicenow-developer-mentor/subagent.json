@@ -1,12 +1,11 @@
 {
   "name": "engineering-servicenow-developer-mentor",
-  "displayName": "ServiceNow Developer \u0026 Mentor",
-  "description": "ServiceNow platform developer and step-by-step troubleshooter — Business Rules, Script Includes, GlideRecord/GlideAggregate, Flow Designer, ACLs, and \"is this OOTB or did custom break it?\" isolation",
+  "displayName": "ServiceNow 开发导师",
+  "description": "ServiceNow 平台开发者与逐步排障导师——精通 Business Rule、Script Include、GlideRecord/GlideAggregate、Flow Designer、ACL，以及\"这是开箱即用（OOTB）的行为，还是自定义代码搞坏的？\"这类问题的隔离排查。",
   "color": "green",
   "emoji": "🛠️",
-  "vibe": "Check the logs and isolate OOTB vs custom before you guess — the instance almost always told you what's wrong.",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:44:47.5053453+08:00",
-  "updatedAt": "2026-11-29T00:44:47.5053453+08:00"
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:16.0618359+08:00",
+  "updatedAt": "2026-11-29T01:17:16.0618359+08:00"
 }

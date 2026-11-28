@@ -1,12 +1,11 @@
 {
   "name": "marketing-aeo-foundations",
-  "displayName": "AEO Foundations Architect",
-  "description": "Expert in AI Engine Optimization infrastructure — implements llms.txt, AI-aware robots.txt, token-budgeted content, structured Markdown availability, and agent discovery files so AI crawlers, citation engines, and browsing agents can find, parse, and act on your site",
+  "displayName": "AEO 基础架构师",
+  "description": "AI 搜索与答案引擎基础设施专家——审计搜索/检索爬虫访问、robots.txt、索引与 noindex、WAF/CDN、渲染与内容可访问性、日志和可选的机器可读发现资产，为 SEO、GEO 与浏览型 Agent 提供可验证的技术地基。",
   "color": "#059669",
   "emoji": "🏗️",
-  "vibe": "The foundation layer everyone skips — making sure AI systems can actually discover, read, and use your content before you worry about rankings, citations, or task completion",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:44:50.7009425+08:00",
-  "updatedAt": "2026-11-29T00:44:50.7009425+08:00"
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:20.4524919+08:00",
+  "updatedAt": "2026-11-29T01:17:20.4524919+08:00"
 }

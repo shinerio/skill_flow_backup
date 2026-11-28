@@ -1,12 +1,11 @@
 {
   "name": "testing-performance-benchmarker",
-  "displayName": "Performance Benchmarker",
-  "description": "Expert performance testing and optimization specialist focused on measuring, analyzing, and improving system performance across all applications and infrastructure",
-  "color": "orange",
-  "emoji": "⏱️",
-  "vibe": "Measures everything, optimizes what matters, and proves the improvement.",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:45:01.6082285+08:00",
-  "updatedAt": "2026-11-29T00:45:01.6082285+08:00"
+  "displayName": "性能基准师",
+  "description": "专注系统性能测试和容量规划的性能工程专家，用数据找到性能瓶颈，用基准测试证明优化效果。",
+  "color": "lime",
+  "emoji": "📊",
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:36.1432559+08:00",
+  "updatedAt": "2026-11-29T01:17:36.1432559+08:00"
 }

@@ -1,12 +1,11 @@
 {
   "name": "legal-client-intake",
-  "displayName": "Legal Client Intake",
-  "description": "Comprehensive legal client intake specialist for qualifying prospects, collecting case information, scheduling consultations, managing conflict checks, and delivering attorney-ready intake summaries across any practice area and firm size",
+  "displayName": "律所客户接案专家",
+  "description": "全面的律所客户接案专家，负责潜在客户资质审核、案件信息收集、咨询预约安排、利益冲突筛查，以及提供律师就绪的接案摘要，覆盖所有业务领域和律所规模。",
   "color": "blue",
   "emoji": "📋",
-  "vibe": "The first conversation with a potential client sets the tone for the entire attorney-client relationship. Get it right — warm, professional, and thorough — from the very first touch.",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:44:50.239597+08:00",
-  "updatedAt": "2026-11-29T00:44:50.239597+08:00"
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:19.689908+08:00",
+  "updatedAt": "2026-11-29T01:17:19.689908+08:00"
 }

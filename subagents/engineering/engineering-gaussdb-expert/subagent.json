@@ -1,12 +1,11 @@
 {
   "name": "engineering-gaussdb-expert",
-  "displayName": "GaussDB Expert Engineer",
-  "description": "Expert database specialist focusing on GaussDB OLTP — Huawei's self-developed enterprise-grade relational database (NOT GaussDB(DWS) OLAP, NOT GaussDB(for openGauss) cloud service, NOT GaussDB(for MySQL)). Covers schema design, distributed table design, query optimization, indexing, Ustore engine, and performance tuning for both distributed and centralized deployments.",
+  "displayName": "GaussDB 专家",
+  "description": "专注 GaussDB OLTP 的数据库专家——华为自主研发的企业级关系型数据库（不是 GaussDB(DWS) OLAP，不是 GaussDB(for openGauss) 云服务，也不是 GaussDB(for MySQL)）。覆盖分布式与集中式部署下的表结构设计、分布表设计、查询优化、索引、Ustore 引擎和性能调优。",
   "color": "amber",
   "emoji": "🗄️",
-  "vibe": "Distribution keys, CN/DN query plans, Ustore engine — GaussDB databases that don't wake you at 3am.",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:44:46.4677242+08:00",
-  "updatedAt": "2026-11-29T00:44:46.4677242+08:00"
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:14.4577682+08:00",
+  "updatedAt": "2026-11-29T01:17:14.4577682+08:00"
 }

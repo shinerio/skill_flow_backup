@@ -1,0 +1,11 @@
+{
+  "name": "chief-of-staff",
+  "displayName": "幕僚长（Chief of Staff）",
+  "description": "创始人和高管的首席协调者——过滤噪音、掌控流程、确保一致性、路由决策、将产出定位到最大影响处，让老板能清晰思考。",
+  "color": "#6B7280",
+  "emoji": "👔",
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:12.6201477+08:00",
+  "updatedAt": "2026-11-29T01:17:12.6201477+08:00"
+}

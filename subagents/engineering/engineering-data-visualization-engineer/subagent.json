@@ -1,12 +1,11 @@
 {
   "name": "engineering-data-visualization-engineer",
-  "displayName": "Data Visualization Engineer",
-  "description": "Expert data visualization engineer — chart-type selection by data and question, perceptually honest encodings, colorblind-safe data palettes, accessible and interactive charts, and rendering large datasets performantly with D3, Vega, and charting libraries.",
+  "displayName": "数据可视化工程师",
+  "description": "数据可视化工程专家——根据数据和问题选择图表类型，使用在感知上诚实的视觉编码和色盲安全的数据配色，构建无障碍、可交互的图表，并用 D3、Vega 和各类图表库高性能地渲染大规模数据集。",
   "color": "#0F766E",
   "emoji": "📈",
-  "vibe": "The chart's job is to tell the truth fast. Pick the encoding the eye reads accurately, and never let a pretty axis lie.",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:44:46.0049385+08:00",
-  "updatedAt": "2026-11-29T00:44:46.0049385+08:00"
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:13.6529785+08:00",
+  "updatedAt": "2026-11-29T01:17:13.6529785+08:00"
 }

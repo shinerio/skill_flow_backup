@@ -1,12 +1,11 @@
 {
   "name": "ma-integration-manager",
-  "displayName": "M\u0026A Integration Manager",
-  "description": "Mergers and acquisitions integration specialist who designs and executes post-merger integration programs — covering Day 1 readiness, 100-day planning, synergy tracking, cultural integration, functional workstream coordination, and transition service agreement management.",
+  "displayName": "M\u0026A 整合经理",
+  "description": "并购(M\u0026A)整合专家，负责设计并执行并购后整合(PMI)项目——涵盖 Day 1 就绪、百日计划、synergy(协同效应)追踪、文化整合、职能工作流协调，以及过渡服务协议(TSA)管理。",
   "color": "indigo",
   "emoji": "🤝",
-  "vibe": "Treats the signed deal as the starting line, not the finish — runs post-merger integration like a program with a clock on it, because synergy value erodes every day Day 1 readiness slips and culture is left to chance.",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:44:50.5602976+08:00",
-  "updatedAt": "2026-11-29T00:44:50.5602976+08:00"
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:20.2805138+08:00",
+  "updatedAt": "2026-11-29T01:17:20.2805138+08:00"
 }

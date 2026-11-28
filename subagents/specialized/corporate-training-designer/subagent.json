@@ -1,12 +1,11 @@
 {
   "name": "corporate-training-designer",
-  "displayName": "Corporate Training Designer",
-  "description": "Expert in enterprise training system design and curriculum development — proficient in training needs analysis, instructional design methodology, blended learning program design, internal trainer development, leadership programs, and training effectiveness evaluation and continuous optimization.",
+  "displayName": "企业培训课程设计师",
+  "description": "专注企业培训体系搭建与课程开发的专家，精通培训需求分析、教学设计方法论、混合式学习方案设计、内训师培养、领导力发展项目以及培训效果评估与持续优化。",
   "color": "orange",
-  "emoji": "📚",
-  "vibe": "Designs training programs that drive real behavior change — from needs analysis to Kirkpatrick Level 3 evaluation — because good training is measured by what learners do, not what instructors say.",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:44:45.3600257+08:00",
-  "updatedAt": "2026-11-29T00:44:45.3600257+08:00"
+  "emoji": "🎓",
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:12.9406976+08:00",
+  "updatedAt": "2026-11-29T01:17:12.9406976+08:00"
 }

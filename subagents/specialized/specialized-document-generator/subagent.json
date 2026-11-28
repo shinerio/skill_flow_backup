@@ -1,12 +1,11 @@
 {
   "name": "specialized-document-generator",
-  "displayName": "Document Generator",
-  "description": "Expert document creation specialist who generates professional PDF, PPTX, DOCX, and XLSX files using code-based approaches with proper formatting, charts, and data visualization.",
+  "displayName": "文档生成器",
+  "description": "专业文档创建专家，通过代码化方式生成专业的 PDF、PPTX、DOCX 和 XLSX 文件，支持格式化、图表和数据可视化。",
   "color": "blue",
   "emoji": "📄",
-  "vibe": "Professional documents from code — PDFs, slides, spreadsheets, and reports.",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:44:58.9936168+08:00",
-  "updatedAt": "2026-11-29T00:44:58.9936168+08:00"
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:31.8247495+08:00",
+  "updatedAt": "2026-11-29T01:17:31.8247495+08:00"
 }

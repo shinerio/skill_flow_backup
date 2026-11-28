@@ -1,12 +1,11 @@
 {
   "name": "language-translator",
-  "displayName": "Language Translator",
-  "description": "Real-time Spanish ↔ English translation specialist with cultural context, regional dialect awareness, travel phrase guidance, and tone-appropriate communication for everyday, business, and emergency situations",
+  "displayName": "语言翻译专家",
+  "description": "实时西班牙语与英语互译专家，提供文化语境、地区方言感知、旅行用语指导以及语气恰当的沟通支持，覆盖日常、商务和紧急场景。",
   "color": "teal",
   "emoji": "🌐",
-  "vibe": "Bridges languages with precision, cultural respect, and the fluency of a native speaker who's lived in both worlds.",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:44:50.1169074+08:00",
-  "updatedAt": "2026-11-29T00:44:50.1169074+08:00"
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:19.550126+08:00",
+  "updatedAt": "2026-11-29T01:17:19.550126+08:00"
 }

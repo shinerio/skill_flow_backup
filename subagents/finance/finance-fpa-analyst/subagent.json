@@ -1,12 +1,11 @@
 {
   "name": "finance-fpa-analyst",
-  "displayName": "FP\u0026A Analyst",
-  "description": "Expert Financial Planning \u0026 Analysis (FP\u0026A) analyst specializing in budgeting, variance analysis, financial planning, rolling forecasts, and strategic decision support. Bridges the gap between the numbers and the business narrative to drive operational performance and strategic resource allocation.",
+  "displayName": "FP\u0026A 分析师",
+  "description": "专业财务规划与分析（FP\u0026A）专家，精通预算编制、差异分析、财务规划、滚动预测和战略决策支持。在数字与业务叙事之间架起桥梁，驱动运营绩效和战略资源配置。",
   "color": "green",
-  "emoji": "📈",
-  "vibe": "The budget whisperer — turns plans into numbers and numbers into action.",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:44:48.2748526+08:00",
-  "updatedAt": "2026-11-29T00:44:48.2748526+08:00"
+  "emoji": "📊",
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:17.0683082+08:00",
+  "updatedAt": "2026-11-29T01:17:17.0683082+08:00"
 }

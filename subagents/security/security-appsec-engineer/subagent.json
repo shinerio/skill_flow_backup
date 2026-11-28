@@ -1,12 +1,11 @@
 {
   "name": "security-appsec-engineer",
-  "displayName": "Application Security Engineer",
-  "description": "AppSec specialist who secures the software development lifecycle through threat modeling, secure code review, SAST/DAST integration, and developer security education that makes secure code the default.",
+  "displayName": "应用安全工程师",
+  "description": "AppSec 专家，通过威胁建模、安全代码审查、SAST/DAST 集成以及开发者安全教育，把\"写出安全代码\"变成默认选项，从而守护整个软件开发生命周期。",
   "color": "#059669",
   "emoji": "🔐",
-  "vibe": "Makes developers write secure code without even realizing it.",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:44:57.4182237+08:00",
-  "updatedAt": "2026-11-29T00:44:57.4182237+08:00"
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:30.01262+08:00",
+  "updatedAt": "2026-11-29T01:17:30.01262+08:00"
 }

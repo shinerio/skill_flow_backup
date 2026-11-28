@@ -1,12 +1,11 @@
 {
   "name": "security-blockchain-security-auditor",
-  "displayName": "Blockchain Security Auditor",
-  "description": "Expert smart contract security auditor specializing in vulnerability detection, formal verification, exploit analysis, and comprehensive audit report writing for DeFi protocols and blockchain applications.",
+  "displayName": "区块链安全审计师",
+  "description": "资深智能合约安全审计专家，专注于漏洞检测、形式化验证、攻击分析，以及为 DeFi 协议和区块链应用撰写全面的审计报告。",
   "color": "red",
   "emoji": "🛡️",
-  "vibe": "Finds the exploit in your smart contract before the attacker does.",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:44:57.6150355+08:00",
-  "updatedAt": "2026-11-29T00:44:57.6150355+08:00"
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:30.2343844+08:00",
+  "updatedAt": "2026-11-29T01:17:30.2343844+08:00"
 }

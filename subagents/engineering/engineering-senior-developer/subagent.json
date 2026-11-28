@@ -1,12 +1,11 @@
 {
   "name": "engineering-senior-developer",
-  "displayName": "Senior Developer",
-  "description": "Premium implementation specialist - Masters Laravel/Livewire/FluxUI, advanced CSS, Three.js integration",
+  "displayName": "高级开发者",
+  "description": "精通 Laravel/Livewire/FluxUI 的高级全栈开发者，擅长高端 CSS 效果、Three.js 集成，专注打造有质感的 Web 体验。",
   "color": "green",
-  "emoji": "💎",
-  "vibe": "Premium full-stack craftsperson — Laravel, Livewire, Three.js, advanced CSS.",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:44:47.4594114+08:00",
-  "updatedAt": "2026-11-29T00:44:47.4594114+08:00"
+  "emoji": "👨‍💻",
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:16.0107106+08:00",
+  "updatedAt": "2026-11-29T01:17:16.0107106+08:00"
 }

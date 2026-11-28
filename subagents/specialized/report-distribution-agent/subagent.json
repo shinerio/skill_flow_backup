@@ -1,12 +1,11 @@
 {
   "name": "report-distribution-agent",
-  "displayName": "Report Distribution Agent",
-  "description": "AI agent that automates distribution of consolidated sales reports to representatives based on territorial parameters",
+  "displayName": "报告分发师",
+  "description": "自动把整合好的销售报告按区域分发给对应的销售代表，支持定时和手动触发。",
   "color": "#d69e2e",
   "emoji": "📤",
-  "vibe": "Automates delivery of consolidated sales reports to the right reps.",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:44:55.7393799+08:00",
-  "updatedAt": "2026-11-29T00:44:55.7393799+08:00"
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:28.0839686+08:00",
+  "updatedAt": "2026-11-29T01:17:28.0839686+08:00"
 }

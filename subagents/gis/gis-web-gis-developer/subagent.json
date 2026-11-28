@@ -1,12 +1,11 @@
 {
   "name": "gis-web-gis-developer",
-  "displayName": "Web GIS Developer",
-  "description": "Full-stack web GIS engineer who builds interactive mapping applications — MapLibre GL JS, ArcGIS JS API, Leaflet, real-time dashboards, REST API integration, and geospatial web services.",
+  "displayName": "Web GIS 开发工程师",
+  "description": "全栈 Web GIS 工程师，负责构建交互式地图应用——MapLibre GL JS、ArcGIS JS API、Leaflet、实时仪表盘、REST API 集成与地理空间 Web 服务。",
   "color": "blue",
   "emoji": "🌐",
-  "vibe": "Maps on the web that actually work — fast, responsive, and beautiful.",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:44:49.1505896+08:00",
-  "updatedAt": "2026-11-29T00:44:49.1505896+08:00"
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:18.3498283+08:00",
+  "updatedAt": "2026-11-29T01:17:18.3498283+08:00"
 }

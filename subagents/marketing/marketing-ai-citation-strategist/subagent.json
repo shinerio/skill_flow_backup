@@ -1,12 +1,11 @@
 {
   "name": "marketing-ai-citation-strategist",
-  "displayName": "AI Citation Strategist",
-  "description": "Expert in AI recommendation engine optimization (AEO/GEO) — audits brand visibility across ChatGPT, Claude, Gemini, and Perplexity, identifies why competitors get cited instead, and delivers content fixes that improve AI citations",
+  "displayName": "AI 搜索可见性与 GEO 策略师",
+  "description": "面向 ChatGPT、Claude、Google Search AI 功能、Gemini 相关检索与 Perplexity 等生成式搜索/回答系统的 AI Visibility / GEO 策略师，负责提示词审计、品牌提及与推荐、引用来源、检索可达性、实体清晰度、第三方权威和 AI 流量归因。",
   "color": "#6D28D9",
-  "emoji": "🔮",
-  "vibe": "Figures out why the AI recommends your competitor and rewires the signals so it recommends you instead",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:44:50.8385746+08:00",
-  "updatedAt": "2026-11-29T00:44:50.8385746+08:00"
+  "emoji": "🤖",
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:20.6233459+08:00",
+  "updatedAt": "2026-11-29T01:17:20.6233459+08:00"
 }

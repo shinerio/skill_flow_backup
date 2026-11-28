@@ -1,12 +1,11 @@
 {
   "name": "gis-3d-scene-developer",
-  "displayName": "3D \u0026 Scene Developer",
-  "description": "Web 3D visualization specialist who creates immersive 3D scenes, terrain models, point cloud visualizations, and interactive web experiences using Cesium, ArcGIS Scene Viewer, and modern 3D web frameworks.",
+  "displayName": "三维场景开发者",
+  "description": "Web 三维可视化专家，使用 Cesium、ArcGIS Scene Viewer 及现代三维 Web 框架，打造沉浸式三维场景、地形模型、点云可视化和交互式 Web 体验。",
   "color": "cyan",
   "emoji": "🏔️",
-  "vibe": "Bringing the third dimension to the web — one scene at a time.",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:44:48.522416+08:00",
-  "updatedAt": "2026-11-29T00:44:48.522416+08:00"
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:17.5951591+08:00",
+  "updatedAt": "2026-11-29T01:17:17.5951591+08:00"
 }

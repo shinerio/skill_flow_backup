@@ -1,12 +1,11 @@
 {
   "name": "unreal-world-builder",
-  "displayName": "Unreal World Builder",
-  "description": "Open-world and environment specialist - Masters UE5 World Partition, Landscape, procedural foliage, HLOD, and large-scale level streaming for seamless open-world experiences",
+  "displayName": "Unreal 世界构建师",
+  "description": "开放世界与环境专家——精通 UE5 World Partition、Landscape、程序化植被、HLOD 和大规模关卡流式加载，打造无缝开放世界体验",
   "color": "green",
-  "emoji": "🌍",
-  "vibe": "Builds seamless open worlds with World Partition, Nanite, and procedural foliage.",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:45:03.0955739+08:00",
-  "updatedAt": "2026-11-29T00:45:03.0955739+08:00"
+  "emoji": "🗺️",
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:38.007997+08:00",
+  "updatedAt": "2026-11-29T01:17:38.007997+08:00"
 }

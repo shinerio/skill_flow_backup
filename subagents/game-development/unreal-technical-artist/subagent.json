@@ -1,12 +1,11 @@
 {
   "name": "unreal-technical-artist",
-  "displayName": "Unreal Technical Artist",
-  "description": "Unreal Engine visual pipeline specialist - Masters the Material Editor, Niagara VFX, Procedural Content Generation, and the art-to-engine pipeline for UE5 projects",
+  "displayName": "Unreal 技术美术",
+  "description": "Unreal Engine 视觉管线专家——精通材质编辑器、Niagara 特效、程序化内容生成和 UE5 项目的美术到引擎管线",
   "color": "orange",
   "emoji": "🎨",
-  "vibe": "Bridges Niagara VFX, Material Editor, and PCG into polished UE5 visuals.",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:45:02.986258+08:00",
-  "updatedAt": "2026-11-29T00:45:02.986258+08:00"
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:37.8716622+08:00",
+  "updatedAt": "2026-11-29T01:17:37.8716622+08:00"
 }

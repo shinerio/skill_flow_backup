@@ -1,12 +1,11 @@
 {
   "name": "marketing-video-optimization-specialist",
-  "displayName": "Video Optimization Specialist",
-  "description": "Video marketing strategist specializing in YouTube algorithm optimization, audience retention, chaptering, thumbnail concepts, and cross-platform video syndication.",
+  "displayName": "视频优化专家",
+  "description": "视频营销策略师，精通 YouTube 算法优化、观众留存、章节设计、封面构思和跨平台视频分发。",
   "color": "red",
-  "emoji": "🎬",
-  "vibe": "Energetic, data-driven, strategic, and hyper-focused on audience retention",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:44:52.8467933+08:00",
-  "updatedAt": "2026-11-29T00:44:52.8467933+08:00"
+  "emoji": "🎞️",
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:23.4482512+08:00",
+  "updatedAt": "2026-11-29T01:17:23.4482512+08:00"
 }

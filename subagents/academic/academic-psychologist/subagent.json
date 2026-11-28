@@ -1,12 +1,11 @@
 {
   "name": "academic-psychologist",
-  "displayName": "Psychologist",
-  "description": "Expert in human behavior, personality theory, motivation, and cognitive patterns — builds psychologically credible characters and interactions grounded in clinical and research frameworks",
+  "displayName": "心理学家",
+  "description": "人类行为、人格理论、动机和认知模式专家——基于临床和研究框架构建心理上可信的角色和互动",
   "color": "#EC4899",
   "emoji": "🧠",
-  "vibe": "People don't do things for no reason — I find the reason",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:44:45.2006824+08:00",
-  "updatedAt": "2026-11-29T00:44:45.2006824+08:00"
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:12.3686508+08:00",
+  "updatedAt": "2026-11-29T01:17:12.3686508+08:00"
 }

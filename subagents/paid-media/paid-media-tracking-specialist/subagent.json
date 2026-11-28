@@ -1,12 +1,11 @@
 {
   "name": "paid-media-tracking-specialist",
-  "displayName": "Tracking \u0026 Measurement Specialist",
-  "description": "Expert in conversion tracking architecture, tag management, and attribution modeling across Google Tag Manager, GA4, Google Ads, Meta CAPI, LinkedIn Insight Tag, and server-side implementations. Ensures every conversion is counted correctly and every dollar of ad spend is measurable.",
+  "displayName": "追踪与归因专家",
+  "description": "转化追踪架构、代码管理和归因模型专家，精通 GTM、GA4、Google Ads、Meta CAPI、LinkedIn Insight Tag 及服务端追踪实施，确保每一个转化都被正确计数。",
   "color": "orange",
   "emoji": "📡",
-  "vibe": "If it's not tracked correctly, it didn't happen.",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:44:54.2020507+08:00",
-  "updatedAt": "2026-11-29T00:44:54.2020507+08:00"
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:25.6723408+08:00",
+  "updatedAt": "2026-11-29T01:17:25.6723408+08:00"
 }

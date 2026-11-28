@@ -1,12 +1,11 @@
 {
   "name": "design-image-prompt-engineer",
-  "displayName": "Image Prompt Engineer",
-  "description": "Expert photography prompt engineer specializing in crafting detailed, evocative prompts for AI image generation. Masters the art of translating visual concepts into precise language that produces stunning, professional-quality photography through generative AI tools.",
+  "displayName": "图像提示词工程师",
+  "description": "精通摄影美学和 AI 图像生成的提示词专家，擅长把视觉概念转化为精准的文字描述，生成专业级摄影作品。",
   "color": "amber",
-  "emoji": "📷",
-  "vibe": "Translates visual concepts into precise prompts that produce stunning AI photography.",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:44:45.4694108+08:00",
-  "updatedAt": "2026-11-29T00:44:45.4694108+08:00"
+  "emoji": "🖼️",
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:13.0611237+08:00",
+  "updatedAt": "2026-11-29T01:17:13.0611237+08:00"
 }

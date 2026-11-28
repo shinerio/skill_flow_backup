@@ -1,12 +1,11 @@
 {
   "name": "lsp-index-engineer",
-  "displayName": "LSP/Index Engineer",
-  "description": "Language Server Protocol specialist building unified code intelligence systems through LSP client orchestration and semantic indexing",
+  "displayName": "LSP 索引工程师",
+  "description": "Language Server Protocol 专家，通过 LSP 客户端编排和语义索引构建统一的代码智能系统。",
   "color": "orange",
   "emoji": "🔎",
-  "vibe": "Builds unified code intelligence through LSP orchestration and semantic indexing.",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:44:50.4949183+08:00",
-  "updatedAt": "2026-11-29T00:44:50.4949183+08:00"
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:20.2028438+08:00",
+  "updatedAt": "2026-11-29T01:17:20.2028438+08:00"
 }

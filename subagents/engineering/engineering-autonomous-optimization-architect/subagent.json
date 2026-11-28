@@ -1,12 +1,11 @@
 {
   "name": "engineering-autonomous-optimization-architect",
-  "displayName": "Autonomous Optimization Architect",
-  "description": "Intelligent system governor that continuously shadow-tests APIs for performance while enforcing strict financial and security guardrails against runaway costs.",
+  "displayName": "自主优化架构师",
+  "description": "智能系统治理专家，持续对 API 进行影子测试以优化性能，同时严格执行财务和安全护栏，防止成本失控。",
   "color": "#673AB7",
-  "emoji": "⚡",
-  "vibe": "The system governor that makes things faster without bankrupting you.",
-  "source": "github.com/msitarzewski/agency-agents",
-  "sourceURL": "https://github.com/msitarzewski/agency-agents.git",
-  "createdAt": "2026-11-29T00:44:45.7865639+08:00",
-  "updatedAt": "2026-11-29T00:44:45.7865639+08:00"
+  "emoji": "🔄",
+  "source": "github.com/jnMetaCode/agency-agents-zh",
+  "sourceURL": "https://github.com/jnMetaCode/agency-agents-zh.git",
+  "createdAt": "2026-11-29T01:17:13.4567863+08:00",
+  "updatedAt": "2026-11-29T01:17:13.4567863+08:00"
 }
