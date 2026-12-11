@@ -1,13 +1,14 @@
 {
+  "Category": "Security",
+  "ContentHash": "content:ad8735111c4782a4c2b0407138abef8608e763d25f8e06781fe3661a78fb37b4",
   "ID": "010d273c-b821-4c6f-9bd8-e839b1813d27",
+  "InstalledAt": "2026-12-11T23:15:01.197642+08:00",
+  "LatestSHA": "",
   "Name": "lean",
   "Path": "skills/Security/lean",
-  "Category": "Security",
   "Source": "github",
-  "SourceURL": "https://github.com/cloudflare/security-audit-skill",
-  "SourceSubPath": "bench/audit-variants/lean",
   "SourceSHA": "0af7d42f2e1f57bcf3b9fe9fb461f2798d84fcb4",
-  "LatestSHA": "",
-  "InstalledAt": "2026-12-11T23:15:01.197642+08:00",
+  "SourceSubPath": "bench/audit-variants/lean",
+  "SourceURL": "https://github.com/cloudflare/security-audit-skill",
   "UpdatedAt": "2026-12-11T23:15:01.214032+08:00"
 }

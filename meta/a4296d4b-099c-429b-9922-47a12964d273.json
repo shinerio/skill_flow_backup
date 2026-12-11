@@ -1,13 +1,14 @@
 {
+  "Category": "Develop",
+  "ContentHash": "content:0fccca669e39e7d05729ca8f4e117a0b348960d459ddf705e8717aa8ef1932be",
   "ID": "a4296d4b-099c-429b-9922-47a12964d273",
+  "InstalledAt": "2026-03-12T00:03:46.6924392+08:00",
+  "LatestSHA": "",
   "Name": "systematic-debugging",
   "Path": "skills/Develop/systematic-debugging",
-  "Category": "Develop",
   "Source": "github",
-  "SourceURL": "https://github.com/obra/superpowers",
-  "SourceSubPath": "skills/systematic-debugging",
   "SourceSHA": "22f0b463e7a5e579904dd6211a520321035526f7",
-  "LatestSHA": "",
-  "InstalledAt": "2026-03-12T00:03:46.6924392+08:00",
+  "SourceSubPath": "skills/systematic-debugging",
+  "SourceURL": "https://github.com/obra/superpowers",
   "UpdatedAt": "2026-11-06T23:42:57.64507+08:00"
 }

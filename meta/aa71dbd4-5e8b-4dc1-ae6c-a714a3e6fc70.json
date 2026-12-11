@@ -1,13 +1,14 @@
 {
+  "Category": "Develop",
+  "ContentHash": "content:7d3bf085c37626e786587c7a30eb04957aeed17681eb10391ea9469705ef49d4",
   "ID": "aa71dbd4-5e8b-4dc1-ae6c-a714a3e6fc70",
+  "InstalledAt": "2026-03-12T00:03:47.0107571+08:00",
+  "LatestSHA": "",
   "Name": "verification-before-completion",
   "Path": "skills/Develop/verification-before-completion",
-  "Category": "Develop",
   "Source": "github",
-  "SourceURL": "https://github.com/obra/superpowers",
-  "SourceSubPath": "skills/verification-before-completion",
   "SourceSHA": "3be5aad3dd2400ef23b15680969f4bcd3b6d7b8b",
-  "LatestSHA": "",
-  "InstalledAt": "2026-03-12T00:03:47.0107571+08:00",
+  "SourceSubPath": "skills/verification-before-completion",
+  "SourceURL": "https://github.com/obra/superpowers",
   "UpdatedAt": "2026-08-28T22:23:48.935916+08:00"
 }

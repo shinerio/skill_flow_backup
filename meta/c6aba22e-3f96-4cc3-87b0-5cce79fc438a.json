@@ -1,13 +1,14 @@
 {
+  "Category": "Draw",
+  "ContentHash": "content:ed4b03a34be9f7853551e5a546b591d4cc83e5fd6bc18b9a3733f8589f6f4b85",
   "ID": "c6aba22e-3f96-4cc3-87b0-5cce79fc438a",
+  "InstalledAt": "2026-03-09T16:49:17.5251343+08:00",
+  "LatestSHA": "",
   "Name": "obsidian-canvas-creator",
   "Path": "skills/Draw/obsidian-canvas-creator",
-  "Category": "Draw",
   "Source": "github",
-  "SourceURL": "https://github.com/axtonliu/axton-obsidian-visual-skills",
-  "SourceSubPath": "obsidian-canvas-creator",
   "SourceSHA": "e527abea65e5ea55f6eb8e39bfe351d7ee12ff8e",
-  "LatestSHA": "",
-  "InstalledAt": "2026-03-09T16:49:17.5251343+08:00",
+  "SourceSubPath": "obsidian-canvas-creator",
+  "SourceURL": "https://github.com/axtonliu/axton-obsidian-visual-skills",
   "UpdatedAt": "2026-03-14T19:08:36.0274289+08:00"
 }
