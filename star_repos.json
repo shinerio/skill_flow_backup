@@ -58,5 +58,10 @@
     "url": "https://github.com/google-gemini/demolab.git",
     "name": "google-gemini/demolab",
     "source": "github.com/google-gemini/demolab"
+  },
+  {
+    "url": "https://github.com/cloudflare/security-audit-skill",
+    "name": "cloudflare/security-audit-skill",
+    "source": "github.com/cloudflare/security-audit-skill"
   }
 ]
