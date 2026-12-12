@@ -1,67 +1,80 @@
 [
   {
-    "url": "git@github.com:anthropics/skills.git",
+    "kind": "skill",
     "name": "anthropics/skills",
-    "source": "github.com/anthropics/skills"
+    "source": "github.com/anthropics/skills",
+    "url": "git@github.com:anthropics/skills.git"
   },
   {
-    "url": "https://github.com/ComposioHQ/awesome-claude-skills.git",
+    "kind": "skill",
     "name": "ComposioHQ/awesome-claude-skills",
-    "source": "github.com/composiohq/awesome-claude-skills"
+    "source": "github.com/composiohq/awesome-claude-skills",
+    "url": "https://github.com/ComposioHQ/awesome-claude-skills.git"
   },
   {
-    "url": "https://github.com/axtonliu/axton-obsidian-visual-skills.git",
+    "kind": "skill",
     "name": "axtonliu/axton-obsidian-visual-skills",
-    "source": "github.com/axtonliu/axton-obsidian-visual-skills"
+    "source": "github.com/axtonliu/axton-obsidian-visual-skills",
+    "url": "https://github.com/axtonliu/axton-obsidian-visual-skills.git"
   },
   {
-    "url": "https://github.com/affaan-m/everything-claude-code.git",
+    "kind": "skill",
     "name": "affaan-m/everything-claude-code",
-    "source": "github.com/affaan-m/everything-claude-code"
+    "source": "github.com/affaan-m/everything-claude-code",
+    "url": "https://github.com/affaan-m/everything-claude-code.git"
   },
   {
-    "url": "https://github.com/shinerio/shinerio-marketplace.git",
+    "kind": "skill",
     "name": "shinerio/shinerio-marketplace",
-    "source": "github.com/shinerio/shinerio-marketplace"
+    "source": "github.com/shinerio/shinerio-marketplace",
+    "url": "https://github.com/shinerio/shinerio-marketplace.git"
   },
   {
-    "url": "ssh://git@szv-open.codehub.huawei.com:2222/innersource/MagicLamp_G/MagicLamp_VibeSddSuite.git",
+    "kind": "skill",
     "name": "innersource/MagicLamp_G/MagicLamp_VibeSddSuite",
-    "source": "szv-open.codehub.huawei.com:2222/innersource/magiclamp_g/magiclamp_vibesddsuite"
+    "source": "szv-open.codehub.huawei.com:2222/innersource/magiclamp_g/magiclamp_vibesddsuite",
+    "url": "ssh://git@szv-open.codehub.huawei.com:2222/innersource/MagicLamp_G/MagicLamp_VibeSddSuite.git"
   },
   {
-    "url": "https://github.com/obra/superpowers.git",
+    "kind": "skill",
     "name": "obra/superpowers",
-    "source": "github.com/obra/superpowers"
+    "source": "github.com/obra/superpowers",
+    "url": "https://github.com/obra/superpowers.git"
   },
   {
-    "url": "https://github.com/zarazhangrui/frontend-slides.git",
+    "kind": "skill",
     "name": "zarazhangrui/frontend-slides",
-    "source": "github.com/zarazhangrui/frontend-slides"
+    "source": "github.com/zarazhangrui/frontend-slides",
+    "url": "https://github.com/zarazhangrui/frontend-slides.git"
   },
   {
-    "url": "https://codehub-dg-g.huawei.com/x00675319/skills.git",
+    "kind": "skill",
     "name": "x00675319/skills",
-    "source": "codehub-dg-g.huawei.com/x00675319/skills"
+    "source": "codehub-dg-g.huawei.com/x00675319/skills",
+    "url": "https://codehub-dg-g.huawei.com/x00675319/skills.git"
   },
   {
-    "url": "https://github.com/garrytan/gstack.git",
+    "kind": "skill",
     "name": "garrytan/gstack",
-    "source": "github.com/garrytan/gstack"
+    "source": "github.com/garrytan/gstack",
+    "url": "https://github.com/garrytan/gstack.git"
   },
   {
-    "url": "https://github.com/obsidianmd/obsidian-skills.git",
+    "kind": "skill",
     "name": "obsidianmd/obsidian-skills",
-    "source": "github.com/obsidianmd/obsidian-skills"
+    "source": "github.com/obsidianmd/obsidian-skills",
+    "url": "https://github.com/obsidianmd/obsidian-skills.git"
   },
   {
-    "url": "https://github.com/google-gemini/demolab.git",
+    "kind": "skill",
     "name": "google-gemini/demolab",
-    "source": "github.com/google-gemini/demolab"
+    "source": "github.com/google-gemini/demolab",
+    "url": "https://github.com/google-gemini/demolab.git"
   },
   {
-    "url": "https://github.com/cloudflare/security-audit-skill",
+    "kind": "skill",
     "name": "cloudflare/security-audit-skill",
-    "source": "github.com/cloudflare/security-audit-skill"
+    "source": "github.com/cloudflare/security-audit-skill",
+    "url": "https://github.com/cloudflare/security-audit-skill"
   }
 ]

@@ -1,13 +1,14 @@
 {
+  "Category": "Develop",
+  "ContentHash": "content:1733e6dab0a6010d9f4144324b418392302a3fc85d4ebc66d1c8ef8748874763",
   "ID": "54b823dc-1b79-4ca3-9ca3-09ad4c1b047c",
+  "InstalledAt": "2026-03-12T00:03:47.0882357+08:00",
+  "LatestSHA": "522986dabe61efd8bee711a6ffe30df679cf6195",
   "Name": "writing-plans",
   "Path": "skills/Develop/writing-plans",
-  "Category": "Develop",
   "Source": "github",
-  "SourceURL": "https://github.com/obra/superpowers",
-  "SourceSubPath": "skills/writing-plans",
   "SourceSHA": "8ca22dba9a94f28898bbce59f2537ff4d87c747d",
-  "LatestSHA": "522986dabe61efd8bee711a6ffe30df679cf6195",
-  "InstalledAt": "2026-03-12T00:03:47.0882357+08:00",
+  "SourceSubPath": "skills/writing-plans",
+  "SourceURL": "https://github.com/obra/superpowers",
   "UpdatedAt": "2026-10-11T21:48:09.033607+08:00"
 }

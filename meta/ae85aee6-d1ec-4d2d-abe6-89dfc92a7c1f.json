@@ -1,13 +1,14 @@
 {
+  "Category": "Security",
+  "ContentHash": "content:4b8f1c3edcfca30846976449812167cdeb9d29f2a0b5a38a0d7aec92e475f482",
   "ID": "ae85aee6-d1ec-4d2d-abe6-89dfc92a7c1f",
+  "InstalledAt": "2026-12-11T23:15:01.224406+08:00",
+  "LatestSHA": "",
   "Name": "security-audit",
   "Path": "skills/Security/security-audit",
-  "Category": "Security",
   "Source": "github",
-  "SourceURL": "https://github.com/cloudflare/security-audit-skill",
-  "SourceSubPath": "skills/security-audit",
   "SourceSHA": "b76cf16b6b6b9d386f37ca15dbc8b4d292c9a7f6",
-  "LatestSHA": "",
-  "InstalledAt": "2026-12-11T23:15:01.224406+08:00",
+  "SourceSubPath": "skills/security-audit",
+  "SourceURL": "https://github.com/cloudflare/security-audit-skill",
   "UpdatedAt": "2026-12-11T23:15:01.242489+08:00"
 }
