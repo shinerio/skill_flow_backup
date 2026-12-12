@@ -2,14 +2,14 @@
   "servers": [
     {
       "name": "drawio",
-      "enabled": true,
+      "enabled": false,
       "transport": "stdio",
       "command": "npx",
       "args": [
         "@next-ai-drawio/mcp-server@latest"
       ],
       "createdAt": "2026-12-11T12:06:20.502025Z",
-      "updatedAt": "2026-12-11T12:06:20.502025Z"
+      "updatedAt": "2026-12-12T13:30:40.876757Z"
     }
   ]
 }
