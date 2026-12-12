@@ -1,14 +1,13 @@
 {
-  "Category": "Document",
-  "ContentHash": "content:514dc42ea436f13b1e93a5c8e10ea7b38e700200b703d9a4efe64184d3f42157",
   "ID": "eefcc9f2-aab0-4e8e-8a2d-55a7d4462e1d",
-  "InstalledAt": "2026-03-07T11:42:54.906792+08:00",
-  "LatestSHA": "",
   "Name": "file-organizer",
   "Path": "skills/Document/file-organizer",
+  "Category": "Document",
   "Source": "github",
-  "SourceSHA": "044d48b594f060c164f3b20fac9ea01374721bca",
-  "SourceSubPath": "file-organizer",
   "SourceURL": "https://github.com/ComposioHQ/awesome-claude-skills",
+  "SourceSubPath": "file-organizer",
+  "SourceSHA": "044d48b594f060c164f3b20fac9ea01374721bca",
+  "LatestSHA": "",
+  "InstalledAt": "2026-03-07T11:42:54.906792+08:00",
   "UpdatedAt": "2026-03-07T11:42:55.094994+08:00"
 }

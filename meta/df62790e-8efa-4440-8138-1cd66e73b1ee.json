@@ -1,14 +1,13 @@
 {
-  "Category": "Develop",
-  "ContentHash": "content:8bdd177ec4dd90ff667a7e5089d7bb417430eeaca398b08b9b9f364631f54771",
   "ID": "df62790e-8efa-4440-8138-1cd66e73b1ee",
-  "InstalledAt": "2026-03-12T00:03:46.8582272+08:00",
-  "LatestSHA": "",
   "Name": "using-git-worktrees",
   "Path": "skills/Develop/using-git-worktrees",
+  "Category": "Develop",
   "Source": "github",
-  "SourceSHA": "bc868020bbcec32bbaf9d6b51fa0538dba0b487f",
-  "SourceSubPath": "skills/using-git-worktrees",
   "SourceURL": "https://github.com/obra/superpowers",
+  "SourceSubPath": "skills/using-git-worktrees",
+  "SourceSHA": "bc868020bbcec32bbaf9d6b51fa0538dba0b487f",
+  "LatestSHA": "",
+  "InstalledAt": "2026-03-12T00:03:46.8582272+08:00",
   "UpdatedAt": "2026-08-28T22:23:49.988339+08:00"
 }

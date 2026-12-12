@@ -1,14 +1,13 @@
 {
-  "Category": "Develop",
-  "ContentHash": "content:7815621a5bccc6168675dd4b9fbc793486ddb9d2eb93526db7baa3ad6a42b445",
   "ID": "d5b22c27-a721-42dc-87ff-1b545fddcc71",
-  "InstalledAt": "2026-03-12T00:03:46.2184991+08:00",
-  "LatestSHA": "",
   "Name": "dispatching-parallel-agents",
   "Path": "skills/Develop/dispatching-parallel-agents",
+  "Category": "Develop",
   "Source": "github",
-  "SourceSHA": "6dbbbda3baeff8407f3dddb0cc9e8a9495a273bc",
-  "SourceSubPath": "skills/dispatching-parallel-agents",
   "SourceURL": "https://github.com/obra/superpowers",
+  "SourceSubPath": "skills/dispatching-parallel-agents",
+  "SourceSHA": "6dbbbda3baeff8407f3dddb0cc9e8a9495a273bc",
+  "LatestSHA": "",
+  "InstalledAt": "2026-03-12T00:03:46.2184991+08:00",
   "UpdatedAt": "2026-08-28T22:23:49.690219+08:00"
 }

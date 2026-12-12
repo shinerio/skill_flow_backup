@@ -1,14 +1,13 @@
 {
-  "Category": "Document",
-  "ContentHash": "content:d837993c433cdfe25cc22544a142546c4558a40c7641bb6a58d61ea9b1d52be2",
   "ID": "04dfde5f-8d12-4bb3-99ad-5275023c2bf0",
-  "InstalledAt": "2026-03-07T12:08:29.1118627+08:00",
-  "LatestSHA": "",
   "Name": "xlsx",
   "Path": "skills/Document/xlsx",
+  "Category": "Document",
   "Source": "github",
-  "SourceSHA": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
-  "SourceSubPath": "skills/xlsx",
   "SourceURL": "https://github.com/anthropics/skills",
+  "SourceSubPath": "skills/xlsx",
+  "SourceSHA": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+  "LatestSHA": "",
+  "InstalledAt": "2026-03-07T12:08:29.1118627+08:00",
   "UpdatedAt": "2026-11-22T22:15:50.2706013+08:00"
 }

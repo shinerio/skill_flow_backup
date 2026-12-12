@@ -1,14 +1,13 @@
 {
-  "Category": "Develop",
-  "ContentHash": "content:3d4b8d3423c44430a816fcabce6b07e58d1207dd97eeb614a67cea2639d3ee47",
   "ID": "3f83a32f-2f18-4d2e-a703-914ad31a55ea",
-  "InstalledAt": "2026-03-12T00:03:47.1695022+08:00",
-  "LatestSHA": "",
   "Name": "writing-skills",
   "Path": "skills/Develop/writing-skills",
+  "Category": "Develop",
   "Source": "github",
-  "SourceSHA": "2ce8aa15d05bd57213e6f746f953aafb7ded7a8b",
-  "SourceSubPath": "skills/writing-skills",
   "SourceURL": "https://github.com/obra/superpowers",
+  "SourceSubPath": "skills/writing-skills",
+  "SourceSHA": "2ce8aa15d05bd57213e6f746f953aafb7ded7a8b",
+  "LatestSHA": "",
+  "InstalledAt": "2026-03-12T00:03:47.1695022+08:00",
   "UpdatedAt": "2026-10-24T13:21:50.7214701+08:00"
 }
