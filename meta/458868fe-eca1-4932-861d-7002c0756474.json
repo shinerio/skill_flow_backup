@@ -1,14 +1,14 @@
 {
-  "Category": "Develop",
-  "ContentHash": "content:4988f9f9f15404e5b4f2765818295312ba9615290459357be9cb0ce86d9fc8b3",
   "ID": "458868fe-eca1-4932-861d-7002c0756474",
-  "InstalledAt": "2026-03-12T00:03:46.3779405+08:00",
-  "LatestSHA": "522986dabe61efd8bee711a6ffe30df679cf6195",
   "Name": "finishing-a-development-branch",
   "Path": "skills/Develop/finishing-a-development-branch",
+  "Category": "Develop",
   "Source": "github",
-  "SourceSHA": "b36e0829c6d0140e93cfef2ca599b1b07d4a7797",
-  "SourceSubPath": "skills/finishing-a-development-branch",
   "SourceURL": "https://github.com/obra/superpowers",
-  "UpdatedAt": "2026-08-28T22:23:46.284391+08:00"
+  "SourceSubPath": "skills/finishing-a-development-branch",
+  "SourceSHA": "522986dabe61efd8bee711a6ffe30df679cf6195",
+  "LatestSHA": "",
+  "ContentHash": "content:4988f9f9f15404e5b4f2765818295312ba9615290459357be9cb0ce86d9fc8b3",
+  "InstalledAt": "2026-03-12T00:03:46.3779405+08:00",
+  "UpdatedAt": "2026-12-12T21:26:05.180965+08:00"
 }

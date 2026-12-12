@@ -1,14 +1,14 @@
 {
-  "Category": "Develop",
-  "ContentHash": "content:7b2066c4c28dbae7c3558e90da62c0094b95b3988463e1b38e8193f7cd9e1d1f",
   "ID": "f0223c84-6479-40bd-8401-cab9ae701889",
-  "InstalledAt": "2026-03-10T00:01:25.319889+08:00",
-  "LatestSHA": "522986dabe61efd8bee711a6ffe30df679cf6195",
   "Name": "brainstorming",
   "Path": "skills/Develop/brainstorming",
+  "Category": "Develop",
   "Source": "github",
-  "SourceSHA": "22f0b463e7a5e579904dd6211a520321035526f7",
-  "SourceSubPath": "skills/brainstorming",
   "SourceURL": "https://github.com/obra/superpowers",
-  "UpdatedAt": "2026-11-06T23:42:58.037286+08:00"
+  "SourceSubPath": "skills/brainstorming",
+  "SourceSHA": "522986dabe61efd8bee711a6ffe30df679cf6195",
+  "LatestSHA": "",
+  "ContentHash": "content:7b2066c4c28dbae7c3558e90da62c0094b95b3988463e1b38e8193f7cd9e1d1f",
+  "InstalledAt": "2026-03-10T00:01:25.319889+08:00",
+  "UpdatedAt": "2026-12-12T21:26:05.396439+08:00"
 }

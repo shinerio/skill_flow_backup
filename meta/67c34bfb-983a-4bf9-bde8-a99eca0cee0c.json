@@ -1,14 +1,14 @@
 {
-  "Category": "Develop",
-  "ContentHash": "content:08c76c9606dd4d6e1e2bfdd351446928f5ee4f11528f051aa35005f2a557dcce",
   "ID": "67c34bfb-983a-4bf9-bde8-a99eca0cee0c",
-  "InstalledAt": "2026-03-12T00:03:46.6107344+08:00",
-  "LatestSHA": "522986dabe61efd8bee711a6ffe30df679cf6195",
   "Name": "subagent-driven-development",
   "Path": "skills/Develop/subagent-driven-development",
+  "Category": "Develop",
   "Source": "github",
-  "SourceSHA": "22f0b463e7a5e579904dd6211a520321035526f7",
-  "SourceSubPath": "skills/subagent-driven-development",
   "SourceURL": "https://github.com/obra/superpowers",
-  "UpdatedAt": "2026-11-06T23:42:57.472066+08:00"
+  "SourceSubPath": "skills/subagent-driven-development",
+  "SourceSHA": "522986dabe61efd8bee711a6ffe30df679cf6195",
+  "LatestSHA": "",
+  "ContentHash": "content:08c76c9606dd4d6e1e2bfdd351446928f5ee4f11528f051aa35005f2a557dcce",
+  "InstalledAt": "2026-03-12T00:03:46.6107344+08:00",
+  "UpdatedAt": "2026-12-12T21:26:05.243325+08:00"
 }

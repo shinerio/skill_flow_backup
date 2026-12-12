@@ -1,14 +1,14 @@
 {
-  "Category": "Develop",
-  "ContentHash": "content:6e0df0418c008931391fc3e5bedd806a4f29625592ebc2fa44dded442777a685",
   "ID": "38cafcaa-7afd-42cd-833b-b172302e907b",
-  "InstalledAt": "2026-03-12T00:03:46.3016648+08:00",
-  "LatestSHA": "522986dabe61efd8bee711a6ffe30df679cf6195",
   "Name": "executing-plans",
   "Path": "skills/Develop/executing-plans",
+  "Category": "Develop",
   "Source": "github",
-  "SourceSHA": "22f0b463e7a5e579904dd6211a520321035526f7",
-  "SourceSubPath": "skills/executing-plans",
   "SourceURL": "https://github.com/obra/superpowers",
-  "UpdatedAt": "2026-11-06T23:42:57.222163+08:00"
+  "SourceSubPath": "skills/executing-plans",
+  "SourceSHA": "522986dabe61efd8bee711a6ffe30df679cf6195",
+  "LatestSHA": "",
+  "ContentHash": "content:6e0df0418c008931391fc3e5bedd806a4f29625592ebc2fa44dded442777a685",
+  "InstalledAt": "2026-03-12T00:03:46.3016648+08:00",
+  "UpdatedAt": "2026-12-12T21:26:05.12577+08:00"
 }

@@ -1,14 +1,14 @@
 {
-  "Category": "Develop",
-  "ContentHash": "content:6fa4380fb5ac615615d03a716342b3ce5ac5034a8764803a4ff68a111e7ee6bd",
   "ID": "27c2b915-5591-4ced-9d45-65d18a845709",
-  "InstalledAt": "2026-03-12T00:03:46.5327667+08:00",
-  "LatestSHA": "522986dabe61efd8bee711a6ffe30df679cf6195",
   "Name": "requesting-code-review",
   "Path": "skills/Develop/requesting-code-review",
+  "Category": "Develop",
   "Source": "github",
-  "SourceSHA": "bb92a77741419a4ab5f06e711a283343f1ada0c3",
-  "SourceSubPath": "skills/requesting-code-review",
   "SourceURL": "https://github.com/obra/superpowers",
-  "UpdatedAt": "2026-10-11T21:48:08.439062+08:00"
+  "SourceSubPath": "skills/requesting-code-review",
+  "SourceSHA": "522986dabe61efd8bee711a6ffe30df679cf6195",
+  "LatestSHA": "",
+  "ContentHash": "content:6fa4380fb5ac615615d03a716342b3ce5ac5034a8764803a4ff68a111e7ee6bd",
+  "InstalledAt": "2026-03-12T00:03:46.5327667+08:00",
+  "UpdatedAt": "2026-12-12T21:26:05.098908+08:00"
 }
