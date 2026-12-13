@@ -1,0 +1,18 @@
+{
+  "template": "Bug investigation",
+  "firstSteps": "Give it a bug report or an issue link. It starts an agent in a new workspace that writes down how to reproduce it, then reports the cause. It writes a fix only after you agree.",
+  "connectors": [
+    "github",
+    "linear"
+  ],
+  "toolsToSignIn": [],
+  "schedulesOff": [],
+  "eventsSuggested": [
+    {
+      "name": "When a Linear issue is assigned to you: investigate it",
+      "source": "linear",
+      "event": "assigned",
+      "prompt": "A Linear issue was assigned to my owner. If it is a bug, reproduce it with the bug-reproduction skill in a new workspace and report the steps and the cause here. Don’t start a fix until my owner agrees."
+    }
+  ]
+}
