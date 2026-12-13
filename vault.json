@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "kdf": {
+    "name": "argon2id",
+    "time": 3,
+    "memory": 65536,
+    "threads": 4,
+    "keyLen": 32,
+    "salt": "0EkGupzWsbml0Uz0dIhSPA=="
+  },
+  "wrappedDek": "nydU+UN8/8Z+zFPjWZhuIvAskpr3QwDC9p+FBS1o51IoRHl/9erPT6p8YDwXNskn",
+  "nonce": "l+Tn0BVJCv1f8wPu",
+  "createdAt": "2026-12-13T12:46:49.815469Z",
+  "updatedAt": "2026-12-13T12:46:49.815469Z"
+}
