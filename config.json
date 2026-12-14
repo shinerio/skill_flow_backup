@@ -1,48 +1,57 @@
 {
+  "defaultCategory": "Default",
+  "logLevel": "error",
+  "repoScanMaxDepth": 8,
+  "skillInstallMode": "symlink",
   "agents": [
     {
-      "enabled": true,
-      "name": "claude-code"
+      "name": "claude-code",
+      "enabled": true
     },
     {
-      "enabled": true,
-      "name": "opencode"
+      "name": "opencode",
+      "enabled": true
     },
     {
-      "enabled": true,
-      "name": "codex"
+      "name": "codex",
+      "enabled": true
     },
     {
-      "enabled": true,
-      "name": "antigravity"
+      "name": "antigravity",
+      "enabled": true
     },
     {
-      "enabled": true,
-      "name": "openclaw"
+      "name": "openclaw",
+      "enabled": true
     },
     {
-      "enabled": true,
-      "name": "copilot"
+      "name": "copilot",
+      "enabled": true
+    },
+    {
+      "name": "pi",
+      "enabled": true
+    },
+    {
+      "name": "deepseek-harness",
+      "enabled": true
     }
   ],
   "cloud": {
-    "enabled": true,
     "provider": "git",
+    "enabled": true,
     "syncIntervalMinutes": 10
   },
   "cloudProfiles": {
     "git": {
       "bucketName": "shinerio-config",
+      "remotePath": "Test/skillflow/",
       "credentials": {
         "branch": "master",
         "endpoint": "shinerio-config.oss-cn-beijing.aliyuncs.com",
-        "repo_url": "git@github.com:shinerio/skill_flow_backup.git"
-      },
-      "remotePath": "Test/skillflow/"
+        "repo_url": "https://github.com/shinerio/skill_flow_backup.git"
+      }
     }
   },
-  "defaultCategory": "Default",
-  "logLevel": "error",
-  "repoScanMaxDepth": 8,
   "skippedUpdateVersion": "v1.0.11"
 }
