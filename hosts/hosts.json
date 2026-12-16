@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "hosts": [
+    {
+      "id": "h_f248379a",
+      "name": "alpha.zhangrui.x86",
+      "enabled": true,
+      "ssh": {
+        "host": "100.93.21.62",
+        "port": 22,
+        "user": "root",
+        "authMethod": "vault_password",
+        "connectTimeoutSec": 10
+      },
+      "remoteOs": "linux",
+      "remoteHome": "/root",
+      "autoSyncOnline": true,
+      "agents": null,
+      "personaRoots": {
+        "orca": "/root/.orca/bots",
+        "openclaw": "/root/.openclaw/workspace",
+        "hermes": "/root/.hermes"
+      },
+      "createdAt": "2026-12-16T03:20:58.4720871Z",
+      "updatedAt": "2026-12-16T03:20:59.2534323Z"
+    }
+  ]
+}
