@@ -146,7 +146,7 @@
           "memoryPath": "/root/.cac/memory/MEMORY.md",
           "rulesDir": "/root/.cac/memory",
           "agentsDir": "/root/.cac/agents",
-          "mcpConfigPath": "",
+          "mcpConfigPath": "/root/.cac.json",
           "enabled": true,
           "custom": true
         }
@@ -157,7 +157,7 @@
         "hermes": "/root/.hermes"
       },
       "createdAt": "2026-12-16T03:20:58.4720871Z",
-      "updatedAt": "2026-12-16T07:05:32.8664775Z"
+      "updatedAt": "2026-12-16T07:10:23.3158862Z"
     }
   ]
 }
