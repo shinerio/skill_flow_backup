@@ -15,14 +15,135 @@
       "remoteOs": "linux",
       "remoteHome": "/root",
       "autoSyncOnline": true,
-      "agents": null,
+      "agents": [
+        {
+          "name": "claude-code",
+          "kind": "claude-code",
+          "scanDirs": [
+            "/root/.claude/skills",
+            "/root/.claude/plugins/marketplaces"
+          ],
+          "pushDir": "/root/.claude/skills",
+          "memoryPath": "/root/.claude/CLAUDE.md",
+          "rulesDir": "/root/.claude/rules",
+          "agentsDir": "/root/.claude/agents",
+          "mcpConfigPath": "/root/.claude.json",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "name": "opencode",
+          "kind": "opencode",
+          "scanDirs": [
+            "/root/.config/opencode/skills",
+            "/root/.agents/skills"
+          ],
+          "pushDir": "/root/.config/opencode/skills",
+          "memoryPath": "/root/.config/opencode/AGENTS.md",
+          "rulesDir": "/root/.config/opencode/rules",
+          "agentsDir": "/root/.config/opencode/agents",
+          "mcpConfigPath": "/root/.config/opencode/opencode.json",
+          "enabled": false,
+          "custom": false
+        },
+        {
+          "name": "codex",
+          "kind": "codex",
+          "scanDirs": [
+            "/root/.agents/skills"
+          ],
+          "pushDir": "/root/.agents/skills",
+          "memoryPath": "/root/.codex/AGENTS.md",
+          "rulesDir": "/root/.codex/rules",
+          "agentsDir": "",
+          "mcpConfigPath": "/root/.codex/config.toml",
+          "enabled": false,
+          "custom": false
+        },
+        {
+          "name": "antigravity",
+          "kind": "antigravity",
+          "scanDirs": [
+            "/root/.gemini/config/skills",
+            "/root/.gemini/skills",
+            "/root/.agents/skills"
+          ],
+          "pushDir": "/root/.gemini/config/skills",
+          "memoryPath": "/root/.gemini/GEMINI.md",
+          "rulesDir": "/root/.gemini/config/rules",
+          "agentsDir": "/root/.gemini/config/agents",
+          "mcpConfigPath": "/root/.gemini/config/mcp_config.json",
+          "enabled": false,
+          "custom": false
+        },
+        {
+          "name": "openclaw",
+          "kind": "openclaw",
+          "scanDirs": [
+            "/root/.openclaw/skills",
+            "/root/.openclaw/workspace/skills"
+          ],
+          "pushDir": "/root/.openclaw/skills",
+          "memoryPath": "/root/.openclaw/workspace/AGENTS.md",
+          "rulesDir": "/root/.openclaw/workspace/rules",
+          "agentsDir": "",
+          "mcpConfigPath": "/root/.openclaw/openclaw.json",
+          "enabled": false,
+          "custom": false
+        },
+        {
+          "name": "copilot",
+          "kind": "copilot",
+          "scanDirs": [
+            "/root/.claude/skills",
+            "/root/.agents/skills"
+          ],
+          "pushDir": "/root/.copilot/skills",
+          "memoryPath": "/root/.copilot/copilot-instructions.md",
+          "rulesDir": "/root/.copilot/rules",
+          "agentsDir": "/root/.copilot/agents",
+          "mcpConfigPath": "/root/.copilot/mcp-config.json",
+          "enabled": false,
+          "custom": false
+        },
+        {
+          "name": "pi",
+          "kind": "pi",
+          "scanDirs": [
+            "/root/.pi/agent/skills",
+            "/root/.agents/skills"
+          ],
+          "pushDir": "/root/.pi/agent/skills",
+          "memoryPath": "/root/.pi/agent/AGENTS.md",
+          "rulesDir": "/root/.pi/agent/rules",
+          "agentsDir": "",
+          "mcpConfigPath": "/root/.pi/agent/mcp.json",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "name": "deepseek-harness",
+          "kind": "deepseek-harness",
+          "scanDirs": [
+            "/root/.dsh/skills",
+            "/root/.agents/skills"
+          ],
+          "pushDir": "/root/.dsh/skills",
+          "memoryPath": "/root/.dsh/AGENTS.md",
+          "rulesDir": "/root/.dsh/rules",
+          "agentsDir": "",
+          "mcpConfigPath": "",
+          "enabled": true,
+          "custom": false
+        }
+      ],
       "personaRoots": {
         "orca": "/root/.orca/bots",
         "openclaw": "/root/.openclaw/workspace",
         "hermes": "/root/.hermes"
       },
       "createdAt": "2026-12-16T03:20:58.4720871Z",
-      "updatedAt": "2026-12-16T03:20:59.2534323Z"
+      "updatedAt": "2026-12-16T03:21:10.6830245Z"
     }
   ]
 }
