@@ -135,6 +135,20 @@
           "mcpConfigPath": "",
           "enabled": true,
           "custom": false
+        },
+        {
+          "name": "codeagent",
+          "kind": "custom",
+          "scanDirs": [
+            "/root/.cac/skills"
+          ],
+          "pushDir": "/root/.cac/skills",
+          "memoryPath": "/root/.cac/memory/MEMORY.md",
+          "rulesDir": "/root/.cac/memory",
+          "agentsDir": "/root/.cac/agents",
+          "mcpConfigPath": "",
+          "enabled": true,
+          "custom": true
         }
       ],
       "personaRoots": {
@@ -143,7 +157,7 @@
         "hermes": "/root/.hermes"
       },
       "createdAt": "2026-12-16T03:20:58.4720871Z",
-      "updatedAt": "2026-12-16T03:21:25.9392933Z"
+      "updatedAt": "2026-12-16T07:05:32.8664775Z"
     }
   ]
 }
