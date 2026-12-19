@@ -11,11 +11,6 @@
     {
       "id": "mcp",
       "builtin": true
-    },
-    {
-      "id": "custom-85435384",
-      "name": "1",
-      "builtin": false
     }
   ],
   "repos": [
