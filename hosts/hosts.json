@@ -158,6 +158,25 @@
       },
       "createdAt": "2026-12-16T03:20:58.4720871Z",
       "updatedAt": "2026-12-16T07:12:34.0748679Z"
+    },
+    {
+      "id": "h_fb226d96",
+      "name": "nas.home",
+      "enabled": true,
+      "ssh": {
+        "host": "nas.home",
+        "port": 22,
+        "user": "shinerio",
+        "authMethod": "vault_password",
+        "connectTimeoutSec": 10
+      },
+      "remoteOs": "unknown",
+      "remoteHome": "",
+      "autoSyncOnline": true,
+      "agents": null,
+      "personaRoots": {},
+      "createdAt": "2026-12-19T14:48:07.189759Z",
+      "updatedAt": "2026-12-19T14:48:07.189759Z"
     }
   ]
 }
