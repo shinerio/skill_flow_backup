@@ -10,7 +10,10 @@
     },
     {
       "id": "mcp",
-      "builtin": true
+      "builtin": true,
+      "subGroups": [
+        "安全"
+      ]
     }
   ],
   "repos": [
