@@ -170,13 +170,138 @@
         "authMethod": "vault_password",
         "connectTimeoutSec": 10
       },
-      "remoteOs": "unknown",
-      "remoteHome": "",
+      "remoteOs": "linux",
+      "remoteHome": "/home/shinerio",
       "autoSyncOnline": true,
-      "agents": null,
-      "personaRoots": {},
+      "agents": [
+        {
+          "name": "claude-code",
+          "kind": "claude-code",
+          "scanDirs": [
+            "/home/shinerio/.claude/skills",
+            "/home/shinerio/.claude/plugins/marketplaces"
+          ],
+          "pushDir": "/home/shinerio/.claude/skills",
+          "memoryPath": "/home/shinerio/.claude/CLAUDE.md",
+          "rulesDir": "/home/shinerio/.claude/rules",
+          "agentsDir": "/home/shinerio/.claude/agents",
+          "mcpConfigPath": "/home/shinerio/.claude.json",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "name": "opencode",
+          "kind": "opencode",
+          "scanDirs": [
+            "/home/shinerio/.config/opencode/skills",
+            "/home/shinerio/.agents/skills"
+          ],
+          "pushDir": "/home/shinerio/.config/opencode/skills",
+          "memoryPath": "/home/shinerio/.config/opencode/AGENTS.md",
+          "rulesDir": "/home/shinerio/.config/opencode/rules",
+          "agentsDir": "/home/shinerio/.config/opencode/agents",
+          "mcpConfigPath": "/home/shinerio/.config/opencode/opencode.json",
+          "enabled": false,
+          "custom": false
+        },
+        {
+          "name": "codex",
+          "kind": "codex",
+          "scanDirs": [
+            "/home/shinerio/.agents/skills"
+          ],
+          "pushDir": "/home/shinerio/.agents/skills",
+          "memoryPath": "/home/shinerio/.codex/AGENTS.md",
+          "rulesDir": "/home/shinerio/.codex/rules",
+          "agentsDir": "",
+          "mcpConfigPath": "/home/shinerio/.codex/config.toml",
+          "enabled": false,
+          "custom": false
+        },
+        {
+          "name": "antigravity",
+          "kind": "antigravity",
+          "scanDirs": [
+            "/home/shinerio/.gemini/config/skills",
+            "/home/shinerio/.gemini/skills",
+            "/home/shinerio/.agents/skills"
+          ],
+          "pushDir": "/home/shinerio/.gemini/config/skills",
+          "memoryPath": "/home/shinerio/.gemini/GEMINI.md",
+          "rulesDir": "/home/shinerio/.gemini/config/rules",
+          "agentsDir": "/home/shinerio/.gemini/config/agents",
+          "mcpConfigPath": "/home/shinerio/.gemini/config/mcp_config.json",
+          "enabled": false,
+          "custom": false
+        },
+        {
+          "name": "openclaw",
+          "kind": "openclaw",
+          "scanDirs": [
+            "/home/shinerio/.openclaw/skills",
+            "/home/shinerio/.openclaw/workspace/skills"
+          ],
+          "pushDir": "/home/shinerio/.openclaw/skills",
+          "memoryPath": "/home/shinerio/.openclaw/workspace/AGENTS.md",
+          "rulesDir": "/home/shinerio/.openclaw/workspace/rules",
+          "agentsDir": "",
+          "mcpConfigPath": "/home/shinerio/.openclaw/openclaw.json",
+          "enabled": false,
+          "custom": false
+        },
+        {
+          "name": "copilot",
+          "kind": "copilot",
+          "scanDirs": [
+            "/home/shinerio/.claude/skills",
+            "/home/shinerio/.agents/skills"
+          ],
+          "pushDir": "/home/shinerio/.copilot/skills",
+          "memoryPath": "/home/shinerio/.copilot/copilot-instructions.md",
+          "rulesDir": "/home/shinerio/.copilot/rules",
+          "agentsDir": "/home/shinerio/.copilot/agents",
+          "mcpConfigPath": "/home/shinerio/.copilot/mcp-config.json",
+          "enabled": false,
+          "custom": false
+        },
+        {
+          "name": "pi",
+          "kind": "pi",
+          "scanDirs": [
+            "/home/shinerio/.pi/agent/skills",
+            "/home/shinerio/.agents/skills"
+          ],
+          "pushDir": "/home/shinerio/.pi/agent/skills",
+          "memoryPath": "/home/shinerio/.pi/agent/AGENTS.md",
+          "rulesDir": "/home/shinerio/.pi/agent/rules",
+          "agentsDir": "",
+          "mcpConfigPath": "/home/shinerio/.pi/agent/mcp.json",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "name": "deepseek-harness",
+          "kind": "deepseek-harness",
+          "scanDirs": [
+            "/home/shinerio/.dsh/skills",
+            "/home/shinerio/.agents/skills"
+          ],
+          "pushDir": "/home/shinerio/.dsh/skills",
+          "memoryPath": "/home/shinerio/.dsh/AGENTS.md",
+          "rulesDir": "/home/shinerio/.dsh/rules",
+          "agentsDir": "",
+          "mcpConfigPath": "",
+          "enabled": false,
+          "custom": false
+        }
+      ],
+      "personaRoots": {
+        "orca": "/home/shinerio/.orca/bots",
+        "openclaw": "/home/shinerio/.openclaw/workspace",
+        "hermes": "/home/shinerio/.hermes"
+      },
       "createdAt": "2026-12-19T14:48:07.189759Z",
-      "updatedAt": "2026-12-19T14:48:07.189759Z"
+      "updatedAt": "2026-12-19T14:48:41.621759Z"
     }
   ]
 }
