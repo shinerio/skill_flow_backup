@@ -94,6 +94,14 @@
       "url": "https://github.com/cloudflare/security-audit-skill",
       "name": "cloudflare/security-audit-skill",
       "source": "github.com/cloudflare/security-audit-skill"
+    },
+    {
+      "kind": "mcp",
+      "subGroup": "安全",
+      "note": "基本信息：MIT 协议 · 纯 Python（约 95 万字符代码，核心为 hexstrike_server.py 734KB + hexstrike_mcp.py 218KB 两个大文件）· 约 15.5k Star / 3.2k Fork · 2025 年 7 月创建，当前版本 v6.0（v7.0 预告中）· 由 OTT Cybersecurity LLC 拥有和开发。\n\n这个仓库是什么\n一个用 MCP 协议 把 LLM/AI Agent（Claude、GPT、Copilot、Cursor、Roo Code 等）和真实网络安全工具链连接起来的自托管平台。AI 通过 hexstrike_mcp.py（MCP Server）调用 hexstrike_server.py（HTTP API + Flask），后者封装了 150+ 个 Kali/安全 CLI 工具（nmap、nuclei、sqlmap、ghidra、prowler 等）、12+ 个内部「自治 Agent」类（决策引擎、Bug Bounty/CTF 工作流、CVE 情报、漏洞关联等）以及无头 Chrome 浏览器 Agent，实现自主渗透测试编排。\n\n主要使用场景\n授权渗透测试 / 红队演练：AI 自动做信息收集 → 端口扫描 → Web 漏洞扫描 → 利用 → 报告生成。\nBug Bounty 自动化：子域名枚举、参数发现、漏洞模板扫描、子域接管检测、截图侦察。\nCTF 与安全研究：逆向/二进制分析（GDB、radare2、Ghidra、pwntools、angr）、取证与隐写、密码破解。\n云与容器安全审计：Prowler、Scout Suite、Trivy、kube-hunter/bench、Checkov 等。\n给现有 AI 客户端「加装手脚」：作为 MCP Server 接入 Claude Desktop / VS Code Copilot / Cursor / Roo Code 等，让通用模型获得执行真实安全工具的能力。\n相对同类竞品的优势\n工具覆盖面极广：自带 150+ 工具的封装（网络侦察 25+、Web 40+、密码 12+、二进制 25+、云 20+、CTF/取证 20+、OSINT 20+），同类 MCP 项目（如 mcp-kali-server、各类单工具 MCP）通常只封装少量工具。\n不只是「壳」：比单纯的 MCP 命令转发多了决策引擎（工具选择、参数优化、攻击链发现）、12+ 工作流 Agent、结果缓存、进程管理/可终止、浏览器 Agent、实时可视化等编排层。\n开放、免费、可自托管：MIT，任何 MCP 兼容 Agent 都能接入，模型客户端自由选择；商业竞品（XBOW、Pentera、NodeZero 等）是闭源 SaaS 且按资产/席位收费。\n社区热度高：15k+ Star、3k+ Fork，文档/视频/集成示例齐全，v6.0 已迭代出多 Agent 架构。\n站在现成工具肩膀上：直接复用 Kali 生态里成熟工具的威力与模板库（如 Nuclei 4000+ 模板），而非重写扫描器。\n局限与注意点（我的补充判断）\n强依赖本机预装工具：README 要求自己 apt/包管理安装大量工具，缺一个就少一块能力；v7.0 才承诺 Docker 一键部署和 250+ 工具。\n代码工程质量粗放：95 万字符几乎全在两个单文件里，无测试、无模块拆分；「12+ Agent」「98.7% 检出率」等多为自述营销数据，缺乏第三方验证。\n默认无鉴权：API 默认本地 8888 端口、无认证，等于给 AI 完整系统命令执行权限，必须放在隔离 VM/容器里用。\n自主程度有限：本质仍是「LLM 调工具 + 预置工作流类」，与商业自主渗透平台相比，复杂多步攻击的稳定性、误报控制和报告质量需要实测。\n合规风险全在使用者：只允许在书面授权的目标、Bug Bounty 范围内、CTF、自有系统上使用。",
+      "url": "https://github.com/0x4m4/hexstrike-ai",
+      "name": "0x4m4/hexstrike-ai",
+      "source": "github.com/0x4m4/hexstrike-ai"
     }
   ]
 }
