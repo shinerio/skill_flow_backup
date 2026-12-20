@@ -2,7 +2,10 @@
   "groups": [
     {
       "id": "skill",
-      "builtin": true
+      "builtin": true,
+      "subGroups": [
+        "security"
+      ]
     },
     {
       "id": "subagent",
