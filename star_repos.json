@@ -95,6 +95,13 @@
       "url": "https://github.com/0x4m4/hexstrike-ai",
       "name": "0x4m4/hexstrike-ai",
       "source": "github.com/0x4m4/hexstrike-ai"
+    },
+    {
+      "kind": "skill",
+      "subGroup": "coding",
+      "url": "https://github.com/dietrichgebert/ponytail",
+      "name": "dietrichgebert/ponytail",
+      "source": "github.com/dietrichgebert/ponytail"
     }
   ]
 }
