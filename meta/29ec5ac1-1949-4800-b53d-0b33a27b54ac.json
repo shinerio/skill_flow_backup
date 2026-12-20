@@ -1,0 +1,14 @@
+{
+  "ID": "29ec5ac1-1949-4800-b53d-0b33a27b54ac",
+  "Name": "grill-me",
+  "Path": "skills/Develop/grill-me",
+  "Category": "Develop",
+  "Source": "github",
+  "SourceURL": "https://github.com/mattpocock/skills",
+  "SourceSubPath": "skills/productivity/grill-me",
+  "SourceSHA": "fcf0071560d32913c9d4f820e0d7ca467c881619",
+  "LatestSHA": "",
+  "ContentHash": "content:b562cbaec8daa0e80ecbfac6209c29253a6c4e50b61c2deb2a92f0c4b34aa3f0",
+  "InstalledAt": "2026-12-20T21:21:06.667926+08:00",
+  "UpdatedAt": "2026-12-20T21:21:06.690725+08:00"
+}
