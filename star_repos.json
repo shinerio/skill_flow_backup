@@ -52,12 +52,6 @@
     },
     {
       "kind": "skill",
-      "url": "ssh://git@szv-open.codehub.huawei.com:2222/innersource/MagicLamp_G/MagicLamp_VibeSddSuite.git",
-      "name": "innersource/MagicLamp_G/MagicLamp_VibeSddSuite",
-      "source": "szv-open.codehub.huawei.com:2222/innersource/magiclamp_g/magiclamp_vibesddsuite"
-    },
-    {
-      "kind": "skill",
       "url": "https://github.com/obra/superpowers.git",
       "name": "obra/superpowers",
       "source": "github.com/obra/superpowers"
