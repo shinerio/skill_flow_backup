@@ -102,6 +102,13 @@
       "url": "https://github.com/dietrichgebert/ponytail",
       "name": "dietrichgebert/ponytail",
       "source": "github.com/dietrichgebert/ponytail"
+    },
+    {
+      "kind": "skill",
+      "subGroup": "coding",
+      "url": "https://github.com/mattpocock/skills",
+      "name": "mattpocock/skills",
+      "source": "github.com/mattpocock/skills"
     }
   ]
 }
