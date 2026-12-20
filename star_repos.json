@@ -94,6 +94,7 @@
     },
     {
       "kind": "skill",
+      "subGroup": "security",
       "url": "https://github.com/cloudflare/security-audit-skill",
       "name": "cloudflare/security-audit-skill",
       "source": "github.com/cloudflare/security-audit-skill"
