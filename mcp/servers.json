@@ -1,6 +1,28 @@
 {
   "servers": [
     {
+      "name": "codebase-memory",
+      "enabled": true,
+      "transport": "http",
+      "url": "http://x86.common.inhuawei.com:9090/mcp",
+      "secretHeaderKeys": [
+        "Authorization"
+      ],
+      "createdAt": "2026-12-23T07:22:09.4195703Z",
+      "updatedAt": "2026-12-23T07:22:09.4195703Z"
+    },
+    {
+      "name": "dbx",
+      "enabled": true,
+      "transport": "http",
+      "url": "http://x86.common.inhuawei.com:14224/mcp",
+      "secretHeaderKeys": [
+        "Authorization"
+      ],
+      "createdAt": "2026-12-23T07:22:10.6572188Z",
+      "updatedAt": "2026-12-23T07:22:10.6572188Z"
+    },
+    {
       "name": "drawio",
       "enabled": true,
       "transport": "stdio",
@@ -10,6 +32,17 @@
       ],
       "createdAt": "2026-12-11T12:06:20.502025Z",
       "updatedAt": "2026-12-13T12:50:47.942467Z"
+    },
+    {
+      "name": "motty",
+      "enabled": true,
+      "transport": "http",
+      "url": "http://x86.common.inhuawei.com:27890/mcp",
+      "secretHeaderKeys": [
+        "Authorization"
+      ],
+      "createdAt": "2026-12-23T07:22:12.0404316Z",
+      "updatedAt": "2026-12-23T07:22:12.0404316Z"
     }
   ]
 }
