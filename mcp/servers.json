@@ -43,6 +43,19 @@
       ],
       "createdAt": "2026-12-23T07:22:12.0404316Z",
       "updatedAt": "2026-12-23T07:22:12.0404316Z"
+    },
+    {
+      "name": "motty-hosts",
+      "enabled": true,
+      "transport": "stdio",
+      "command": "motty",
+      "args": [
+        "mcp-serve",
+        "--data-dir",
+        "/home/shinerio/motty-web/data"
+      ],
+      "createdAt": "2026-12-26T15:31:27.845575Z",
+      "updatedAt": "2026-12-26T15:31:27.845575Z"
     }
   ]
 }
